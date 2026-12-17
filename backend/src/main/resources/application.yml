@@ -1,0 +1,102 @@
+spring:
+  application:
+    name: listenup
+  datasource:
+    # En la nube (Neon) llega entera en DB_URL, p. ej.
+    # jdbc:postgresql://<host>.neon.tech/<base>?sslmode=require. En local y en Docker se arma
+    # con DB_HOST, DB_PORT y POSTGRES_DB como siempre.
+    url: ${DB_URL:jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${POSTGRES_DB:listenup}}
+    username: ${POSTGRES_USER}
+    password: ${POSTGRES_PASSWORD}
+  jpa:
+    # Flyway es el único que modifica el esquema; Hibernate solo comprueba que coincide.
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      # Carga las colecciones y pistas de varios clips en una sola consulta (evita el problema N+1).
+      hibernate.default_batch_fetch_size: 50
+  http:
+    client:
+      # Para el diccionario externo: si tarda, mejor un error rápido que dejar la pantalla esperando.
+      connect-timeout: 3s
+      read-timeout: 5s
+
+server:
+  # Render dice en PORT en qué puerto escuchar; en local y en Docker sigue siendo el 8080.
+  port: ${PORT:8080}
+  # Detrás de nginx, la IP real del cliente llega en X-Forwarded-For (la usa el rate limiting).
+  forward-headers-strategy: native
+
+# Swagger (documentación de la API): apagado salvo que API_DOCS_ENABLED=true. En local lo enciende
+# docker-compose.yml; en Render no hace falta que se vea.
+springdoc:
+  api-docs:
+    enabled: ${API_DOCS_ENABLED:false}
+  swagger-ui:
+    enabled: ${API_DOCS_ENABLED:false}
+
+management:
+  endpoints:
+    web:
+      # El health check queda en /api/health, bajo el mismo prefijo que el resto de la API.
+      base-path: /api
+      exposure:
+        include: health
+
+app:
+  # false: nadie puede crear cuentas nuevas (las que ya existen siguen entrando). En la demo está
+  # cerrado: se entra como invitado y el login queda para el dueño.
+  registration-enabled: ${REGISTRATION_ENABLED:false}
+  guest:
+    # Los invitados y todos sus datos se borran a las 24 horas.
+    ttl: 24h
+    # Cada cuánto se buscan invitados caducados.
+    cleanup-interval: 1h
+  admin:
+    # Si alguna de las dos está vacía, no se crea el usuario ADMIN.
+    email: ${ADMIN_EMAIL:}
+    password: ${ADMIN_PASSWORD:}
+  jwt:
+    # Clave para firmar los access tokens (HS256). Mínimo 32 caracteres.
+    secret: ${JWT_SECRET}
+    access-token-ttl: 15m
+    refresh-token-ttl: 7d
+    # true en producción (HTTPS). En local, con http://localhost, tiene que ser false.
+    secure-cookie: ${COOKIE_SECURE:false}
+  rate-limit:
+    # Peticiones por minuto y por IP a /api/auth/*.
+    auth-requests-per-minute: 20
+    # Peticiones por minuto y por IP a /api/dictionary/* (las repetidas salen de la caché).
+    # La página de sonidos pide la pronunciación de cada ejemplo que se escucha.
+    dictionary-requests-per-minute: 60
+    # Invitados nuevos por hora y por IP.
+    guests-per-hour: ${GUESTS_PER_HOUR:10}
+    # Invitados nuevos por hora en toda la demo, vengan de la IP que vengan.
+    guests-per-hour-total: ${GUESTS_PER_HOUR_TOTAL:30}
+    # Lo que puede guardar cada usuario (POST, PUT, PATCH, DELETE): por minuto y por día. El ADMIN
+    # no tiene límite.
+    user-writes-per-minute: ${USER_WRITES_PER_MINUTE:120}
+    user-writes-per-day: ${USER_WRITES_PER_DAY:1000}
+  limits:
+    # Palabras guardadas en "My words" por usuario.
+    words-per-user: ${WORDS_PER_USER:500}
+  dictionary:
+    # API REST de Wiktionary (CC BY-SA). Gratis y sin clave.
+    base-url: https://en.wiktionary.org/api/rest_v1/page/definition
+  mymemory:
+    # Traducción automática (MyMemory) cuando Wiktionary no tiene la palabra, y para frases
+    # enteras. Gratis, sin clave y con un límite al día.
+    base-url: https://api.mymemory.translated.net
+    # Opcional: con un email de contacto MyMemory sube el límite del día (unos 5.000 caracteres
+    # por IP sin él; unos 50.000 con él). En Render la IP es compartida y la cuota se acaba pronto.
+    email: ${MYMEMORY_EMAIL:}
+  deepl:
+    # Opcional: con la clave de DeepL Free (cuenta gratis, 500.000 caracteres al mes) se usa DeepL
+    # y MyMemory queda de respaldo. Sin clave, solo MyMemory.
+    base-url: https://api-free.deepl.com
+    api-key: ${DEEPL_API_KEY:}
+  wiktionary:
+    # Texto de cada página de Wiktionary: pronunciación (grabaciones de Wikimedia Commons) y
+    # traducciones al español.
+    base-url: https://en.wiktionary.org/w/index.php

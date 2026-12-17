@@ -1,0 +1,3789 @@
+{
+  "id": "b2-first",
+  "title": "B2 practice (First format)",
+  "level": "B2",
+  "passMark": 0.6,
+  "papers": [
+    {
+      "id": "reading",
+      "title": "Reading and Use of English",
+      "minutes": 75,
+      "parts": [
+        {
+          "id": "part1",
+          "title": "Part 1",
+          "instructions": "Pick the option (A, B, C or D) that fits each gap in the text.",
+          "passage": "Bees on the rooftops\n\nTen years ago, few people would have (1) ____ keeping bees in the middle of a city. Today, however, hives can be found on the roofs of offices, hotels and even railway stations. Supporters say that city bees actually (2) ____ better than those in the countryside, because parks and gardens offer a wide (3) ____ of flowers, and fewer chemicals are used on them.\n\nNot everyone is convinced. Some scientists warn that too many hives in one area could put pressure on wild bees, which have to (4) ____ with honeybees for the same food. They argue that planting more flowers would make a far greater (5) ____ than adding new hives.\n\nFor most urban beekeepers, though, the hobby is about more than honey. Many say that looking after a colony has (6) ____ them to slow down and pay attention to the seasons. Others enjoy (7) ____ their knowledge with neighbours, who are often nervous at first but soon (8) ____ to see the insects as part of the community.",
+          "choices": null,
+          "items": [
+            {
+              "id": "r1",
+              "type": "CHOICE",
+              "prompt": "1",
+              "options": [
+                "considered",
+                "regarded",
+                "supposed",
+                "wondered"
+              ],
+              "answers": [
+                "considered"
+              ],
+              "explanation": "Consider + -ing = plantearse hacer algo: considered keeping bees. Regard necesita 'as' (regard something as), suppose va con 'that' o 'to', y wonder con 'about'.",
+              "explanationEn": "Consider + -ing = think about doing something: considered keeping bees. Regard needs 'as', suppose takes 'that' or 'to', and wonder takes 'about'."
+            },
+            {
+              "id": "r2",
+              "type": "CHOICE",
+              "prompt": "2",
+              "options": [
+                "make",
+                "do",
+                "go",
+                "get"
+              ],
+              "answers": [
+                "do"
+              ],
+              "explanation": "Do well / do better = tener éxito, ir bien: las abejas de ciudad 'do better' (les va mejor). Make, go y get no forman esta expresión.",
+              "explanationEn": "Do well / do better = be successful: city bees do better. Make, go and get do not form this expression."
+            },
+            {
+              "id": "r3",
+              "type": "CHOICE",
+              "prompt": "3",
+              "options": [
+                "range",
+                "amount",
+                "size",
+                "deal"
+              ],
+              "answers": [
+                "range"
+              ],
+              "explanation": "A wide range of = una gran variedad de, con nombres contables (flowers). 'Amount' y 'a great deal of' van con incontables, y 'size' no forma la expresión.",
+              "explanationEn": "A wide range of = many different kinds of, with countable nouns (flowers). 'Amount' and 'a great deal of' go with uncountable nouns, and 'size' does not form the phrase."
+            },
+            {
+              "id": "r4",
+              "type": "CHOICE",
+              "prompt": "4",
+              "options": [
+                "compete",
+                "contest",
+                "rival",
+                "oppose"
+              ],
+              "answers": [
+                "compete"
+              ],
+              "explanation": "Compete with someone for something = competir con alguien por algo. Contest, rival y oppose llevan objeto directo, sin 'with'.",
+              "explanationEn": "Compete with someone for something. Contest, rival and oppose take a direct object, without 'with'."
+            },
+            {
+              "id": "r5",
+              "type": "CHOICE",
+              "prompt": "5",
+              "options": [
+                "difference",
+                "change",
+                "effect",
+                "result"
+              ],
+              "answers": [
+                "difference"
+              ],
+              "explanation": "Make a difference = cambiar las cosas, tener un efecto. Se dice 'have an effect', no 'make an effect', y 'make a change/result' no tiene este sentido.",
+              "explanationEn": "Make a difference = have an important effect. We say 'have an effect', not 'make an effect', and 'make a change/result' does not mean this."
+            },
+            {
+              "id": "r6",
+              "type": "CHOICE",
+              "prompt": "6",
+              "options": [
+                "taught",
+                "learnt",
+                "shown",
+                "made"
+              ],
+              "answers": [
+                "taught"
+              ],
+              "explanation": "Teach someone to do something = enseñar a alguien a hacer algo. 'Learn' no lleva a la persona detrás, 'show someone to' no se usa así y 'make someone do' va sin 'to'.",
+              "explanationEn": "Teach someone to do something. 'Learn' does not take the person as object, 'show someone to' is not used like this, and 'make someone do' has no 'to'."
+            },
+            {
+              "id": "r7",
+              "type": "CHOICE",
+              "prompt": "7",
+              "options": [
+                "sharing",
+                "telling",
+                "giving",
+                "spreading"
+              ],
+              "answers": [
+                "sharing"
+              ],
+              "explanation": "Share something with someone = compartir algo con alguien: sharing their knowledge with neighbours. Tell y give no van con 'with', y 'spread' no se construye con 'with' + persona.",
+              "explanationEn": "Share something with someone: sharing their knowledge with neighbours. Tell and give do not go with 'with', and 'spread' is not used with 'with' + person."
+            },
+            {
+              "id": "r8",
+              "type": "CHOICE",
+              "prompt": "8",
+              "options": [
+                "come",
+                "arrive",
+                "reach",
+                "turn"
+              ],
+              "answers": [
+                "come"
+              ],
+              "explanation": "Come to + verbo = llegar a (con el tiempo): come to see them as part of the community. Arrive, reach y turn no se usan así con un verbo.",
+              "explanationEn": "Come to + verb = gradually start to: come to see them as part of the community. Arrive, reach and turn are not used like this with a verb."
+            }
+          ],
+          "variants": [
+            {
+              "id": "part1b",
+              "title": "Part 1",
+              "instructions": "Pick the option (A, B, C or D) that fits each gap in the text.",
+              "passage": "Board games are back\n\nNot so long ago, board games were (1) ____ as old-fashioned, replaced by video games and smartphones. Yet sales have risen (2) ____ over the last ten years, and board game cafés have opened in cities all over the world.\n\nWhy the change? Part of the (3) ____ lies in the desire to spend time with people face to face. 'After a whole day looking at screens, people want to (4) ____ with their friends in a different way,' explains café owner Lina Moreau. Games also offer a welcome (5) ____ from work and the news.\n\nDesigners have played their (6) ____ too. Modern games are often beautifully illustrated and far more varied than the classics, and many can be learned in a few minutes. Some even (7) ____ players to work together rather than against each other, which (8) ____ to people who dislike competition.",
+              "choices": null,
+              "items": [
+                {
+                  "id": "r53",
+                  "type": "CHOICE",
+                  "prompt": "1",
+                  "options": [
+                    "regarded",
+                    "thought",
+                    "considered",
+                    "believed"
+                  ],
+                  "answers": [
+                    "regarded"
+                  ],
+                  "explanation": "Regard something as = considerar algo como. Thought y believed no van con 'as', y 'considered' no lo necesita.",
+                  "explanationEn": "Regard something as. Thought and believed don't take 'as', and 'considered' doesn't need it."
+                },
+                {
+                  "id": "r54",
+                  "type": "CHOICE",
+                  "prompt": "2",
+                  "options": [
+                    "steadily",
+                    "firmly",
+                    "solidly",
+                    "heavily"
+                  ],
+                  "answers": [
+                    "steadily"
+                  ],
+                  "explanation": "Rise steadily = subir de forma constante, poco a poco.",
+                  "explanationEn": "Rise steadily = go up gradually and continuously."
+                },
+                {
+                  "id": "r55",
+                  "type": "CHOICE",
+                  "prompt": "3",
+                  "options": [
+                    "answer",
+                    "solution",
+                    "response",
+                    "reply"
+                  ],
+                  "answers": [
+                    "answer"
+                  ],
+                  "explanation": "Part of the answer lies in = parte de la respuesta está en. Contesta a la pregunta 'Why the change?'; solution es para un problema.",
+                  "explanationEn": "Part of the answer lies in... It answers 'Why the change?'; a solution is for a problem."
+                },
+                {
+                  "id": "r56",
+                  "type": "CHOICE",
+                  "prompt": "4",
+                  "options": [
+                    "connect",
+                    "join",
+                    "combine",
+                    "attach"
+                  ],
+                  "answers": [
+                    "connect"
+                  ],
+                  "explanation": "Connect with someone = relacionarse, conectar con alguien. Join no lleva 'with' aquí.",
+                  "explanationEn": "Connect with someone = have a real relationship with them. Join doesn't take 'with' here."
+                },
+                {
+                  "id": "r57",
+                  "type": "CHOICE",
+                  "prompt": "5",
+                  "options": [
+                    "break",
+                    "pause",
+                    "stop",
+                    "gap"
+                  ],
+                  "answers": [
+                    "break"
+                  ],
+                  "explanation": "A break from work = un descanso del trabajo.",
+                  "explanationEn": "A break from work = a rest from it."
+                },
+                {
+                  "id": "r58",
+                  "type": "CHOICE",
+                  "prompt": "6",
+                  "options": [
+                    "part",
+                    "piece",
+                    "share",
+                    "portion"
+                  ],
+                  "answers": [
+                    "part"
+                  ],
+                  "explanation": "Play their part = poner de su parte, contribuir.",
+                  "explanationEn": "Play their part = help to make something happen."
+                },
+                {
+                  "id": "r59",
+                  "type": "CHOICE",
+                  "prompt": "7",
+                  "options": [
+                    "require",
+                    "insist",
+                    "demand",
+                    "make"
+                  ],
+                  "answers": [
+                    "require"
+                  ],
+                  "explanation": "Require someone to do something = exigir. Insist va con 'on', demand con 'that', y make sin 'to'.",
+                  "explanationEn": "Require someone to do something. Insist takes 'on', demand takes 'that', and make has no 'to'."
+                },
+                {
+                  "id": "r60",
+                  "type": "CHOICE",
+                  "prompt": "8",
+                  "options": [
+                    "appeals",
+                    "attracts",
+                    "interests",
+                    "pleases"
+                  ],
+                  "answers": [
+                    "appeals"
+                  ],
+                  "explanation": "Appeal to someone = atraer, gustar. Es el único que va con 'to'.",
+                  "explanationEn": "Appeal to someone = be attractive to them. It's the only one followed by 'to'."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "title": "Part 2",
+          "instructions": "Write the missing word in each gap of the text: one word only.",
+          "passage": "A library for everyone\n\nWhen the town council announced that the old library would be turned into a 'community space', many residents were worried that the books would disappear. (9) ____ fact, the shelves are still there, but the building now offers much more (10) ____ just reading. On any given day you might find pensioners learning to code, teenagers recording podcasts, or parents swapping children's clothes.\n\nThe idea came from the head librarian, Nadia Okafor, (11) ____ noticed that fewer and fewer people were borrowing books. 'Instead of closing, we asked the town what it actually needed,' she explains. 'The answer was a place where people could meet without (12) ____ to spend money.'\n\nThe change has not been easy. Volunteers run most of the activities, and finding enough of them is a constant challenge. (13) ____, visitor numbers have tripled in two years, and more books are being borrowed too, which nobody had expected. 'It turns (14) ____ that people who come for a workshop often leave with a novel,' Nadia says. Other towns are now thinking of doing the (15) ____, and several have already sent staff to see how the project works. As one visitor put (16) ____: 'It's still a library – it's just a library for everyone.'",
+          "choices": null,
+          "items": [
+            {
+              "id": "r9",
+              "type": "WORD",
+              "prompt": "9",
+              "options": null,
+              "answers": [
+                "in"
+              ],
+              "explanation": "In fact = de hecho, en realidad. Corrige la idea anterior: la gente temía que desaparecieran los libros, pero siguen ahí.",
+              "explanationEn": "In fact = actually. It corrects the idea before: people were afraid the books would go, but they are still there."
+            },
+            {
+              "id": "r10",
+              "type": "WORD",
+              "prompt": "10",
+              "options": null,
+              "answers": [
+                "than"
+              ],
+              "explanation": "Much more ... than = mucho más ... que. Después de un comparativo (more) va 'than'.",
+              "explanationEn": "Much more ... than. After a comparative (more) we use 'than'."
+            },
+            {
+              "id": "r11",
+              "type": "WORD",
+              "prompt": "11",
+              "options": null,
+              "answers": [
+                "who"
+              ],
+              "explanation": "Relativo de persona en una oración explicativa (entre comas): Nadia Okafor, who noticed... 'That' no se usa detrás de coma.",
+              "explanationEn": "Relative pronoun for a person in a non-defining clause (between commas): Nadia Okafor, who noticed... 'That' cannot follow a comma."
+            },
+            {
+              "id": "r12",
+              "type": "WORD",
+              "prompt": "12",
+              "options": null,
+              "answers": [
+                "having"
+              ],
+              "explanation": "Detrás de una preposición (without) el verbo va en -ing: without having to spend money = sin tener que gastar.",
+              "explanationEn": "After a preposition (without) the verb takes -ing: without having to spend money."
+            },
+            {
+              "id": "r13",
+              "type": "WORD",
+              "prompt": "13",
+              "options": null,
+              "answers": [
+                "however",
+                "nevertheless",
+                "nonetheless",
+                "still",
+                "yet"
+              ],
+              "explanation": "However = sin embargo. Contrasta las dificultades (faltan voluntarios) con lo bueno (el triple de visitas). También valen nevertheless, nonetheless o still.",
+              "explanationEn": "However = but. It contrasts the problem (not enough volunteers) with the good news (three times as many visitors). Nevertheless, nonetheless or still are also correct."
+            },
+            {
+              "id": "r14",
+              "type": "WORD",
+              "prompt": "14",
+              "options": null,
+              "answers": [
+                "out"
+              ],
+              "explanation": "It turns out that... = resulta que... Es un phrasal verb fijo: turn out.",
+              "explanationEn": "It turns out that... = it is discovered that... It is a fixed phrasal verb: turn out."
+            },
+            {
+              "id": "r15",
+              "type": "WORD",
+              "prompt": "15",
+              "options": null,
+              "answers": [
+                "same"
+              ],
+              "explanation": "Do the same = hacer lo mismo. Siempre con 'the': the same.",
+              "explanationEn": "Do the same = do what someone else has done. Always with 'the': the same."
+            },
+            {
+              "id": "r16",
+              "type": "WORD",
+              "prompt": "16",
+              "options": null,
+              "answers": [
+                "it"
+              ],
+              "explanation": "As someone put it = como dijo alguien, en palabras de alguien. 'It' se refiere a la idea que se cita.",
+              "explanationEn": "As someone put it = as someone said. 'It' refers to the idea being quoted."
+            }
+          ],
+          "variants": [
+            {
+              "id": "part2b",
+              "title": "Part 2",
+              "instructions": "Write the missing word in each gap of the text: one word only.",
+              "passage": "Learning Italian at seventy\n\nWhen Margaret Hill retired, she decided to do something she had always wanted to do: learn Italian. 'Everyone told me I was too old,' she laughs. '(9) ____ was nonsense, of course.'\n\nMargaret started with an online course, but soon realised that she needed to practise speaking (10) ____ than just reading. So she joined a conversation group (11) ____ meets every Tuesday in her local library. 'At first I could hardly say a word,' she admits, 'but nobody laughed at me.'\n\nTwo years later, Margaret spent a month in Florence, (12) ____ she took classes every morning and explored the city in the afternoons. She was delighted to find that she could understand most of (13) ____ people said to her.\n\nResearch suggests that older learners have some advantages. They are often more disciplined than younger students, and they tend to be better (14) ____ organising their study time. (15) ____ is more, learning a language seems to keep the brain active. 'I'll never speak perfectly,' says Margaret, 'but I'm enjoying every minute (16) ____ it.'",
+              "choices": null,
+              "items": [
+                {
+                  "id": "r61",
+                  "type": "WORD",
+                  "prompt": "9",
+                  "options": null,
+                  "answers": [
+                    "that",
+                    "it"
+                  ],
+                  "explanation": "That (o it) se refiere a lo que le dijeron: que era demasiado mayor.",
+                  "explanationEn": "That (or it) refers to what people told her: that she was too old."
+                },
+                {
+                  "id": "r62",
+                  "type": "WORD",
+                  "prompt": "10",
+                  "options": null,
+                  "answers": [
+                    "rather",
+                    "more"
+                  ],
+                  "explanation": "Rather than = en vez de. More than también encaja.",
+                  "explanationEn": "Rather than = instead of. More than also fits."
+                },
+                {
+                  "id": "r63",
+                  "type": "WORD",
+                  "prompt": "11",
+                  "options": null,
+                  "answers": [
+                    "that",
+                    "which"
+                  ],
+                  "explanation": "Relativo para una cosa (el grupo): that o which.",
+                  "explanationEn": "Relative pronoun for a thing (the group): that or which."
+                },
+                {
+                  "id": "r64",
+                  "type": "WORD",
+                  "prompt": "12",
+                  "options": null,
+                  "answers": [
+                    "where"
+                  ],
+                  "explanation": "Where para un lugar (Florence) con una frase completa detrás.",
+                  "explanationEn": "Where for a place (Florence) followed by a full clause."
+                },
+                {
+                  "id": "r65",
+                  "type": "WORD",
+                  "prompt": "13",
+                  "options": null,
+                  "answers": [
+                    "what"
+                  ],
+                  "explanation": "What = lo que: most of what people said.",
+                  "explanationEn": "What = the things that: most of what people said."
+                },
+                {
+                  "id": "r66",
+                  "type": "WORD",
+                  "prompt": "14",
+                  "options": null,
+                  "answers": [
+                    "at"
+                  ],
+                  "explanation": "Be good at + -ing = darse bien algo.",
+                  "explanationEn": "Be good at + -ing."
+                },
+                {
+                  "id": "r67",
+                  "type": "WORD",
+                  "prompt": "15",
+                  "options": null,
+                  "answers": [
+                    "what"
+                  ],
+                  "explanation": "What is more = además. Expresión fija.",
+                  "explanationEn": "What is more = also, and more importantly."
+                },
+                {
+                  "id": "r68",
+                  "type": "WORD",
+                  "prompt": "16",
+                  "options": null,
+                  "answers": [
+                    "of"
+                  ],
+                  "explanation": "Every minute of it = cada minuto de ello.",
+                  "explanationEn": "Every minute of it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "title": "Part 3",
+          "instructions": "Change the word in capitals next to each gap so that it fits the text.",
+          "passage": "Learning to switch off\n\nMost of us check our phones dozens of times a day, and for many people a day without a screen seems almost (17) ____. But a growing number of people are choosing to take a 'digital detox', switching off their devices for a weekend or even a month.\n\nThose who have tried it often describe a strong feeling of (18) ____ during the first day or two. After that, however, most report a noticeable (19) ____ in their sleep and their mood. Some even say they had forgotten how (20) ____ a long conversation without interruptions could be.\n\nExperts warn that a detox is not a magic solution. 'Technology itself isn't the problem,' explains one researcher. 'What matters is our (21) ____ with it.' She suggests small changes, such as keeping phones out of the bedroom, which are much more (22) ____ for most people than giving them up completely.\n\nIt is also (23) ____ that we will return to a world without smartphones, so learning to use them (24) ____ may be the most useful skill of all.",
+          "choices": null,
+          "items": [
+            {
+              "id": "r17",
+              "type": "WORD",
+              "prompt": "17",
+              "options": null,
+              "answers": [
+                "impossible"
+              ],
+              "explanation": "Hace falta un adjetivo (seems almost + adjetivo) y negativo por el sentido: un día sin pantallas parece casi imposible. POSSIBLE → impossible.",
+              "explanationEn": "We need an adjective (seems almost + adjective), and a negative one from the meaning: a day without screens seems almost impossible. POSSIBLE → impossible.",
+              "keyword": "POSSIBLE"
+            },
+            {
+              "id": "r18",
+              "type": "WORD",
+              "prompt": "18",
+              "options": null,
+              "answers": [
+                "anxiety"
+              ],
+              "explanation": "Después de 'a feeling of' va un nombre: ANXIOUS → anxiety (ansiedad).",
+              "explanationEn": "After 'a feeling of' we need a noun: ANXIOUS → anxiety.",
+              "keyword": "ANXIOUS"
+            },
+            {
+              "id": "r19",
+              "type": "WORD",
+              "prompt": "19",
+              "options": null,
+              "answers": [
+                "improvement"
+              ],
+              "explanation": "Después de 'a noticeable' (adjetivo) va un nombre: IMPROVE → improvement (una mejora).",
+              "explanationEn": "After 'a noticeable' (adjective) we need a noun: IMPROVE → improvement.",
+              "keyword": "IMPROVE"
+            },
+            {
+              "id": "r20",
+              "type": "WORD",
+              "prompt": "20",
+              "options": null,
+              "answers": [
+                "enjoyable"
+              ],
+              "explanation": "How + adjetivo + could be: qué agradable podía ser. ENJOY → enjoyable (que se disfruta).",
+              "explanationEn": "How + adjective + could be. ENJOY → enjoyable (pleasant).",
+              "keyword": "ENJOY"
+            },
+            {
+              "id": "r21",
+              "type": "WORD",
+              "prompt": "21",
+              "options": null,
+              "answers": [
+                "relationship"
+              ],
+              "explanation": "Después de 'our' va un nombre: our relationship with technology = nuestra relación con ella. 'Relation' se usa más en plural o entre países; con una persona o cosa, relationship.",
+              "explanationEn": "After 'our' we need a noun: our relationship with technology. 'Relation' is more for plural or formal uses; with a person or thing, relationship.",
+              "keyword": "RELATION"
+            },
+            {
+              "id": "r22",
+              "type": "WORD",
+              "prompt": "22",
+              "options": null,
+              "answers": [
+                "realistic"
+              ],
+              "explanation": "Much more + adjetivo: much more realistic = mucho más realista (fácil de cumplir). REAL → realistic.",
+              "explanationEn": "Much more + adjective: much more realistic = easier to actually do. REAL → realistic.",
+              "keyword": "REAL"
+            },
+            {
+              "id": "r23",
+              "type": "WORD",
+              "prompt": "23",
+              "options": null,
+              "answers": [
+                "unlikely"
+              ],
+              "explanation": "It is unlikely that... = es poco probable que... El sentido lo pide negativo: no vamos a volver a un mundo sin móviles, por eso hay que aprender a usarlos.",
+              "explanationEn": "It is unlikely that... The meaning needs a negative: we will not go back to a world without phones, so we must learn to use them.",
+              "keyword": "LIKE"
+            },
+            {
+              "id": "r24",
+              "type": "WORD",
+              "prompt": "24",
+              "options": null,
+              "answers": [
+                "wisely"
+              ],
+              "explanation": "Use them + adverbio (cómo se usan): WISE → wisely = con sensatez.",
+              "explanationEn": "Use them + adverb (how we use them): WISE → wisely = sensibly.",
+              "keyword": "WISE"
+            }
+          ],
+          "variants": [
+            {
+              "id": "part3b",
+              "title": "Part 3",
+              "instructions": "Change the word in capitals next to each gap so that it fits the text.",
+              "passage": "A year off\n\nTaking a year off between school and university has become an increasingly (17) ____ option for young people. Supporters argue that it helps students gain (18) ____ and develop a sense of (19) ____ before they start their degree. Many find (20) ____ for a few months to save money, and then use it to travel.\n\nCritics point out that travelling can be (21) ____, and that some students have (22) ____ getting back into the habit of studying after so long. Universities, however, are (23) ____ positive about gap years, provided that the time is spent (24) ____.",
+              "choices": null,
+              "items": [
+                {
+                  "id": "r69",
+                  "type": "WORD",
+                  "prompt": "17",
+                  "options": null,
+                  "answers": [
+                    "attractive"
+                  ],
+                  "explanation": "An increasingly + adjetivo + option: ATTRACT → attractive (atractiva).",
+                  "explanationEn": "An increasingly + adjective + option: ATTRACT → attractive.",
+                  "keyword": "ATTRACT"
+                },
+                {
+                  "id": "r70",
+                  "type": "WORD",
+                  "prompt": "18",
+                  "options": null,
+                  "answers": [
+                    "confidence"
+                  ],
+                  "explanation": "Gain + nombre: CONFIDENT → confidence (confianza en uno mismo).",
+                  "explanationEn": "Gain + noun: CONFIDENT → confidence.",
+                  "keyword": "CONFIDENT"
+                },
+                {
+                  "id": "r71",
+                  "type": "WORD",
+                  "prompt": "19",
+                  "options": null,
+                  "answers": [
+                    "responsibility"
+                  ],
+                  "explanation": "A sense of + nombre: RESPONSIBLE → responsibility.",
+                  "explanationEn": "A sense of + noun: RESPONSIBLE → responsibility.",
+                  "keyword": "RESPONSIBLE"
+                },
+                {
+                  "id": "r72",
+                  "type": "WORD",
+                  "prompt": "20",
+                  "options": null,
+                  "answers": [
+                    "employment"
+                  ],
+                  "explanation": "Find + nombre: EMPLOY → employment (trabajo).",
+                  "explanationEn": "Find + noun: EMPLOY → employment.",
+                  "keyword": "EMPLOY"
+                },
+                {
+                  "id": "r73",
+                  "type": "WORD",
+                  "prompt": "21",
+                  "options": null,
+                  "answers": [
+                    "expensive"
+                  ],
+                  "explanation": "Can be + adjetivo: EXPENSE → expensive (caro).",
+                  "explanationEn": "Can be + adjective: EXPENSE → expensive.",
+                  "keyword": "EXPENSE"
+                },
+                {
+                  "id": "r74",
+                  "type": "WORD",
+                  "prompt": "22",
+                  "options": null,
+                  "answers": [
+                    "difficulty",
+                    "difficulties"
+                  ],
+                  "explanation": "Have difficulty + -ing = costar trabajo hacer algo: DIFFICULT → difficulty.",
+                  "explanationEn": "Have difficulty + -ing: DIFFICULT → difficulty.",
+                  "keyword": "DIFFICULT"
+                },
+                {
+                  "id": "r75",
+                  "type": "WORD",
+                  "prompt": "23",
+                  "options": null,
+                  "answers": [
+                    "generally"
+                  ],
+                  "explanation": "Antes de un adjetivo (positive) va un adverbio: GENERAL → generally.",
+                  "explanationEn": "Before an adjective (positive) we need an adverb: GENERAL → generally.",
+                  "keyword": "GENERAL"
+                },
+                {
+                  "id": "r76",
+                  "type": "WORD",
+                  "prompt": "24",
+                  "options": null,
+                  "answers": [
+                    "productively"
+                  ],
+                  "explanation": "Spent + adverbio (cómo se pasa el tiempo): PRODUCE → productively.",
+                  "explanationEn": "Spent + adverb (how the time is spent): PRODUCE → productively.",
+                  "keyword": "PRODUCE"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "title": "Part 4",
+          "instructions": "Rewrite each sentence so it means the same, using the key word as it is. Use two to five words, counting the key word. Each question is worth 2 marks.",
+          "passage": null,
+          "choices": null,
+          "items": [
+            {
+              "id": "r25",
+              "type": "TRANSFORMATION",
+              "prompt": "I haven't been to the cinema for six months.",
+              "options": null,
+              "keyword": "LAST",
+              "sentence": "It's six months ____ to the cinema.",
+              "answers": [
+                "since i last went",
+                "since i went last"
+              ],
+              "points": 2,
+              "explanation": "It's + tiempo + since + sujeto + last + pasado simple = hace ... que no ... : It's six months since I last went (hace seis meses que no voy).",
+              "explanationEn": "It's + time + since + subject + last + past simple: It's six months since I last went."
+            },
+            {
+              "id": "r26",
+              "type": "TRANSFORMATION",
+              "prompt": "People say that the castle was built in the 12th century.",
+              "options": null,
+              "keyword": "SAID",
+              "sentence": "The castle ____ built in the 12th century.",
+              "answers": [
+                "is said to have been"
+              ],
+              "points": 2,
+              "explanation": "Pasiva con verbos de opinión: the castle is said to have been built. 'Is said' porque la gente lo dice ahora; 'to have been' porque la construcción es del pasado.",
+              "explanationEn": "Passive with reporting verbs: the castle is said to have been built. 'Is said' because people say it now; 'to have been' because the building happened in the past."
+            },
+            {
+              "id": "r27",
+              "type": "TRANSFORMATION",
+              "prompt": "It wasn't necessary for us to bring food because there was a café.",
+              "options": null,
+              "keyword": "NEED",
+              "sentence": "We ____ food because there was a café.",
+              "answers": [
+                "didn't need to bring",
+                "did not need to bring",
+                "needn't have brought",
+                "need not have brought"
+              ],
+              "points": 2,
+              "explanation": "It wasn't necessary = didn't need to (no hacía falta). También vale needn't have brought (lo trajimos y no hacía falta).",
+              "explanationEn": "It wasn't necessary = didn't need to. Needn't have brought is also correct (we brought it, but it wasn't necessary)."
+            },
+            {
+              "id": "r28",
+              "type": "TRANSFORMATION",
+              "prompt": "I'd prefer you not to tell anyone about this.",
+              "options": null,
+              "keyword": "RATHER",
+              "sentence": "I'd ____ anyone about this.",
+              "answers": [
+                "rather you didn't tell",
+                "rather you did not tell"
+              ],
+              "points": 2,
+              "explanation": "I'd rather + persona + pasado = preferiría que alguien...: I'd rather you didn't tell anyone. Con otra persona, el verbo va en pasado aunque hable del presente.",
+              "explanationEn": "I'd rather + person + past simple: I'd rather you didn't tell anyone. With another person, the verb is in the past even though it refers to now."
+            },
+            {
+              "id": "r29",
+              "type": "TRANSFORMATION",
+              "prompt": "Sara regrets not studying harder for the exam.",
+              "options": null,
+              "keyword": "WISHES",
+              "sentence": "Sara ____ harder for the exam.",
+              "answers": [
+                "wishes she had studied",
+                "wishes she'd studied",
+                "wishes that she had studied"
+              ],
+              "points": 2,
+              "explanation": "Para lamentar algo del pasado: wish + past perfect. Sara wishes she had studied harder = ojalá hubiera estudiado más.",
+              "explanationEn": "To regret something in the past: wish + past perfect. Sara wishes she had studied harder."
+            },
+            {
+              "id": "r30",
+              "type": "TRANSFORMATION",
+              "prompt": "The concert was cancelled because of the bad weather.",
+              "options": null,
+              "keyword": "CALLED",
+              "sentence": "The concert ____ the bad weather.",
+              "answers": [
+                "was called off because of",
+                "was called off due to",
+                "was called off owing to"
+              ],
+              "points": 2,
+              "explanation": "Call off = cancelar. En pasiva: was called off, y después because of (o due to / owing to) the bad weather.",
+              "explanationEn": "Call off = cancel. In the passive: was called off, followed by because of (or due to / owing to) the bad weather."
+            }
+          ],
+          "variants": [
+            {
+              "id": "part4b",
+              "title": "Part 4",
+              "instructions": "Rewrite each sentence so it means the same, using the key word as it is. Use two to five words, counting the key word. Each question is worth 2 marks.",
+              "passage": null,
+              "choices": null,
+              "items": [
+                {
+                  "id": "r77",
+                  "type": "TRANSFORMATION",
+                  "prompt": "I last saw Tom three years ago.",
+                  "options": null,
+                  "keyword": "SEEN",
+                  "sentence": "I ____ three years.",
+                  "answers": [
+                    "haven't seen Tom for",
+                    "have not seen Tom for"
+                  ],
+                  "points": 2,
+                  "explanation": "Last ... ago = no ... desde hace: presente perfecto negativo + for: I haven't seen Tom for three years.",
+                  "explanationEn": "Last ... ago becomes the negative present perfect + for: I haven't seen Tom for three years."
+                },
+                {
+                  "id": "r78",
+                  "type": "TRANSFORMATION",
+                  "prompt": "It was such a difficult test that nobody passed.",
+                  "options": null,
+                  "keyword": "SO",
+                  "sentence": "The test ____ nobody passed.",
+                  "answers": [
+                    "was so difficult that",
+                    "was so difficult"
+                  ],
+                  "points": 2,
+                  "explanation": "Such a + adjetivo + nombre = so + adjetivo: the test was so difficult that...",
+                  "explanationEn": "Such a + adjective + noun = so + adjective: the test was so difficult that..."
+                },
+                {
+                  "id": "r79",
+                  "type": "TRANSFORMATION",
+                  "prompt": "'Don't touch the paintings,' the guard told us.",
+                  "options": null,
+                  "keyword": "NOT",
+                  "sentence": "The guard told us ____ the paintings.",
+                  "answers": [
+                    "not to touch"
+                  ],
+                  "points": 2,
+                  "explanation": "Orden negativa en estilo indirecto: tell someone not to + verbo.",
+                  "explanationEn": "Negative order in reported speech: tell someone not to + verb."
+                },
+                {
+                  "id": "r80",
+                  "type": "TRANSFORMATION",
+                  "prompt": "I'm sure she forgot about the meeting.",
+                  "options": null,
+                  "keyword": "MUST",
+                  "sentence": "She ____ about the meeting.",
+                  "answers": [
+                    "must have forgotten"
+                  ],
+                  "points": 2,
+                  "explanation": "Estar seguro de algo pasado: must have + participio (forgotten).",
+                  "explanationEn": "Certainty about the past: must have + past participle (forgotten)."
+                },
+                {
+                  "id": "r81",
+                  "type": "TRANSFORMATION",
+                  "prompt": "They're building a new bridge over the river.",
+                  "options": null,
+                  "keyword": "BEING",
+                  "sentence": "A new bridge ____ over the river.",
+                  "answers": [
+                    "is being built"
+                  ],
+                  "points": 2,
+                  "explanation": "Pasiva del presente continuo: is being + participio.",
+                  "explanationEn": "Present continuous passive: is being + past participle."
+                },
+                {
+                  "id": "r82",
+                  "type": "TRANSFORMATION",
+                  "prompt": "I didn't go to the party because I was ill.",
+                  "options": null,
+                  "keyword": "IF",
+                  "sentence": "I would have gone to the party ____ ill.",
+                  "answers": [
+                    "if i hadn't been",
+                    "if i had not been"
+                  ],
+                  "points": 2,
+                  "explanation": "Tercer condicional: would have gone + if + past perfect (if I hadn't been ill).",
+                  "explanationEn": "Third conditional: would have gone + if + past perfect (if I hadn't been ill)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part5",
+          "title": "Part 5",
+          "instructions": "Read an article by someone who edited programmes for a local radio station and pick the best answer (A, B, C or D) to each question.",
+          "passage": "The day I learnt to listen\n\nWhen I first joined the local radio station as a volunteer, I was given the job nobody else wanted: editing the overnight phone-in show. Every morning I would arrive to find three hours of recordings waiting for me, full of callers who rambled, coughed and occasionally forgot why they had called. My task was to cut them down into a tidy one-hour programme for the weekend repeat.\n\nAt first I attacked the recordings like a gardener with a hedge. Anything that didn't seem to go anywhere was removed. Pauses disappeared, repetitions vanished, and the hesitant 'ums' and 'ers' were deleted by the hundred. I was proud of how smooth the programmes sounded, and I assumed the station manager, Gloria, would be too.\n\nShe wasn't. After listening to my third edit, she called me into her office and played me two versions of the same call: my edited one and the original. In the original, an elderly man took almost a minute to explain that his wife had died the previous spring. He stopped several times, started sentences he didn't finish, and at one point simply said nothing for nearly ten seconds. In my version, the whole thing took fifteen seconds and sounded like a weather report.\n\n'You've kept the words,' Gloria said, 'but you've thrown away the meaning.' I wanted to argue that listeners didn't have time for long silences, but I couldn't. The original was painful to listen to, and it was also the most honest thing I had heard all week.\n\nFrom then on, I edited differently. Before cutting anything, I asked myself whether the pause or the repetition was telling the listener something. Often it was: nerves, embarrassment, the effort of finding the right word. Sometimes, of course, a caller really was just wandering off the subject, and those parts still went. But I stopped treating every imperfection as a mistake.\n\nThe programmes became longer and, according to the listener figures, more popular. People wrote in to say the show felt like 'real people talking', which was exactly what it was. I am still slightly embarrassed by how long it took me to see something so obvious.\n\nYears later, I now train new volunteers myself. The first exercise I give them is the one Gloria gave me: two versions of the same recording, and a single question. Which one would you rather listen to? Almost nobody chooses the tidy one.",
+          "choices": null,
+          "items": [
+            {
+              "id": "r31",
+              "type": "CHOICE",
+              "prompt": "What does the writer say about the first job they were given at the station?",
+              "options": [
+                "It was more difficult than they had been told.",
+                "None of the other volunteers wanted to do it.",
+                "It was the most important task at the station.",
+                "It needed technical skills they did not have."
+              ],
+              "answers": [
+                "None of the other volunteers wanted to do it."
+              ],
+              "explanation": "Lo dice al principio: 'the job nobody else wanted' (el trabajo que nadie más quería). No dice que fuera más difícil de lo esperado ni que le faltaran conocimientos técnicos.",
+              "explanationEn": "It says so at the start: 'the job nobody else wanted'. It does not say it was harder than expected or that the writer lacked technical skills."
+            },
+            {
+              "id": "r32",
+              "type": "CHOICE",
+              "prompt": "In the second paragraph, the image of 'a gardener with a hedge' suggests that, at first, the writer",
+              "options": [
+                "worked slowly and carefully.",
+                "cut a great deal without much thought.",
+                "enjoyed the physical side of the work.",
+                "followed instructions from the manager."
+              ],
+              "answers": [
+                "cut a great deal without much thought."
+              ],
+              "explanation": "Un jardinero con un seto corta todo lo que sobresale. Lo confirma lo que sigue: quitaba todo lo que 'didn't seem to go anywhere' y borraba los 'ums' 'by the hundred' (a cientos).",
+              "explanationEn": "A gardener with a hedge cuts off everything that sticks out. The next sentences confirm it: anything that 'didn't seem to go anywhere' was removed, and the 'ums' went 'by the hundred'."
+            },
+            {
+              "id": "r33",
+              "type": "CHOICE",
+              "prompt": "Why did Gloria play the writer two versions of the call?",
+              "options": [
+                "to point out a technical error in the edit",
+                "to prove that the original was too long for the programme",
+                "to make the writer realise what the editing had lost",
+                "to compare the writer's work with another volunteer's"
+              ],
+              "answers": [
+                "to make the writer realise what the editing had lost"
+              ],
+              "explanation": "Su frase lo explica: 'You've kept the words, but you've thrown away the meaning' (has guardado las palabras, pero has tirado el significado). No habla de errores técnicos ni de otro voluntario.",
+              "explanationEn": "Her words explain it: 'You've kept the words, but you've thrown away the meaning.' She mentions no technical error and no other volunteer."
+            },
+            {
+              "id": "r34",
+              "type": "CHOICE",
+              "prompt": "How did the writer react to Gloria's comment?",
+              "options": [
+                "angry that she did not understand the listeners",
+                "unable to defend their way of editing",
+                "relieved that she was not more critical",
+                "confused about what she meant"
+              ],
+              "answers": [
+                "unable to defend their way of editing"
+              ],
+              "explanation": "'I wanted to argue ... but I couldn't': quería defenderse pero no pudo, porque el original era lo más sincero que había oído. No dice que se enfadara ni que no la entendiera.",
+              "explanationEn": "'I wanted to argue ... but I couldn't': the writer wanted to defend the edit but could not, because the original was the most honest thing they had heard. There is no anger or confusion."
+            },
+            {
+              "id": "r35",
+              "type": "CHOICE",
+              "prompt": "After the meeting with Gloria, the writer",
+              "options": [
+                "kept every pause and repetition in the recordings.",
+                "stopped editing the calls altogether.",
+                "thought about the purpose of each pause before removing it.",
+                "asked callers to speak more clearly."
+              ],
+              "answers": [
+                "thought about the purpose of each pause before removing it."
+              ],
+              "explanation": "'Before cutting anything, I asked myself whether the pause ... was telling the listener something.' No lo guardaba todo: lo que se iba del tema 'still went' (se seguía quitando).",
+              "explanationEn": "'Before cutting anything, I asked myself whether the pause ... was telling the listener something.' Not everything was kept: callers wandering off the subject 'still went'."
+            },
+            {
+              "id": "r36",
+              "type": "CHOICE",
+              "prompt": "What does the final paragraph show?",
+              "options": [
+                "The writer has forgotten the lesson from Gloria.",
+                "The writer uses their own experience to teach others.",
+                "New volunteers usually prefer the edited recording.",
+                "Gloria still works at the radio station."
+              ],
+              "answers": [
+                "The writer uses their own experience to teach others."
+              ],
+              "explanation": "Ahora forma a voluntarios con el mismo ejercicio que le puso Gloria. Casi nadie elige la versión limpia ('Almost nobody chooses the tidy one'), así que C es al revés.",
+              "explanationEn": "The writer now trains volunteers with the same exercise Gloria used. Almost nobody chooses the tidy version, so C is the opposite."
+            }
+          ],
+          "variants": [
+            {
+              "id": "part5b",
+              "title": "Part 5",
+              "instructions": "Read an article by someone who trained as a clockmaker and pick the best answer (A, B, C or D) to each question.",
+              "passage": "Learning to listen to clocks\n\nWhen I told my parents I wanted to leave university to train as a clockmaker, my father went very quiet. He had paid for two years of my engineering degree, and I think he imagined me designing bridges, not repairing antiques in a workshop the size of a kitchen. My mother simply asked whether I had thought about how I would earn a living.\n\nIt was a fair question. Only a handful of people in the country still repair mechanical clocks, and most of them are well over sixty. That, in fact, was what attracted me. When I visited the workshop of Mr Okafor, who would become my teacher, he told me he had been looking for an apprentice for nine years. 'Young people want everything to happen quickly,' he said. 'Clocks do not care what you want.'\n\nThe first six months were humbling. I spent most of my time cleaning tiny parts and was not allowed to touch a single customer's clock. When I complained, Mr Okafor handed me a box of broken watches and told me to come back when I could make one of them work. It took me seven weeks.\n\nWhat surprised me most was how much of the job involves listening. An experienced clockmaker can tell what is wrong with a clock simply from the rhythm of its tick. At first I heard nothing but noise; now I can hear when a clock is 'tired', as Mr Okafor puts it, long before it stops.\n\nThree years on, I have my own customers, though I still share the workshop. I earn less than my friends who finished their degrees, and I probably always will. But I have never once looked at my watch and wished the day would end faster, which, for a clockmaker, is perhaps the best compliment a job can receive.",
+              "choices": null,
+              "items": [
+                {
+                  "id": "r83",
+                  "type": "CHOICE",
+                  "prompt": "How did the writer's father react to the decision?",
+                  "options": [
+                    "He was openly angry.",
+                    "He said very little.",
+                    "He suggested a different career."
+                  ],
+                  "answers": [
+                    "He said very little."
+                  ],
+                  "explanation": "'My father went very quiet': se quedó callado. No dice que se enfadara ni que propusiera otra carrera.",
+                  "explanationEn": "'My father went very quiet.' He didn't get angry or suggest another career."
+                },
+                {
+                  "id": "r84",
+                  "type": "CHOICE",
+                  "prompt": "Why was the writer attracted to the job?",
+                  "options": [
+                    "Few young people do it.",
+                    "It is well paid.",
+                    "Mr Okafor was famous."
+                  ],
+                  "answers": [
+                    "Few young people do it."
+                  ],
+                  "explanation": "Casi todos los relojeros tienen más de sesenta años: 'That, in fact, was what attracted me'.",
+                  "explanationEn": "Most clockmakers are over sixty: 'That, in fact, was what attracted me.'"
+                },
+                {
+                  "id": "r85",
+                  "type": "CHOICE",
+                  "prompt": "What does Mr Okafor mean by 'Clocks do not care what you want'?",
+                  "options": [
+                    "The work cannot be rushed.",
+                    "Customers are difficult to please.",
+                    "Clocks matter less than people."
+                  ],
+                  "answers": [
+                    "The work cannot be rushed."
+                  ],
+                  "explanation": "Lo dice justo después de que los jóvenes lo quieren todo rápido: con los relojes hay que tener paciencia.",
+                  "explanationEn": "He says it right after 'Young people want everything to happen quickly': clocks need patience."
+                },
+                {
+                  "id": "r86",
+                  "type": "CHOICE",
+                  "prompt": "Why did Mr Okafor give the writer a box of broken watches?",
+                  "options": [
+                    "to punish the writer for complaining",
+                    "to see if the writer was ready for more",
+                    "to sell them to customers"
+                  ],
+                  "answers": [
+                    "to see if the writer was ready for more"
+                  ],
+                  "explanation": "'Come back when I could make one of them work': era una prueba antes de tocar relojes de clientes.",
+                  "explanationEn": "'Come back when I could make one of them work': a test before touching customers' clocks."
+                },
+                {
+                  "id": "r87",
+                  "type": "CHOICE",
+                  "prompt": "What does the writer say about listening?",
+                  "options": [
+                    "It is the hardest skill to learn.",
+                    "Experts can find problems from the sound.",
+                    "Most clocks are too noisy to work with."
+                  ],
+                  "answers": [
+                    "Experts can find problems from the sound."
+                  ],
+                  "explanation": "'An experienced clockmaker can tell what is wrong with a clock simply from the rhythm of its tick.'",
+                  "explanationEn": "'An experienced clockmaker can tell what is wrong with a clock simply from the rhythm of its tick.'"
+                },
+                {
+                  "id": "r88",
+                  "type": "CHOICE",
+                  "prompt": "How does the writer feel about the job now?",
+                  "options": [
+                    "They regret leaving university.",
+                    "They enjoy it even though they earn less.",
+                    "They want to open their own workshop soon."
+                  ],
+                  "answers": [
+                    "They enjoy it even though they earn less."
+                  ],
+                  "explanation": "Gana menos que sus amigos, pero nunca ha deseado que el día acabara antes: le gusta su trabajo.",
+                  "explanationEn": "The writer earns less than friends but never wishes the day would end faster: they enjoy it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part6",
+          "title": "Part 6",
+          "instructions": "Read an article about a couple who restored an old canal boat. Six sentences are missing: put the right one (A–G) in each gap. One sentence is not needed.",
+          "passage": "Life on the water\n\nWhen Tom and Priya Shah bought a rusty canal boat for less than the price of a second-hand car, their friends thought they had lost their minds. The boat had no engine, no kitchen, and a hole in the roof large enough to put your head through. 'We knew it would be hard work,' says Priya. (37) ____\n\nThe first winter was the worst. With no heating on board, the couple spent most weekends wearing gloves and drinking endless cups of tea from a flask. (38) ____ By spring, the roof was watertight and a small wood-burning stove had been fitted.\n\nMoney was a constant worry. Rather than paying professionals, Tom taught himself basic welding from online videos and practised on scrap metal before going anywhere near the boat. (39) ____ 'The first few attempts were terrible,' he admits, 'but every one was a little less terrible than the last.'\n\nTheir neighbours on the canal turned out to be their greatest help. (40) ____ One retired engineer spent three afternoons helping them rebuild a second-hand engine, refusing to accept anything in return except dinner.\n\nAfter two years, the boat was finally ready to move. The couple now spend the summer months travelling through the countryside at walking pace. (41) ____ 'You see things you'd never notice from a car,' says Tom. 'Herons, old bridges, villages that haven't changed in a century.'\n\nThey admit that the lifestyle is not for everyone. Space is tight, water has to be carefully managed, and a broken pump can ruin a whole week. (42) ____ 'We spent two years building this home,' says Priya. 'We're not giving it up now.'",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Even so, neither of them has any plans to return to life on land."
+            },
+            {
+              "letter": "B",
+              "text": "What we hadn't realised was just how hard."
+            },
+            {
+              "letter": "C",
+              "text": "Slowly, though, they started to make progress."
+            },
+            {
+              "letter": "D",
+              "text": "Almost everyone, it seemed, had a tool to lend or a piece of advice to offer."
+            },
+            {
+              "letter": "E",
+              "text": "It was a slow way to learn, but it saved them thousands of pounds."
+            },
+            {
+              "letter": "F",
+              "text": "At that speed, a journey of fifty kilometres can take three days."
+            },
+            {
+              "letter": "G",
+              "text": "In the end, they sold the boat to another young couple."
+            }
+          ],
+          "items": [
+            {
+              "id": "r37",
+              "type": "SHARED",
+              "prompt": "37",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "Sigue la frase de Priya: 'We knew it would be hard work' → 'What we hadn't realised was just how hard' (lo que no sabíamos era cuánto). 'Hard' repite la idea.",
+              "explanationEn": "It continues Priya's words: 'We knew it would be hard work' → 'What we hadn't realised was just how hard.' 'Hard' picks up the same idea."
+            },
+            {
+              "id": "r38",
+              "type": "SHARED",
+              "prompt": "38",
+              "options": null,
+              "answers": [
+                "C"
+              ],
+              "explanation": "Después de lo malo del primer invierno, 'Slowly, though' (aun así, poco a poco) da paso a lo que lograron: 'By spring, the roof was watertight'.",
+              "explanationEn": "After the hard first winter, 'Slowly, though' leads to what they achieved: 'By spring, the roof was watertight'."
+            },
+            {
+              "id": "r39",
+              "type": "SHARED",
+              "prompt": "39",
+              "options": null,
+              "answers": [
+                "E"
+              ],
+              "explanation": "'It' se refiere a aprender a soldar con vídeos y practicando: una forma lenta, pero que les ahorró dinero. Encaja con 'Money was a constant worry' y con los primeros intentos malos que vienen después.",
+              "explanationEn": "'It' refers to learning welding from videos and practising: slow, but it saved money. It fits 'Money was a constant worry' and the bad first attempts that follow."
+            },
+            {
+              "id": "r40",
+              "type": "SHARED",
+              "prompt": "40",
+              "options": null,
+              "answers": [
+                "D"
+              ],
+              "explanation": "Los vecinos fueron su mayor ayuda: casi todos tenían una herramienta o un consejo. El ingeniero jubilado que viene después es un ejemplo.",
+              "explanationEn": "The neighbours were their greatest help: almost everyone had a tool or advice. The retired engineer that follows is one example."
+            },
+            {
+              "id": "r41",
+              "type": "SHARED",
+              "prompt": "41",
+              "options": null,
+              "answers": [
+                "F"
+              ],
+              "explanation": "'At that speed' se refiere a 'at walking pace' (al paso de una persona). Por eso tardan tres días en hacer cincuenta kilómetros.",
+              "explanationEn": "'At that speed' refers to 'at walking pace', which is why fifty kilometres can take three days."
+            },
+            {
+              "id": "r42",
+              "type": "SHARED",
+              "prompt": "42",
+              "options": null,
+              "answers": [
+                "A"
+              ],
+              "explanation": "'Even so' (aun así) contrasta los problemas (poco espacio, el agua, la bomba) con que no quieren volver a tierra. La cita final lo confirma: 'We're not giving it up now'. G sobra: no han vendido el barco.",
+              "explanationEn": "'Even so' contrasts the problems (little space, water, the pump) with the fact that they will not go back to land. The final quote confirms it. G is the extra sentence: they have not sold the boat."
+            }
+          ],
+          "variants": [
+            {
+              "id": "part6b",
+              "title": "Part 6",
+              "instructions": "Read an article about a town that closed its centre to cars. Six sentences are missing: put the right one (A–G) in each gap. One sentence is not needed.",
+              "passage": "A day without cars\n\nLast September, the small town of Hollin closed its centre to traffic for a whole Sunday. The idea came from a group of parents who were worried about how dangerous the main street had become. (37) ____\n\nAt first, many shopkeepers were strongly against the plan. They feared that customers would simply stay at home if they could not park outside the shops. (38) ____ In fact, several cafés reported their busiest day of the year.\n\nWithout cars, the streets quickly filled with people. Children rode bikes down the middle of the road, and musicians played on corners where vans usually unloaded. (39) ____ 'You could hear birds,' one resident said. 'I'd forgotten there were birds in the town centre.'\n\nNot everything went smoothly. (40) ____ Volunteers with electric buggies were organised to help them, but there were not enough, and some people had to wait over an hour.\n\nThe council has since asked residents what they thought. (41) ____ Most of the complaints came from people living just outside the centre, whose streets became busier as drivers looked for other routes.\n\nThe experiment will be repeated next year, this time once a month. (42) ____ 'It's not about being against cars,' says one of the parents who started the campaign. 'It's about remembering what a street can be.'",
+              "choices": [
+                {
+                  "letter": "A",
+                  "text": "The council agreed to try it once, as an experiment."
+                },
+                {
+                  "letter": "B",
+                  "text": "Over seventy per cent said they would like to see it happen again."
+                },
+                {
+                  "letter": "C",
+                  "text": "As a result, the main street was reopened to buses."
+                },
+                {
+                  "letter": "D",
+                  "text": "Elderly residents who depended on their cars found it hard to reach the centre."
+                },
+                {
+                  "letter": "E",
+                  "text": "If it is a success, the organisers hope to make the change permanent."
+                },
+                {
+                  "letter": "F",
+                  "text": "Those fears turned out to be unfounded."
+                },
+                {
+                  "letter": "G",
+                  "text": "The lack of noise was the thing many people noticed most."
+                }
+              ],
+              "items": [
+                {
+                  "id": "r89",
+                  "type": "SHARED",
+                  "prompt": "37",
+                  "options": null,
+                  "answers": [
+                    "A"
+                  ],
+                  "explanation": "Después de contar de quién fue la idea, 'The council agreed to try it once' explica cómo se hizo.",
+                  "explanationEn": "After saying whose idea it was, 'The council agreed to try it once' explains how it happened."
+                },
+                {
+                  "id": "r90",
+                  "type": "SHARED",
+                  "prompt": "38",
+                  "options": null,
+                  "answers": [
+                    "F"
+                  ],
+                  "explanation": "'Those fears' = el miedo de los tenderos a perder clientes. Lo que sigue ('In fact, several cafés...') lo confirma.",
+                  "explanationEn": "'Those fears' are the shopkeepers' fears of losing customers; 'In fact, several cafés...' confirms they were wrong."
+                },
+                {
+                  "id": "r91",
+                  "type": "SHARED",
+                  "prompt": "39",
+                  "options": null,
+                  "answers": [
+                    "G"
+                  ],
+                  "explanation": "La falta de ruido enlaza con la cita: 'You could hear birds'.",
+                  "explanationEn": "The lack of noise links to the quote: 'You could hear birds'."
+                },
+                {
+                  "id": "r92",
+                  "type": "SHARED",
+                  "prompt": "40",
+                  "options": null,
+                  "answers": [
+                    "D"
+                  ],
+                  "explanation": "'Not everything went smoothly' + los mayores que no podían llegar; 'them' en la frase siguiente son esos mayores.",
+                  "explanationEn": "'Not everything went smoothly' + elderly residents; 'them' in the next sentence refers to them."
+                },
+                {
+                  "id": "r93",
+                  "type": "SHARED",
+                  "prompt": "41",
+                  "options": null,
+                  "answers": [
+                    "B"
+                  ],
+                  "explanation": "Tras preguntar a los vecinos, el resultado: más del setenta por ciento quiere repetir. Luego vienen las quejas.",
+                  "explanationEn": "After asking residents, the result: over seventy per cent want it again. The complaints come next."
+                },
+                {
+                  "id": "r94",
+                  "type": "SHARED",
+                  "prompt": "42",
+                  "options": null,
+                  "answers": [
+                    "E"
+                  ],
+                  "explanation": "Se repetirá una vez al mes y, si sale bien, quieren que sea permanente. C sobra: el centro no se reabrió.",
+                  "explanationEn": "It will happen monthly and, if it works, they hope to make it permanent. C is extra: the street was not reopened."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part7",
+          "title": "Part 7",
+          "instructions": "Read about four people who changed career and decide who (A–D) each statement is about. You can choose the same person more than once.",
+          "passage": null,
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Lena (accountant → baker): For six years I worked as an accountant for a large firm. The salary was good, but I spent most evenings baking just to relax, and eventually friends started asking me to make cakes for their weddings. I didn't jump straight away; I spent a year working weekends in a bakery to see whether I would still enjoy it as a job. I did. The hardest part now is the hours – I start at four in the morning – and I earn about half what I used to. But I've never once woken up dreading the day ahead."
+            },
+            {
+              "letter": "B",
+              "text": "Marcus (lawyer → primary school teacher): Law was what my parents expected of me, and I never really questioned it. I was good at it, too, but after a while I realised I didn't care whether my clients won or lost. A friend persuaded me to volunteer at a reading club for children, and I was hooked almost immediately. Retraining took two years, and going back to being a student at thirty was humbling – I was the oldest in every class. The children don't care about any of that, though. What surprised me is how exhausting teaching is: I thought law was tiring, but nothing compares to a day with thirty seven-year-olds."
+            },
+            {
+              "letter": "C",
+              "text": "Aiko (engineer → tour guide): I designed bridges for eight years, and I still love engineering. The problem was that I spent all day in front of a screen and hardly spoke to anyone. When the company offered voluntary redundancy, I took the money and trained as a guide in my home city. Now I walk visitors around the old town, and I often explain how the historic buildings were constructed, so my old knowledge is far from wasted. Some former colleagues thought I was mad to leave a secure job, and my income is certainly less predictable – in winter there are very few tourists."
+            },
+            {
+              "letter": "D",
+              "text": "Sam (journalist → carpenter): I'd written about other people's lives for a newspaper for ten years when the paper suddenly closed. Losing my job was a shock, but it forced me to think about what I actually wanted. I'd always made furniture as a hobby in my garage, so I took a short course and started selling pieces online. It was slow at first; for six months I barely sold anything and seriously considered giving up. What kept me going was the satisfaction of making something you can touch. Unlike an article, a table is still there the next day."
+            }
+          ],
+          "items": [
+            {
+              "id": "r43",
+              "type": "SHARED",
+              "prompt": "Which person tried out the new work part-time before changing career?",
+              "options": null,
+              "answers": [
+                "A"
+              ],
+              "explanation": "Lena trabajó un año los fines de semana en una panadería 'to see whether I would still enjoy it as a job' antes de cambiar.",
+              "explanationEn": "Lena worked weekends in a bakery for a year 'to see whether I would still enjoy it as a job' before changing."
+            },
+            {
+              "id": "r44",
+              "type": "SHARED",
+              "prompt": "Which person chose their first career mainly because of what others wanted?",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "Marcus: 'Law was what my parents expected of me, and I never really questioned it' (era lo que esperaban sus padres).",
+              "explanationEn": "Marcus: 'Law was what my parents expected of me, and I never really questioned it.'"
+            },
+            {
+              "id": "r45",
+              "type": "SHARED",
+              "prompt": "Which person still makes use of knowledge from their previous job?",
+              "options": null,
+              "answers": [
+                "C"
+              ],
+              "explanation": "Aiko explica cómo se construyeron los edificios históricos: 'my old knowledge is far from wasted' (no se ha perdido nada).",
+              "explanationEn": "Aiko explains how the historic buildings were built: 'my old knowledge is far from wasted'."
+            },
+            {
+              "id": "r46",
+              "type": "SHARED",
+              "prompt": "Which person left their previous job partly because they had little contact with people?",
+              "options": null,
+              "answers": [
+                "C"
+              ],
+              "explanation": "Aiko: 'I spent all day in front of a screen and hardly spoke to anyone' (casi no hablaba con nadie).",
+              "explanationEn": "Aiko: 'I spent all day in front of a screen and hardly spoke to anyone.'"
+            },
+            {
+              "id": "r47",
+              "type": "SHARED",
+              "prompt": "Which person did not choose to leave their previous job?",
+              "options": null,
+              "answers": [
+                "D"
+              ],
+              "explanation": "A Sam no le dieron a elegir: el periódico cerró ('the paper suddenly closed'). Aiko, en cambio, aceptó un despido voluntario (voluntary redundancy).",
+              "explanationEn": "Sam had no choice: the paper closed. Aiko, on the other hand, accepted voluntary redundancy."
+            },
+            {
+              "id": "r48",
+              "type": "SHARED",
+              "prompt": "Which person found the new job more tiring than they had expected?",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "Marcus: 'What surprised me is how exhausting teaching is' (lo que le sorprendió es lo agotador que es). Lena habla de madrugar, pero no de una sorpresa.",
+              "explanationEn": "Marcus: 'What surprised me is how exhausting teaching is.' Lena mentions early starts, but not as a surprise."
+            },
+            {
+              "id": "r49",
+              "type": "SHARED",
+              "prompt": "Which person nearly gave up during the first months?",
+              "options": null,
+              "answers": [
+                "D"
+              ],
+              "explanation": "Sam: 'for six months I barely sold anything and seriously considered giving up' (pensó en serio dejarlo).",
+              "explanationEn": "Sam: 'for six months I barely sold anything and seriously considered giving up.'"
+            },
+            {
+              "id": "r50",
+              "type": "SHARED",
+              "prompt": "Which person says exactly how much less they earn now?",
+              "options": null,
+              "answers": [
+                "A"
+              ],
+              "explanation": "Lena gana 'about half what I used to' (más o menos la mitad). Aiko solo dice que sus ingresos son menos previsibles, no cuánto menos.",
+              "explanationEn": "Lena earns 'about half what I used to'. Aiko only says her income is less predictable, not how much less."
+            },
+            {
+              "id": "r51",
+              "type": "SHARED",
+              "prompt": "Which person felt uncomfortable about their age while retraining?",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "Marcus: volver a estudiar a los treinta 'was humbling – I was the oldest in every class' (era el mayor de todas las clases).",
+              "explanationEn": "Marcus: going back to studying at thirty 'was humbling – I was the oldest in every class'."
+            },
+            {
+              "id": "r52",
+              "type": "SHARED",
+              "prompt": "Which person values making something physical that lasts?",
+              "options": null,
+              "answers": [
+                "D"
+              ],
+              "explanation": "Sam: 'the satisfaction of making something you can touch ... a table is still there the next day'. Los pasteles de Lena se comen, no duran.",
+              "explanationEn": "Sam: 'the satisfaction of making something you can touch ... a table is still there the next day'. Lena's cakes get eaten; they do not last."
+            }
+          ],
+          "variants": [
+            {
+              "id": "part7b",
+              "title": "Part 7",
+              "instructions": "Read about four people who took an evening class and decide who (A–D) each statement is about. You can choose the same person more than once.",
+              "passage": null,
+              "choices": [
+                {
+                  "letter": "A",
+                  "text": "Nina (pottery): I signed up for pottery because my doctor suggested I find something to help me relax. I was hopeless at first – everything I made collapsed – but the teacher was incredibly patient. What I love now is that you can't think about anything else while your hands are in the clay. I've even sold a few bowls at a local market, which I never expected."
+                },
+                {
+                  "letter": "B",
+                  "text": "Tomás (Japanese): I took Japanese because I was planning a trip to Tokyo, but the trip was cancelled and I kept going anyway. The class was mostly people in their twenties, and at forty-five I felt a bit out of place at first. The hardest thing is the writing system; I practise for half an hour every morning before work. Next year I'm determined to finally make that trip."
+                },
+                {
+                  "letter": "C",
+                  "text": "Grace (photography): My brother gave me the course as a birthday present, and to be honest I wasn't very keen. I thought photography was just pointing your phone at things. The course completely changed how I look at the world around me – light, shadows, people's faces. The only downside was the price of the equipment, which was much more than I'd imagined."
+                },
+                {
+                  "letter": "D",
+                  "text": "Ravi (cooking): I'd been living on takeaways since I left home, and my flatmates finally persuaded me to do something about it. The class was in the evening after work, so I was often exhausted, but cooking turned out to be surprisingly satisfying. Now I cook for my flatmates every Sunday. I'm not a chef, but nobody has complained so far."
+                }
+              ],
+              "items": [
+                {
+                  "id": "r95",
+                  "type": "SHARED",
+                  "prompt": "Who started the class on medical advice?",
+                  "options": null,
+                  "answers": [
+                    "A"
+                  ],
+                  "explanation": "Nina: 'my doctor suggested I find something to help me relax'.",
+                  "explanationEn": "Nina: 'my doctor suggested I find something to help me relax'."
+                },
+                {
+                  "id": "r96",
+                  "type": "SHARED",
+                  "prompt": "Who carried on even though their first reason for the class disappeared?",
+                  "options": null,
+                  "answers": [
+                    "B"
+                  ],
+                  "explanation": "Tomás: el viaje se canceló 'and I kept going anyway'.",
+                  "explanationEn": "Tomás: the trip was cancelled 'and I kept going anyway'."
+                },
+                {
+                  "id": "r97",
+                  "type": "SHARED",
+                  "prompt": "Who was given the class as a gift?",
+                  "options": null,
+                  "answers": [
+                    "C"
+                  ],
+                  "explanation": "Grace: 'My brother gave me the course as a birthday present'.",
+                  "explanationEn": "Grace: 'My brother gave me the course as a birthday present'."
+                },
+                {
+                  "id": "r98",
+                  "type": "SHARED",
+                  "prompt": "Who felt different from the other students because of their age?",
+                  "options": null,
+                  "answers": [
+                    "B"
+                  ],
+                  "explanation": "Tomás: con 45 años entre gente de veinte, 'I felt a bit out of place'.",
+                  "explanationEn": "Tomás: at forty-five among people in their twenties, 'I felt a bit out of place'."
+                },
+                {
+                  "id": "r99",
+                  "type": "SHARED",
+                  "prompt": "Who found the class tiring because of when it took place?",
+                  "options": null,
+                  "answers": [
+                    "D"
+                  ],
+                  "explanation": "Ravi: era por la tarde después del trabajo, 'so I was often exhausted'.",
+                  "explanationEn": "Ravi: it was after work, 'so I was often exhausted'."
+                },
+                {
+                  "id": "r100",
+                  "type": "SHARED",
+                  "prompt": "Who has earned some money from their new skill?",
+                  "options": null,
+                  "answers": [
+                    "A"
+                  ],
+                  "explanation": "Nina: 'I've even sold a few bowls at a local market'.",
+                  "explanationEn": "Nina: 'I've even sold a few bowls at a local market'."
+                },
+                {
+                  "id": "r101",
+                  "type": "SHARED",
+                  "prompt": "Who was not enthusiastic about the class at first?",
+                  "options": null,
+                  "answers": [
+                    "C"
+                  ],
+                  "explanation": "Grace: 'to be honest I wasn't very keen'.",
+                  "explanationEn": "Grace: 'to be honest I wasn't very keen'."
+                },
+                {
+                  "id": "r102",
+                  "type": "SHARED",
+                  "prompt": "Who found the hobby more expensive than expected?",
+                  "options": null,
+                  "answers": [
+                    "C"
+                  ],
+                  "explanation": "Grace: el equipo costaba 'much more than I'd imagined'.",
+                  "explanationEn": "Grace: the equipment cost 'much more than I'd imagined'."
+                },
+                {
+                  "id": "r103",
+                  "type": "SHARED",
+                  "prompt": "Who says the activity stops them thinking about other things?",
+                  "options": null,
+                  "answers": [
+                    "A"
+                  ],
+                  "explanation": "Nina: 'you can't think about anything else while your hands are in the clay'.",
+                  "explanationEn": "Nina: 'you can't think about anything else while your hands are in the clay'."
+                },
+                {
+                  "id": "r104",
+                  "type": "SHARED",
+                  "prompt": "Who now uses the new skill for other people every week?",
+                  "options": null,
+                  "answers": [
+                    "D"
+                  ],
+                  "explanation": "Ravi: 'Now I cook for my flatmates every Sunday'.",
+                  "explanationEn": "Ravi: 'Now I cook for my flatmates every Sunday'."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Writing",
+      "minutes": 80,
+      "parts": [
+        {
+          "id": "part1",
+          "title": "Part 1 – Essay",
+          "instructions": "This task is compulsory. Write 140–190 words in a style that suits the reader.",
+          "passage": "In your English class you have been talking about where young people grow up. Now your English teacher has asked you to write an essay.\n\nWrite an essay using all the notes and giving reasons for your point of view.\n\nIs it better for children to grow up in a city or in the countryside?\n\nNotes\nWrite about:\n1. education and things to do\n2. health\n3. ........ (your own idea)",
+          "choices": null,
+          "items": [
+            {
+              "id": "w1",
+              "type": "WRITING",
+              "prompt": "Write your essay.",
+              "options": null,
+              "answers": null,
+              "explanation": null,
+              "explanationEn": null,
+              "writing": {
+                "minWords": 140,
+                "maxWords": 190,
+                "letter": false,
+                "startsWith": null,
+                "notes": [
+                  {
+                    "text": "Education and things to do",
+                    "keywords": [
+                      "school",
+                      "schools",
+                      "education",
+                      "university",
+                      "activities",
+                      "clubs",
+                      "museums",
+                      "cinema",
+                      "sport",
+                      "sports",
+                      "things to do",
+                      "libraries"
+                    ]
+                  },
+                  {
+                    "text": "Health",
+                    "keywords": [
+                      "health",
+                      "healthy",
+                      "healthier",
+                      "pollution",
+                      "fresh air",
+                      "air",
+                      "stress",
+                      "exercise",
+                      "nature",
+                      "traffic"
+                    ]
+                  },
+                  {
+                    "text": "Your own idea (a third point)",
+                    "keywords": [
+                      "another",
+                      "in addition",
+                      "furthermore",
+                      "moreover",
+                      "what is more",
+                      "apart from",
+                      "a further",
+                      "finally",
+                      "community",
+                      "cost",
+                      "safety",
+                      "transport",
+                      "friends"
+                    ]
+                  }
+                ],
+                "model": "Where children grow up shapes their whole lives, so it is worth thinking carefully about what each place offers.\n\nOn the one hand, cities offer far more in terms of education and activities. There is usually a wider choice of schools, and children can easily get to museums, sports clubs and libraries. In the countryside, by contrast, young people often have to travel a long way just to see a film or join a team.\n\nOn the other hand, the countryside is generally a healthier place to grow up. The air is cleaner, there is less traffic, and children can play outside safely. Many city children, however, spend most of their free time indoors.\n\nAnother important point is the sense of community. In a small village, neighbours know each other and often help with each other's children, which is rarely the case in a big city.\n\nIn conclusion, although cities provide more opportunities, I believe the countryside is better for young children, whereas the city suits teenagers who need more independence.",
+                "minParagraphs": 4,
+                "linkers": [
+                  "however",
+                  "although",
+                  "whereas",
+                  "while",
+                  "on the one hand",
+                  "on the other hand",
+                  "in addition",
+                  "furthermore",
+                  "moreover",
+                  "what is more",
+                  "therefore",
+                  "as a result",
+                  "despite",
+                  "in spite of",
+                  "nevertheless",
+                  "by contrast",
+                  "for example",
+                  "for instance",
+                  "firstly",
+                  "finally",
+                  "in conclusion",
+                  "to sum up",
+                  "overall",
+                  "because",
+                  "since",
+                  "unless",
+                  "also",
+                  "as for",
+                  "as well as",
+                  "in order to",
+                  "so that"
+                ]
+              }
+            }
+          ],
+          "variants": [
+            {
+              "id": "part1b",
+              "title": "Part 1 – Essay",
+              "instructions": "This task is compulsory. Write 140–190 words in a style that suits the reader.",
+              "passage": "In your English class you have been talking about technology and learning. Now your English teacher has asked you to write an essay.\n\nWrite an essay using all the notes and giving reasons for your point of view.\n\nShould schools replace textbooks with tablets?\n\nNotes\nWrite about:\n1. cost\n2. learning and concentration\n3. ........ (your own idea)",
+              "choices": null,
+              "items": [
+                {
+                  "id": "w5",
+                  "type": "WRITING",
+                  "prompt": "Write your essay.",
+                  "options": null,
+                  "answers": null,
+                  "explanation": null,
+                  "explanationEn": null,
+                  "writing": {
+                    "minWords": 140,
+                    "maxWords": 190,
+                    "letter": false,
+                    "startsWith": null,
+                    "notes": [
+                      {
+                        "text": "Cost",
+                        "keywords": [
+                          "cost",
+                          "costs",
+                          "expensive",
+                          "cheap",
+                          "cheaper",
+                          "money",
+                          "price",
+                          "afford",
+                          "budget"
+                        ]
+                      },
+                      {
+                        "text": "Learning and concentration",
+                        "keywords": [
+                          "concentrate",
+                          "concentration",
+                          "distract",
+                          "distracted",
+                          "learn",
+                          "learning",
+                          "attention",
+                          "focus"
+                        ]
+                      },
+                      {
+                        "text": "Your own idea (a third point)",
+                        "keywords": [
+                          "another",
+                          "in addition",
+                          "furthermore",
+                          "moreover",
+                          "what is more",
+                          "apart from",
+                          "a further",
+                          "environment",
+                          "weight",
+                          "health",
+                          "eyes"
+                        ]
+                      }
+                    ],
+                    "model": "More and more schools are considering replacing printed textbooks with tablets. Although the idea sounds modern, I believe it has both clear benefits and serious drawbacks.\n\nFirstly, there is the question of cost. Tablets are expensive to buy and repair, and not every family can afford one. On the other hand, digital books are often cheaper than printed ones and can be updated every year, so schools might save money in the long term.\n\nSecondly, learning and concentration matter most. Tablets offer videos and interactive exercises that make lessons more engaging. However, they also bring games and messages, and many students find it hard to focus when notifications keep appearing.\n\nIn addition, we should consider health. A tablet is much lighter than a bag full of books, which is good for children's backs, but spending hours looking at screens can damage their eyes.\n\nIn conclusion, I think schools should combine both: tablets for some activities and printed books for reading and studying in depth.",
+                    "minParagraphs": 4,
+                    "linkers": [
+                      "however",
+                      "although",
+                      "whereas",
+                      "while",
+                      "on the one hand",
+                      "on the other hand",
+                      "in addition",
+                      "furthermore",
+                      "moreover",
+                      "what is more",
+                      "therefore",
+                      "as a result",
+                      "despite",
+                      "in spite of",
+                      "nevertheless",
+                      "by contrast",
+                      "for example",
+                      "for instance",
+                      "firstly",
+                      "finally",
+                      "in conclusion",
+                      "to sum up",
+                      "overall",
+                      "because",
+                      "since",
+                      "unless",
+                      "also",
+                      "as for",
+                      "as well as",
+                      "in order to",
+                      "so that"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "title": "Part 2 – Article, email or review",
+          "instructions": "Pick one task and write 140–190 words in a style that suits the reader.",
+          "passage": null,
+          "choices": null,
+          "items": [
+            {
+              "id": "w2",
+              "type": "WRITING",
+              "prompt": "Article. You see this announcement on an English-language website:\n\nARTICLES WANTED – A skill I'd love to learn\nIs there a skill you would really like to learn? Why does it interest you? How would it change your life?\nThe most interesting articles will be published next month.\n\nWrite your article.",
+              "options": null,
+              "answers": null,
+              "explanation": null,
+              "explanationEn": null,
+              "writing": {
+                "minWords": 140,
+                "maxWords": 190,
+                "letter": false,
+                "startsWith": null,
+                "notes": [
+                  {
+                    "text": "Say which skill",
+                    "keywords": [
+                      "learn",
+                      "learning",
+                      "skill",
+                      "how to"
+                    ]
+                  },
+                  {
+                    "text": "Why it interests you",
+                    "keywords": [
+                      "because",
+                      "since",
+                      "as",
+                      "interest",
+                      "interested",
+                      "always",
+                      "fascinated",
+                      "love"
+                    ]
+                  },
+                  {
+                    "text": "How it would change your life",
+                    "keywords": [
+                      "would",
+                      "could",
+                      "change",
+                      "life",
+                      "able to",
+                      "imagine"
+                    ]
+                  }
+                ],
+                "model": "Learning to speak without fear\n\nMost people would choose to learn something exciting, like flying a plane or playing the guitar. My choice is less dramatic, but for me it is just as important: I would love to learn how to speak in public with confidence.\n\nWhy does it interest me? Whenever I have to give a presentation at school, my hands shake and my mind goes completely blank, even when I know the subject well. It is frustrating, because I often have good ideas that nobody ever hears.\n\nIf I could master this skill, my life would change in many small ways. I would put my hand up in class instead of staying silent. I would feel more relaxed in job interviews, and I might even be able to give a speech at a friend's wedding without panicking.\n\nWhat is more, I think confidence is contagious. Once you stop being afraid of one thing, other challenges seem smaller too. So, while it may not be the most glamorous skill, it is definitely the one that would make the biggest difference to me.",
+                "minParagraphs": 4,
+                "linkers": [
+                  "however",
+                  "although",
+                  "whereas",
+                  "while",
+                  "on the one hand",
+                  "on the other hand",
+                  "in addition",
+                  "furthermore",
+                  "moreover",
+                  "what is more",
+                  "therefore",
+                  "as a result",
+                  "despite",
+                  "in spite of",
+                  "nevertheless",
+                  "by contrast",
+                  "for example",
+                  "for instance",
+                  "firstly",
+                  "finally",
+                  "in conclusion",
+                  "to sum up",
+                  "overall",
+                  "because",
+                  "since",
+                  "unless",
+                  "also",
+                  "as for",
+                  "as well as",
+                  "in order to",
+                  "so that"
+                ]
+              }
+            },
+            {
+              "id": "w3",
+              "type": "WRITING",
+              "prompt": "Email. You have seen this advertisement:\n\nVOLUNTEERS NEEDED – Riverside International Film Festival\nWe are looking for volunteers to help at our festival in July.\nTell us why you would like to volunteer, what experience or skills you could bring, and which days you are available.\nWrite to Ms Carter, the festival organiser.\n\nWrite your email.",
+              "options": null,
+              "answers": null,
+              "explanation": null,
+              "explanationEn": null,
+              "writing": {
+                "minWords": 140,
+                "maxWords": 190,
+                "letter": true,
+                "startsWith": null,
+                "notes": [
+                  {
+                    "text": "Why you want to volunteer",
+                    "keywords": [
+                      "because",
+                      "interested",
+                      "would like",
+                      "keen",
+                      "love",
+                      "passionate",
+                      "reason"
+                    ]
+                  },
+                  {
+                    "text": "Your experience or skills",
+                    "keywords": [
+                      "experience",
+                      "worked",
+                      "skills",
+                      "speak",
+                      "fluent",
+                      "helped",
+                      "used to",
+                      "organised"
+                    ]
+                  },
+                  {
+                    "text": "Which days you are available",
+                    "keywords": [
+                      "available",
+                      "free",
+                      "days",
+                      "weekend",
+                      "july",
+                      "from",
+                      "until",
+                      "any day"
+                    ]
+                  }
+                ],
+                "model": "Dear Ms Carter,\n\nI am writing in response to your advertisement for volunteers at the Riverside International Film Festival. I am a second-year student of media studies, and I would be delighted to help.\n\nI have been passionate about cinema since I was a child, and the festival is one of the highlights of my year. Volunteering would give me the chance to see how such a large event is organised, which is exactly the kind of career I am hoping for.\n\nAs for experience, last summer I worked at the information desk of a music festival, where I dealt with hundreds of visitors every day. Furthermore, I speak Spanish and Italian fluently, which could be useful with international guests.\n\nI am available for the whole of the second week of July, from Monday the 14th until the closing night. I could also help at weekends before the festival if needed.\n\nThank you for considering my application. I look forward to hearing from you.\n\nYours sincerely,\nLaura Méndez",
+                "minParagraphs": 5,
+                "linkers": [
+                  "however",
+                  "although",
+                  "whereas",
+                  "while",
+                  "on the one hand",
+                  "on the other hand",
+                  "in addition",
+                  "furthermore",
+                  "moreover",
+                  "what is more",
+                  "therefore",
+                  "as a result",
+                  "despite",
+                  "in spite of",
+                  "nevertheless",
+                  "by contrast",
+                  "for example",
+                  "for instance",
+                  "firstly",
+                  "finally",
+                  "in conclusion",
+                  "to sum up",
+                  "overall",
+                  "because",
+                  "since",
+                  "unless",
+                  "also",
+                  "as for",
+                  "as well as",
+                  "in order to",
+                  "so that"
+                ]
+              }
+            },
+            {
+              "id": "w4",
+              "type": "WRITING",
+              "prompt": "Review. You see this notice in an English-language magazine:\n\nREVIEWS WANTED – A TV series worth watching\nTell us about a TV series you have enjoyed. What is it about? What makes it special? Who would you recommend it to?\n\nWrite your review.",
+              "options": null,
+              "answers": null,
+              "explanation": null,
+              "explanationEn": null,
+              "writing": {
+                "minWords": 140,
+                "maxWords": 190,
+                "letter": false,
+                "startsWith": null,
+                "notes": [
+                  {
+                    "text": "What it is about",
+                    "keywords": [
+                      "about",
+                      "follows",
+                      "story",
+                      "tells",
+                      "set in",
+                      "plot"
+                    ]
+                  },
+                  {
+                    "text": "What makes it special",
+                    "keywords": [
+                      "special",
+                      "best",
+                      "what makes",
+                      "brilliant",
+                      "characters",
+                      "funny",
+                      "acting",
+                      "unlike"
+                    ]
+                  },
+                  {
+                    "text": "Who you would recommend it to",
+                    "keywords": [
+                      "recommend",
+                      "anyone who",
+                      "if you",
+                      "fans",
+                      "perfect for",
+                      "should watch",
+                      "worth"
+                    ]
+                  }
+                ],
+                "model": "The Lighthouse Keepers – quiet, funny and impossible to stop watching\n\nAt first sight, The Lighthouse Keepers does not sound very exciting. It follows three strangers who agree to look after an old lighthouse on a remote island for a year, with no internet and a boat that visits once a month.\n\nWhat makes the series special is the way it turns small moments into great television. An argument about whose turn it is to cook becomes hilarious, while a storm that cuts off the radio is genuinely frightening. The three main actors are excellent, and by the third episode the characters feel like old friends.\n\nThe only weakness is the final episode, which tries to explain too much and loses some of the mystery. However, this hardly spoils what comes before.\n\nI would recommend it to anyone who is tired of loud, fast-moving dramas. It is also perfect for learners of English, as the characters speak clearly and the dialogue is full of everyday expressions. Watch it slowly, one episode a night, and you will not regret it.",
+                "minParagraphs": 4,
+                "linkers": [
+                  "however",
+                  "although",
+                  "whereas",
+                  "while",
+                  "on the one hand",
+                  "on the other hand",
+                  "in addition",
+                  "furthermore",
+                  "moreover",
+                  "what is more",
+                  "therefore",
+                  "as a result",
+                  "despite",
+                  "in spite of",
+                  "nevertheless",
+                  "by contrast",
+                  "for example",
+                  "for instance",
+                  "firstly",
+                  "finally",
+                  "in conclusion",
+                  "to sum up",
+                  "overall",
+                  "because",
+                  "since",
+                  "unless",
+                  "also",
+                  "as for",
+                  "as well as",
+                  "in order to",
+                  "so that"
+                ]
+              }
+            }
+          ],
+          "variants": [
+            {
+              "id": "part2b",
+              "title": "Part 2 – Article, email or review",
+              "instructions": "Pick one task and write 140–190 words in a style that suits the reader.",
+              "passage": null,
+              "choices": null,
+              "items": [
+                {
+                  "id": "w6",
+                  "type": "WRITING",
+                  "prompt": "Article. You see this announcement on an English-language website:\n\nARTICLES WANTED – The best advice I was ever given\nWhat was it? Who gave it to you? How has it helped you?\nThe most interesting articles will be published next month.\n\nWrite your article.",
+                  "options": null,
+                  "answers": null,
+                  "explanation": null,
+                  "explanationEn": null,
+                  "writing": {
+                    "minWords": 140,
+                    "maxWords": 190,
+                    "letter": false,
+                    "startsWith": null,
+                    "notes": [
+                      {
+                        "text": "What the advice was",
+                        "keywords": [
+                          "advice",
+                          "told me",
+                          "said",
+                          "never",
+                          "always"
+                        ]
+                      },
+                      {
+                        "text": "Who gave it to you",
+                        "keywords": [
+                          "my",
+                          "grandmother",
+                          "grandfather",
+                          "teacher",
+                          "coach",
+                          "mother",
+                          "father",
+                          "friend",
+                          "aunt",
+                          "uncle"
+                        ]
+                      },
+                      {
+                        "text": "How it has helped you",
+                        "keywords": [
+                          "helped",
+                          "help",
+                          "changed",
+                          "since then",
+                          "now",
+                          "because of",
+                          "thanks to"
+                        ]
+                      }
+                    ],
+                    "model": "Three words that changed my life\n\nWe receive so much advice that most of it is forgotten by the next day. However, one simple sentence has stayed with me for years: \"Just start badly.\"\n\nIt came from my piano teacher, Mrs Hughes, when I was fourteen. I had stopped practising because I could not play a difficult piece perfectly, and I was ready to give up. She smiled and told me that every musician starts badly, and that the only real mistake is never starting at all.\n\nSince then, that advice has helped me far beyond music. Whenever I have to write an essay, apply for a job or speak in public, I remind myself that the first attempt does not need to be good. As a result, I worry less and finish more. What is more, I have discovered that \"bad\" first attempts often turn out better than I expected.\n\nSo if you are waiting for the perfect moment to begin something, take Mrs Hughes's advice: just start badly.",
+                    "minParagraphs": 4,
+                    "linkers": [
+                      "however",
+                      "although",
+                      "whereas",
+                      "while",
+                      "on the one hand",
+                      "on the other hand",
+                      "in addition",
+                      "furthermore",
+                      "moreover",
+                      "what is more",
+                      "therefore",
+                      "as a result",
+                      "despite",
+                      "in spite of",
+                      "nevertheless",
+                      "by contrast",
+                      "for example",
+                      "for instance",
+                      "firstly",
+                      "finally",
+                      "in conclusion",
+                      "to sum up",
+                      "overall",
+                      "because",
+                      "since",
+                      "unless",
+                      "also",
+                      "as for",
+                      "as well as",
+                      "in order to",
+                      "so that"
+                    ]
+                  }
+                },
+                {
+                  "id": "w7",
+                  "type": "WRITING",
+                  "prompt": "Email. You have received this email from your English friend, Chris:\n\nI'm coming to study in your country for a year! I need to find somewhere to live. Is it better to share a flat with other students or live with a local family? What problems might I have, and how can I meet people?\n\nWrite your email.",
+                  "options": null,
+                  "answers": null,
+                  "explanation": null,
+                  "explanationEn": null,
+                  "writing": {
+                    "minWords": 140,
+                    "maxWords": 190,
+                    "letter": true,
+                    "startsWith": null,
+                    "notes": [
+                      {
+                        "text": "Flat or family",
+                        "keywords": [
+                          "flat",
+                          "family",
+                          "host",
+                          "share",
+                          "sharing",
+                          "live with"
+                        ]
+                      },
+                      {
+                        "text": "Possible problems",
+                        "keywords": [
+                          "problem",
+                          "problems",
+                          "difficult",
+                          "miss",
+                          "homesick",
+                          "expensive",
+                          "language",
+                          "noise",
+                          "rules"
+                        ]
+                      },
+                      {
+                        "text": "How to meet people",
+                        "keywords": [
+                          "meet",
+                          "club",
+                          "clubs",
+                          "join",
+                          "friends",
+                          "volunteer",
+                          "activities",
+                          "exchange"
+                        ]
+                      }
+                    ],
+                    "model": "Hi Chris,\n\nThat is fantastic news! I'm so pleased you're coming, and I'd be happy to help you prepare.\n\nAs for accommodation, I would recommend living with a local family, at least for the first few months. Although sharing a flat with students sounds more fun, a family will help you practise the language every day and show you how things work here.\n\nHowever, you should be ready for a few problems. For example, families often have rules about meal times or bringing friends home, and you might feel homesick at first. Rent in the city centre is also quite expensive, so start looking soon.\n\nIn order to meet people, I suggest joining a sports club or a language exchange at the university. Furthermore, many students volunteer at weekends, which is a great way to make local friends.\n\nLet me know when you arrive and I'll show you around.\n\nBest wishes,\nNuria",
+                    "minParagraphs": 5,
+                    "linkers": [
+                      "however",
+                      "although",
+                      "whereas",
+                      "while",
+                      "on the one hand",
+                      "on the other hand",
+                      "in addition",
+                      "furthermore",
+                      "moreover",
+                      "what is more",
+                      "therefore",
+                      "as a result",
+                      "despite",
+                      "in spite of",
+                      "nevertheless",
+                      "by contrast",
+                      "for example",
+                      "for instance",
+                      "firstly",
+                      "finally",
+                      "in conclusion",
+                      "to sum up",
+                      "overall",
+                      "because",
+                      "since",
+                      "unless",
+                      "also",
+                      "as for",
+                      "as well as",
+                      "in order to",
+                      "so that"
+                    ]
+                  }
+                },
+                {
+                  "id": "w8",
+                  "type": "WRITING",
+                  "prompt": "Review. You see this notice in an English-language magazine:\n\nREVIEWS WANTED – An app you use every day\nWrite a review of an app you use often. What does it do? What do you like and dislike about it? Would you recommend it to other readers?\n\nWrite your review.",
+                  "options": null,
+                  "answers": null,
+                  "explanation": null,
+                  "explanationEn": null,
+                  "writing": {
+                    "minWords": 140,
+                    "maxWords": 190,
+                    "letter": false,
+                    "startsWith": null,
+                    "notes": [
+                      {
+                        "text": "What the app does",
+                        "keywords": [
+                          "app",
+                          "helps",
+                          "lets you",
+                          "allows",
+                          "use it",
+                          "designed"
+                        ]
+                      },
+                      {
+                        "text": "What you like and dislike",
+                        "keywords": [
+                          "like",
+                          "love",
+                          "dislike",
+                          "don't like",
+                          "annoying",
+                          "problem",
+                          "best",
+                          "worst"
+                        ]
+                      },
+                      {
+                        "text": "Whether you recommend it",
+                        "keywords": [
+                          "recommend",
+                          "worth",
+                          "would suggest",
+                          "should try",
+                          "give it"
+                        ]
+                      }
+                    ],
+                    "model": "A small app with a big impact\n\nI have tried dozens of productivity apps, but the only one I still open every day is FocusTree, a simple timer that helps you concentrate by growing a virtual tree while you work.\n\nThe idea is clever. You choose how long you want to study, for instance forty minutes, and a small tree starts to grow on the screen. However, if you leave the app to check messages, the tree dies. It sounds childish, but it works: I now study for much longer without getting distracted.\n\nWhat I like most is how calm the design is, with no adverts and no confusing menus. On the other hand, the free version only has a few types of tree, and some useful features, such as weekly statistics, cost extra.\n\nOverall, I would definitely recommend FocusTree to anyone who finds it hard to put their phone down. It will not do your homework for you, but it will help you actually start it.",
+                    "minParagraphs": 4,
+                    "linkers": [
+                      "however",
+                      "although",
+                      "whereas",
+                      "while",
+                      "on the one hand",
+                      "on the other hand",
+                      "in addition",
+                      "furthermore",
+                      "moreover",
+                      "what is more",
+                      "therefore",
+                      "as a result",
+                      "despite",
+                      "in spite of",
+                      "nevertheless",
+                      "by contrast",
+                      "for example",
+                      "for instance",
+                      "firstly",
+                      "finally",
+                      "in conclusion",
+                      "to sum up",
+                      "overall",
+                      "because",
+                      "since",
+                      "unless",
+                      "also",
+                      "as for",
+                      "as well as",
+                      "in order to",
+                      "so that"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "minutes": 40,
+      "parts": [
+        {
+          "id": "part1",
+          "title": "Part 1",
+          "instructions": "Listen to eight short situations (chosen from a bank so they change every time) and pick the best answer (A, B or C). You can listen to each recording twice.",
+          "passage": null,
+          "choices": null,
+          "items": [
+            {
+              "id": "l1",
+              "type": "CHOICE",
+              "prompt": "You hear a man talking about a cooking course.\nWhat did he dislike about it?",
+              "options": [
+                "the teacher's attitude",
+                "how difficult the recipes were",
+                "how many people there were"
+              ],
+              "answers": [
+                "how many people there were"
+              ],
+              "explanation": "Dice 'What I couldn't stand was how crowded the kitchen was': veinte personas para cuatro hornos. Del chef dice que era paciente, y lo difícil de las recetas 'was part of the fun'.",
+              "explanationEn": "He says 'What I couldn't stand was how crowded the kitchen was': twenty people and four ovens. The chef was patient, and the difficult recipes were 'part of the fun'.",
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "I'd been looking forward to the course for months, and the chef was brilliant, really patient with all of us. The recipes were more complicated than I'd expected, but that was part of the fun."
+                },
+                {
+                  "speaker": "A",
+                  "text": "What I couldn't stand was how crowded the kitchen was. There were twenty of us sharing four ovens, so you spent half the morning just waiting."
+                }
+              ]
+            },
+            {
+              "id": "l2",
+              "type": "CHOICE",
+              "prompt": "You hear two friends talking about a film.\nWhat do they agree about?",
+              "options": [
+                "The beginning was too slow.",
+                "The music was too loud.",
+                "The ending was a surprise."
+              ],
+              "answers": [
+                "The music was too loud."
+              ],
+              "explanation": "B dice que la música estaba demasiado alta y A contesta 'Oh, I know!' (¡ya ves!). Sobre el principio y el final no están de acuerdo.",
+              "explanationEn": "B says the music was far too loud and A answers 'Oh, I know!'. They disagree about the beginning and the ending.",
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "The story was a bit slow at the beginning, wasn't it?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "I didn't mind that, actually. But the music was far too loud."
+                },
+                {
+                  "speaker": "A",
+                  "text": "Oh, I know! I could hardly hear what they were saying in some scenes."
+                },
+                {
+                  "speaker": "B",
+                  "text": "Still, the ending was clever."
+                },
+                {
+                  "speaker": "A",
+                  "text": "Hmm. I saw it coming a mile off."
+                }
+              ]
+            },
+            {
+              "id": "l3",
+              "type": "CHOICE",
+              "prompt": "You hear a woman leaving a voicemail message.\nWhy is she calling?",
+              "options": [
+                "to say that she has bought the tickets",
+                "to check where they are meeting",
+                "to pass on a message from a friend"
+              ],
+              "answers": [
+                "to check where they are meeting"
+              ],
+              "explanation": "'I'm just ringing because I can't remember whether we said we'd meet at the station or outside the theatre': llama para saber dónde quedan. Las entradas ya las tiene ('don't worry about that').",
+              "explanationEn": "'I'm just ringing because I can't remember whether we said we'd meet at the station or outside the theatre.' The tickets are already sorted.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "Hi Tom, it's Jess. I've got the tickets for Saturday, so don't worry about that."
+                },
+                {
+                  "speaker": "B",
+                  "text": "I'm just ringing because I can't remember whether we said we'd meet at the station or outside the theatre. Could you text me? Oh, and Anna says hello."
+                }
+              ]
+            },
+            {
+              "id": "l4",
+              "type": "CHOICE",
+              "prompt": "You hear a student talking about her part-time job.\nHow does she feel about it now?",
+              "options": [
+                "She finds it very tiring.",
+                "She is happy with it for the moment.",
+                "She would like to do it permanently."
+              ],
+              "answers": [
+                "She is happy with it for the moment."
+              ],
+              "explanation": "'For the moment it suits me perfectly' (por ahora le va perfecto). Lo de madrugar era al principio, y dice que no querría hacerlo siempre.",
+              "explanationEn": "'For the moment it suits me perfectly.' The early mornings were a problem at the start, and she wouldn't want to do it forever.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "When I started at the café, I hated the early mornings and I kept getting orders wrong. My manager was very understanding, though, and now I actually look forward to my shifts."
+                },
+                {
+                  "speaker": "B",
+                  "text": "I wouldn't want to do it forever, but for the moment it suits me perfectly."
+                }
+              ]
+            },
+            {
+              "id": "l5",
+              "type": "CHOICE",
+              "prompt": "You hear a man talking about a museum he visited.\nWhat does he say about it?",
+              "options": [
+                "It was smaller than he expected.",
+                "The guides were not very helpful.",
+                "It was too expensive to get in."
+              ],
+              "answers": [
+                "It was smaller than he expected."
+              ],
+              "explanation": "Le dijeron que necesitaría un día entero y terminó antes de comer: 'It's just smaller than its reputation suggests'. Los guías 'really know their stuff' y la entrada es gratis.",
+              "explanationEn": "He was told it would take a whole day and he finished by lunchtime: 'It's just smaller than its reputation suggests'. The guides were good and it's free.",
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "People told me it would take a whole day to see everything, but I was finished by lunchtime. That's not a criticism. The exhibitions are excellent, and the guides really know their stuff."
+                },
+                {
+                  "speaker": "A",
+                  "text": "It's just smaller than its reputation suggests. And it's free, which is always nice."
+                }
+              ]
+            },
+            {
+              "id": "l6",
+              "type": "CHOICE",
+              "prompt": "You hear a woman talking about learning to drive.\nWhat was her main problem?",
+              "options": [
+                "remembering the rules",
+                "parking the car",
+                "staying calm"
+              ],
+              "answers": [
+                "staying calm"
+              ],
+              "explanation": "'The real issue was my nerves' (el problema de verdad eran los nervios). La teoría fue fácil y el aparcamiento acabó saliendo.",
+              "explanationEn": "'The real issue was my nerves.' The theory test was easy and she managed the parking in the end.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "Everyone assumes it was the theory test, but that was easy. I just learnt the rules. Parking wasn't great either, but I got there in the end."
+                },
+                {
+                  "speaker": "B",
+                  "text": "The real issue was my nerves. On the day of my practical test I was shaking so much I could hardly hold the steering wheel. I failed twice before I learnt to calm down."
+                }
+              ]
+            },
+            {
+              "id": "l7",
+              "type": "CHOICE",
+              "prompt": "You hear a football coach talking to his team at half-time.\nWhat is he doing?",
+              "options": [
+                "praising the team for winning",
+                "telling the players what to change",
+                "explaining why he is replacing a player"
+              ],
+              "answers": [
+                "telling the players what to change"
+              ],
+              "explanation": "Les dice qué hacer en la segunda parte: 'I want you closer to their players'. No dice que vayan ganando ni cambia a nadie ('I'm not going to change anything at the back').",
+              "explanationEn": "He tells them what to do in the second half: 'I want you closer to their players'. He doesn't say they are winning and he isn't changing anyone.",
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "Right, listen. You played well in the first half, and I'm not going to change anything at the back. But we're giving them far too much space in the middle."
+                },
+                {
+                  "speaker": "A",
+                  "text": "When they've got the ball, I want you closer to their players. Don't wait for them to come to you."
+                }
+              ]
+            },
+            {
+              "id": "l8",
+              "type": "CHOICE",
+              "prompt": "You hear a man and a woman talking in a hotel.\nWhat does the woman want to do?",
+              "options": [
+                "change rooms",
+                "leave the hotel early",
+                "have dinner somewhere else"
+              ],
+              "answers": [
+                "have dinner somewhere else"
+              ],
+              "explanation": "'What I'd really like is to find somewhere better for dinner than the hotel restaurant.' No quiere cambiar de habitación ('it's only two nights').",
+              "explanationEn": "'What I'd really like is to find somewhere better for dinner than the hotel restaurant.' She doesn't want another room: it's only two nights.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "The room's fine, but the view's terrible. All you can see is the car park."
+                },
+                {
+                  "speaker": "A",
+                  "text": "Shall I ask if they've got anything else?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "No, it's only two nights. What I'd really like is to find somewhere better for dinner than the hotel restaurant."
+                },
+                {
+                  "speaker": "A",
+                  "text": "There's a little place down by the harbour."
+                },
+                {
+                  "speaker": "B",
+                  "text": "Perfect. Let's book it."
+                }
+              ]
+            },
+            {
+              "id": "l31",
+              "type": "CHOICE",
+              "prompt": "You hear a woman talking about her new phone.\nWhat does she like most about it?",
+              "options": [
+                "the camera",
+                "the battery life",
+                "the price"
+              ],
+              "answers": [
+                "the battery life"
+              ],
+              "explanation": "Lo que le ha cambiado la vida es cargarlo cada tres días: la batería. Dice que no fue barato.",
+              "explanationEn": "What changed her life is charging it every three days: the battery. She says it wasn't cheap.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "Everyone told me the camera was amazing, and it is good. But what's really changed my life is that I only charge it every three days. And it wasn't cheap, believe me."
+                }
+              ]
+            },
+            {
+              "id": "l32",
+              "type": "CHOICE",
+              "prompt": "You hear a man phoning a garage.\nWhy is he calling?",
+              "options": [
+                "to book a service",
+                "to complain about a repair",
+                "to ask for a price"
+              ],
+              "answers": [
+                "to complain about a repair"
+              ],
+              "explanation": "El ruido que debían arreglar sigue ahí: se queja de la reparación.",
+              "explanationEn": "The noise they should have fixed is still there: he's complaining about the repair.",
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "Hi, I picked my car up from you yesterday, and the noise you were supposed to fix is still there. In fact, it's worse. And I'm not paying for another visit."
+                }
+              ]
+            },
+            {
+              "id": "l33",
+              "type": "CHOICE",
+              "prompt": "You hear two friends talking about a concert.\nWhat did the man not like?",
+              "options": [
+                "how long it was",
+                "the sound",
+                "the price of the tickets"
+              ],
+              "answers": [
+                "the sound"
+              ],
+              "explanation": "Él no oía al cantante por las guitarras: el sonido. Lo largo es la queja de ella, y a él no le molestó.",
+              "explanationEn": "He could barely hear the singer: the sound. The length is her complaint; it didn't bother him.",
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "Great atmosphere, but I could barely hear the singer over the guitars."
+                },
+                {
+                  "speaker": "B",
+                  "text": "Really? I thought the sound was fine. It was just way too long. Nearly three hours!"
+                },
+                {
+                  "speaker": "A",
+                  "text": "That didn't bother me."
+                }
+              ]
+            },
+            {
+              "id": "l34",
+              "type": "CHOICE",
+              "prompt": "You hear a teacher talking to her class.\nWhat is she doing?",
+              "options": [
+                "changing a deadline",
+                "explaining an exercise",
+                "announcing a test"
+              ],
+              "answers": [
+                "changing a deadline"
+              ],
+              "explanation": "Cambia la fecha de entrega del lunes al viernes: 'instead of Monday'.",
+              "explanationEn": "She moves the hand-in date from Monday to Friday.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "I know many of you are worried about the project. Because of the school trip, I've decided you can hand it in next Friday instead of Monday. That's the last extension, though."
+                }
+              ]
+            },
+            {
+              "id": "l35",
+              "type": "CHOICE",
+              "prompt": "You hear a man talking about learning to swim as an adult.\nHow does he feel now?",
+              "options": [
+                "embarrassed",
+                "proud",
+                "still afraid"
+              ],
+              "answers": [
+                "proud"
+              ],
+              "explanation": "Nadó un kilómetro en el mar y nunca se ha sentido mejor: orgulloso. La vergüenza era al principio.",
+              "explanationEn": "He swam a kilometre and never felt better: proud. The embarrassment was at the start.",
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "I was forty before I learnt. The first lessons were awful. I was in a pool full of six-year-olds. But last month I swam a whole kilometre in the sea, and I don't think I've ever felt better about anything."
+                }
+              ]
+            },
+            {
+              "id": "l36",
+              "type": "CHOICE",
+              "prompt": "You hear a woman talking about moving to the countryside.\nWhat does she miss?",
+              "options": [
+                "the cinema",
+                "meeting friends by chance",
+                "the shops"
+              ],
+              "answers": [
+                "meeting friends by chance"
+              ],
+              "explanation": "Bump into = encontrarse por casualidad: echa de menos cruzarse con amigos. Las tiendas y el cine, no.",
+              "explanationEn": "Bump into = meet by chance: she misses that, not the shops or the cinema.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "People always ask if I miss the shops or going to the cinema. Not at all. I can order anything online. What I didn't expect was how much I'd miss just bumping into friends in the street."
+                }
+              ]
+            },
+            {
+              "id": "l37",
+              "type": "CHOICE",
+              "prompt": "You hear an announcement on the radio.\nWhat is its purpose?",
+              "options": [
+                "to warn drivers about a delay",
+                "to advertise an event",
+                "to report on the weather"
+              ],
+              "answers": [
+                "to warn drivers about a delay"
+              ],
+              "explanation": "Avisa de retrasos por un camión averiado y da otra ruta.",
+              "explanationEn": "It warns of delays because of a broken-down lorry and suggests another route.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "If you're heading into the city this morning, expect long delays on the ring road, where a lorry has broken down near junction four. Police advise using the coast road instead."
+                }
+              ]
+            },
+            {
+              "id": "l38",
+              "type": "CHOICE",
+              "prompt": "You hear a man and a woman in a clothes shop.\nWhat does the man decide to do?",
+              "options": [
+                "buy the jacket now",
+                "wait for the sale",
+                "try another size"
+              ],
+              "answers": [
+                "wait for the sale"
+              ],
+              "explanation": "'The sale starts next week... I'll come back then': espera a las rebajas.",
+              "explanationEn": "'The sale starts next week... I'll come back then': he'll wait for the sale.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "It looks great on you. Are you getting it?"
+                },
+                {
+                  "speaker": "A",
+                  "text": "It's lovely, but the sale starts next week, and it'll be thirty per cent off. I'll come back then."
+                },
+                {
+                  "speaker": "B",
+                  "text": "What if it's gone?"
+                },
+                {
+                  "speaker": "A",
+                  "text": "I'll take the risk."
+                }
+              ]
+            }
+          ],
+          "pick": 8
+        },
+        {
+          "id": "part2",
+          "title": "Part 2",
+          "instructions": "Listen to a young woman called Kate talking about volunteering on a sea turtle project and finish each sentence with a word or a short phrase. You can listen twice.",
+          "passage": null,
+          "choices": null,
+          "audio": [
+            {
+              "speaker": "N",
+              "text": "Hi, I'm Kate, and last summer I spent three months volunteering on a sea turtle project on a small island in Greece. I'd always been interested in marine biology, but what actually made me apply was a talk I went to at my university, given by a researcher who'd worked on the island for years."
+            },
+            {
+              "speaker": "N",
+              "text": "The project protects loggerhead turtles, which come up onto the beach at night to lay their eggs. Our main job was walking the beach every morning at sunrise, looking for the tracks the turtles had left in the sand."
+            },
+            {
+              "speaker": "N",
+              "text": "When we found a nest, we'd put a metal cage over it. People often think seagulls are the problem, but on that island the biggest danger to the eggs is foxes."
+            },
+            {
+              "speaker": "N",
+              "text": "A lot of the work wasn't about the turtles at all. We spent hours talking to tourists. Many of them didn't know that bright lights confuse the baby turtles, so we asked the hotels to switch off their beach lights after ten o'clock."
+            },
+            {
+              "speaker": "N",
+              "text": "The accommodation was very basic. Fifteen volunteers shared one big tent, and we took turns cooking. I'm not a great cook, but by the end of the summer I could make a decent vegetable curry for everyone."
+            },
+            {
+              "speaker": "N",
+              "text": "The hardest part was the heat. It often reached forty degrees, so we worked early in the morning and again in the evening, and we all slept in the afternoon."
+            },
+            {
+              "speaker": "N",
+              "text": "My favourite moment came near the end, when I watched over a hundred baby turtles hatch and run towards the sea. It took them less than five minutes to reach the water."
+            },
+            {
+              "speaker": "N",
+              "text": "If you're thinking of volunteering, my advice is to bring a good torch, because the night patrols are completely dark. And don't pack too many clothes. I wore the same two T-shirts all summer!"
+            }
+          ],
+          "items": [
+            {
+              "id": "l9",
+              "type": "WORD",
+              "prompt": "Kate decided to apply after going to a ____ at her university.",
+              "options": null,
+              "answers": [
+                "talk",
+                "lecture"
+              ],
+              "explanation": "'What actually made me apply was a talk I went to at my university': una charla. El investigador es quien la dio, no lo que la animó.",
+              "explanationEn": "'What actually made me apply was a talk I went to at my university.' The researcher gave the talk."
+            },
+            {
+              "id": "l10",
+              "type": "WORD",
+              "prompt": "The turtles come onto the beach at ____ to lay their eggs.",
+              "options": null,
+              "answers": [
+                "night"
+              ],
+              "explanation": "'Come up onto the beach at night': de noche. La salida del sol (sunrise) es cuando patrullaban los voluntarios.",
+              "explanationEn": "'Come up onto the beach at night.' Sunrise is when the volunteers walked the beach."
+            },
+            {
+              "id": "l11",
+              "type": "WORD",
+              "prompt": "Every morning, volunteers looked for turtle ____ in the sand.",
+              "options": null,
+              "answers": [
+                "tracks",
+                "track"
+              ],
+              "explanation": "'Looking for the tracks the turtles had left in the sand': las huellas.",
+              "explanationEn": "'Looking for the tracks the turtles had left in the sand.'"
+            },
+            {
+              "id": "l12",
+              "type": "WORD",
+              "prompt": "Each nest was protected with a metal ____.",
+              "options": null,
+              "answers": [
+                "cage"
+              ],
+              "explanation": "'We'd put a metal cage over it': una jaula de metal.",
+              "explanationEn": "'We'd put a metal cage over it.'"
+            },
+            {
+              "id": "l13",
+              "type": "WORD",
+              "prompt": "On the island, the biggest danger to the eggs is ____.",
+              "options": null,
+              "answers": [
+                "foxes",
+                "the foxes",
+                "fox"
+              ],
+              "explanation": "Ojo con la trampa: menciona las gaviotas (seagulls), pero dice que en esa isla el mayor peligro son los zorros: 'the biggest danger to the eggs is foxes'.",
+              "explanationEn": "Careful: she mentions seagulls, but on that island 'the biggest danger to the eggs is foxes'."
+            },
+            {
+              "id": "l14",
+              "type": "WORD",
+              "prompt": "Hotels were asked to switch off their beach lights after ____.",
+              "options": null,
+              "answers": [
+                "ten o'clock",
+                "10 o'clock",
+                "ten",
+                "10",
+                "10 pm",
+                "10pm",
+                "10:00",
+                "10.00",
+                "22:00",
+                "ten pm"
+              ],
+              "explanation": "'Switch off their beach lights after ten o'clock': después de las diez.",
+              "explanationEn": "'Switch off their beach lights after ten o'clock.'"
+            },
+            {
+              "id": "l15",
+              "type": "WORD",
+              "prompt": "Fifteen volunteers slept in one big ____.",
+              "options": null,
+              "answers": [
+                "tent"
+              ],
+              "explanation": "'Fifteen volunteers shared one big tent': una tienda de campaña.",
+              "explanationEn": "'Fifteen volunteers shared one big tent.'"
+            },
+            {
+              "id": "l16",
+              "type": "WORD",
+              "prompt": "By the end of the summer, Kate could cook a vegetable ____.",
+              "options": null,
+              "answers": [
+                "curry"
+              ],
+              "explanation": "'I could make a decent vegetable curry': un curry de verduras.",
+              "explanationEn": "'I could make a decent vegetable curry.'"
+            },
+            {
+              "id": "l17",
+              "type": "WORD",
+              "prompt": "Because of the heat, the volunteers slept in the ____.",
+              "options": null,
+              "answers": [
+                "afternoon",
+                "afternoons"
+              ],
+              "explanation": "Trabajaban por la mañana temprano y por la tarde-noche (evening), y dormían 'in the afternoon': después de comer.",
+              "explanationEn": "They worked early in the morning and in the evening, and 'we all slept in the afternoon'."
+            },
+            {
+              "id": "l18",
+              "type": "WORD",
+              "prompt": "Kate advises future volunteers to bring a good ____.",
+              "options": null,
+              "answers": [
+                "torch",
+                "flashlight",
+                "torch light"
+              ],
+              "explanation": "'Bring a good torch' (una linterna; en inglés americano, flashlight), porque las patrullas de noche están a oscuras.",
+              "explanationEn": "'Bring a good torch' (American English: flashlight), because the night patrols are completely dark."
+            }
+          ],
+          "variants": [
+            {
+              "id": "part2b",
+              "title": "Part 2",
+              "instructions": "Listen to a young man called Leo talking about working at a mountain hut and finish each sentence with a word or a short phrase. You can listen twice.",
+              "passage": null,
+              "choices": null,
+              "items": [
+                {
+                  "id": "l39",
+                  "type": "WORD",
+                  "prompt": "Leo found the job through a ____ for seasonal workers.",
+                  "options": null,
+                  "answers": [
+                    "website",
+                    "web site"
+                  ],
+                  "explanation": "'I got the job through a website for seasonal workers'. Su primo solo compartió el anuncio.",
+                  "explanationEn": "'I got the job through a website for seasonal workers.' His cousin only shared the advert."
+                },
+                {
+                  "id": "l40",
+                  "type": "WORD",
+                  "prompt": "The hut can sleep ____ walkers a night.",
+                  "options": null,
+                  "answers": [
+                    "sixty",
+                    "60"
+                  ],
+                  "explanation": "'The hut sleeps sixty walkers a night'.",
+                  "explanationEn": "'The hut sleeps sixty walkers a night.'"
+                },
+                {
+                  "id": "l41",
+                  "type": "WORD",
+                  "prompt": "Apart from cooking, Leo also cleaned the ____.",
+                  "options": null,
+                  "answers": [
+                    "dormitories",
+                    "dormitory",
+                    "dorms"
+                  ],
+                  "explanation": "'Including cleaning the dormitories': los dormitorios.",
+                  "explanationEn": "'Including cleaning the dormitories.'"
+                },
+                {
+                  "id": "l42",
+                  "type": "WORD",
+                  "prompt": "Food is delivered once a week by ____.",
+                  "options": null,
+                  "answers": [
+                    "helicopter",
+                    "a helicopter"
+                  ],
+                  "explanation": "'Food arrives by helicopter once a week'.",
+                  "explanationEn": "'Food arrives by helicopter once a week.'"
+                },
+                {
+                  "id": "l43",
+                  "type": "WORD",
+                  "prompt": "The first food to run out was always fresh ____.",
+                  "options": null,
+                  "answers": [
+                    "vegetables",
+                    "veg"
+                  ],
+                  "explanation": "'Fresh vegetables were always the first thing to run out'.",
+                  "explanationEn": "'Fresh vegetables were always the first thing to run out.'"
+                },
+                {
+                  "id": "l44",
+                  "type": "WORD",
+                  "prompt": "It takes about ____ hours to walk up from the village.",
+                  "options": null,
+                  "answers": [
+                    "four",
+                    "4"
+                  ],
+                  "explanation": "'It takes about four hours from the nearest village'.",
+                  "explanationEn": "'It takes about four hours from the nearest village.'"
+                },
+                {
+                  "id": "l45",
+                  "type": "WORD",
+                  "prompt": "There was snow in ____.",
+                  "options": null,
+                  "answers": [
+                    "july"
+                  ],
+                  "explanation": "'In July we had snow'.",
+                  "explanationEn": "'In July we had snow.'"
+                },
+                {
+                  "id": "l46",
+                  "type": "WORD",
+                  "prompt": "Water was collected from melting ____.",
+                  "options": null,
+                  "answers": [
+                    "snow"
+                  ],
+                  "explanation": "La electricidad venía de placas solares; el agua, 'from melting snow'.",
+                  "explanationEn": "Electricity came from solar panels; water 'from melting snow'."
+                },
+                {
+                  "id": "l47",
+                  "type": "WORD",
+                  "prompt": "Leo's favourite moment was at ____ every evening.",
+                  "options": null,
+                  "answers": [
+                    "sunset"
+                  ],
+                  "explanation": "'Every evening at sunset': al atardecer.",
+                  "explanationEn": "'Every evening at sunset.'"
+                },
+                {
+                  "id": "l48",
+                  "type": "WORD",
+                  "prompt": "Leo recommends learning some ____.",
+                  "options": null,
+                  "answers": [
+                    "german"
+                  ],
+                  "explanation": "'Learn a bit of German, because most guests speak it'.",
+                  "explanationEn": "'Learn a bit of German, because most guests speak it.'"
+                }
+              ],
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Hi, I'm Leo. Last summer I worked for four months at a mountain hut in the Swiss Alps, at two thousand eight hundred metres. I got the job through a website for seasonal workers, after seeing an advert my cousin had shared."
+                },
+                {
+                  "speaker": "N",
+                  "text": "The hut sleeps sixty walkers a night. My main job was in the kitchen, but everyone helped with everything, including cleaning the dormitories."
+                },
+                {
+                  "speaker": "N",
+                  "text": "Food arrives by helicopter once a week, so we had to plan meals very carefully. Fresh vegetables were always the first thing to run out."
+                },
+                {
+                  "speaker": "N",
+                  "text": "There's no road, so the only way up is on foot. It takes about four hours from the nearest village."
+                },
+                {
+                  "speaker": "N",
+                  "text": "The weather can change very quickly. In July we had snow, which surprised me, even though people had warned me."
+                },
+                {
+                  "speaker": "N",
+                  "text": "We had electricity from solar panels, but water was the real problem. We collected it from melting snow."
+                },
+                {
+                  "speaker": "N",
+                  "text": "My favourite moment was every evening at sunset, when all the guests went outside and nobody said a word."
+                },
+                {
+                  "speaker": "N",
+                  "text": "The hardest part was the lack of sleep. We started at five to prepare breakfast. If you want to do it, my advice is to learn a bit of German, because most guests speak it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "title": "Part 3",
+          "instructions": "Five people talk about why they started running. Match each speaker with the main reason they give from the list (A–H). Each letter goes with one speaker only; three letters are not needed. You can listen twice.",
+          "passage": null,
+          "choices": [
+            {
+              "letter": "A",
+              "text": "I wanted to stop wasting money on a gym."
+            },
+            {
+              "letter": "B",
+              "text": "A doctor told me to be more active."
+            },
+            {
+              "letter": "C",
+              "text": "I wanted to make new friends."
+            },
+            {
+              "letter": "D",
+              "text": "I needed some time on my own."
+            },
+            {
+              "letter": "E",
+              "text": "Someone in my family inspired me."
+            },
+            {
+              "letter": "F",
+              "text": "I wanted to raise money for charity."
+            },
+            {
+              "letter": "G",
+              "text": "I wanted to sleep better."
+            },
+            {
+              "letter": "H",
+              "text": "I had to get fit for a special occasion."
+            }
+          ],
+          "items": [
+            {
+              "id": "l19",
+              "type": "SHARED",
+              "prompt": "Speaker 1",
+              "options": null,
+              "answers": [
+                "E"
+              ],
+              "explanation": "La inspiración es su cuñado (brother-in-law), que corrió un maratón con 62 años: 'if he can do it, what's my excuse?'. La trampa es la beneficencia: dice que recaudar dinero no le interesa.",
+              "explanationEn": "The speaker's brother-in-law, who ran a marathon at sixty-two, was the inspiration: 'if he can do it, what's my excuse?'. The trap is charity: the speaker isn't interested in raising money.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Speaker 1."
+                },
+                {
+                  "speaker": "1",
+                  "text": "I'd never been sporty. I used to joke that the only running I did was for the bus. Then my brother-in-law signed up for a charity marathon and I went along to cheer him on. I'm not really interested in raising money myself, but seeing him cross that line at sixty-two made me think: if he can do it, what's my excuse?"
+                }
+              ]
+            },
+            {
+              "id": "l20",
+              "type": "SHARED",
+              "prompt": "Speaker 2",
+              "options": null,
+              "answers": [
+                "D"
+              ],
+              "explanation": "Quiere estar a solas: 'the one hour of the day when nobody needs anything from me'. Por eso dice que no a los amigos que quieren salir a correr juntos (la trampa de la C).",
+              "explanationEn": "The speaker wants to be alone: 'the one hour of the day when nobody needs anything from me'. That's why they say no to friends who want to come along (the trap is C).",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Speaker 2."
+                },
+                {
+                  "speaker": "2",
+                  "text": "My job involves talking to people all day long. I'm a receptionist at a busy hospital. By the evening, I just want some peace and quiet. Running is the one hour of the day when nobody needs anything from me. A few friends have asked to come with me, but I always say no, politely."
+                }
+              ]
+            },
+            {
+              "id": "l21",
+              "type": "SHARED",
+              "prompt": "Speaker 3",
+              "options": null,
+              "answers": [
+                "C"
+              ],
+              "explanation": "'I didn't know a soul' (no conocía a nadie) y 'I was just lonely': empezó para hacer amigos. Dice que ponerse en forma no le importaba.",
+              "explanationEn": "'I didn't know a soul' and 'I was just lonely': the speaker started running to make friends, and wasn't bothered about getting fit.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Speaker 3."
+                },
+                {
+                  "speaker": "3",
+                  "text": "I moved to a new city last year for work and I didn't know a soul. A colleague mentioned a running club that meets every Thursday, so I went along. To be honest, I wasn't bothered about getting fit. I was just lonely. Now half my friends are people from the club."
+                }
+              ]
+            },
+            {
+              "id": "l22",
+              "type": "SHARED",
+              "prompt": "Speaker 4",
+              "options": null,
+              "answers": [
+                "G"
+              ],
+              "explanation": "Empezó porque se despertaba a las tres y no podía volver a dormirse; ahora 'I sleep like a baby'. Lo del gimnasio (la A) es una queja, no el motivo.",
+              "explanationEn": "The speaker kept waking up at three and couldn't get back to sleep; now 'I sleep like a baby'. The gym (A) is a complaint, not the reason.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Speaker 4."
+                },
+                {
+                  "speaker": "4",
+                  "text": "I'd been paying for a gym membership for two years, and I think I went about five times. That was bad enough, but then I started waking up at three every morning and couldn't get back to sleep. Someone told me exercise in the fresh air might help, and it really has. I sleep like a baby now."
+                }
+              ]
+            },
+            {
+              "id": "l23",
+              "type": "SHARED",
+              "prompt": "Speaker 5",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "La médica le dijo 'I needed to be more active' por la tensión alta. Le propuso nadar, pero eligió correr.",
+              "explanationEn": "The doctor said 'I needed to be more active' because of high blood pressure. She suggested swimming, but the speaker chose running.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Speaker 5."
+                },
+                {
+                  "speaker": "5",
+                  "text": "After my last check-up, the doctor said my blood pressure was far too high and that I needed to be more active. She suggested swimming, but I hate getting wet, so I chose running instead. It was hard at first, but my latest check-up was perfect."
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "id": "part3b",
+              "title": "Part 3",
+              "instructions": "Five people talk about a teacher who influenced them. Match each speaker with what they say about the teacher from the list (A–H). Each letter goes with one speaker only; three letters are not needed. You can listen twice.",
+              "passage": null,
+              "choices": [
+                {
+                  "letter": "A",
+                  "text": "gave me the confidence to speak in public"
+                },
+                {
+                  "letter": "B",
+                  "text": "made a boring subject interesting"
+                },
+                {
+                  "letter": "C",
+                  "text": "was very strict but fair"
+                },
+                {
+                  "letter": "D",
+                  "text": "helped me choose my career"
+                },
+                {
+                  "letter": "E",
+                  "text": "noticed a problem nobody else had seen"
+                },
+                {
+                  "letter": "F",
+                  "text": "encouraged me to read more"
+                },
+                {
+                  "letter": "G",
+                  "text": "taught me to accept my mistakes"
+                },
+                {
+                  "letter": "H",
+                  "text": "was the funniest person I've ever met"
+                }
+              ],
+              "items": [
+                {
+                  "id": "l49",
+                  "type": "SHARED",
+                  "prompt": "Speaker 1",
+                  "options": null,
+                  "answers": [
+                    "B"
+                  ],
+                  "explanation": "Convertía cada problema en una historia y las mates cobraron sentido: hizo interesante una asignatura aburrida.",
+                  "explanationEn": "He turned every problem into a story: he made a boring subject interesting.",
+                  "audio": [
+                    {
+                      "speaker": "N",
+                      "text": "Speaker 1."
+                    },
+                    {
+                      "speaker": "1",
+                      "text": "Maths was always my worst subject, and I'd decided I was just bad at it. Then Mr Collins arrived, and he'd turn every problem into a story: football scores, recipes, anything. Suddenly numbers made sense. I still don't love maths, but I stopped being afraid of it."
+                    }
+                  ]
+                },
+                {
+                  "id": "l50",
+                  "type": "SHARED",
+                  "prompt": "Speaker 2",
+                  "options": null,
+                  "answers": [
+                    "A"
+                  ],
+                  "explanation": "De ponerse rojo a hablar delante de trescientas personas: le dio confianza para hablar en público.",
+                  "explanationEn": "From going red to standing in front of three hundred people: confidence to speak in public.",
+                  "audio": [
+                    {
+                      "speaker": "N",
+                      "text": "Speaker 2."
+                    },
+                    {
+                      "speaker": "2",
+                      "text": "I was really quiet at school. I'd go red if anyone asked me a question. My drama teacher gave me a small part in the school play and then, the next year, the main role. By the end I could stand in front of three hundred people. I give presentations at work now without thinking twice."
+                    }
+                  ]
+                },
+                {
+                  "id": "l51",
+                  "type": "SHARED",
+                  "prompt": "Speaker 3",
+                  "options": null,
+                  "answers": [
+                    "E"
+                  ],
+                  "explanation": "Todos pensaban que era vago; el profesor vio que no veía la pizarra: notó un problema que nadie había visto.",
+                  "explanationEn": "Everyone thought the speaker was lazy; the teacher saw the real problem: eyesight.",
+                  "audio": [
+                    {
+                      "speaker": "N",
+                      "text": "Speaker 3."
+                    },
+                    {
+                      "speaker": "3",
+                      "text": "Everybody thought I was just lazy, because my homework was always messy and late. It was my English teacher who realised I was struggling to read the board, and suggested I get my eyes tested. I needed glasses! My marks went up almost overnight."
+                    }
+                  ]
+                },
+                {
+                  "id": "l52",
+                  "type": "SHARED",
+                  "prompt": "Speaker 4",
+                  "options": null,
+                  "answers": [
+                    "G"
+                  ],
+                  "explanation": "'Mistakes were just information': le enseñó a aceptar los errores.",
+                  "explanationEn": "'Mistakes were just information': the teacher taught the speaker to accept mistakes.",
+                  "audio": [
+                    {
+                      "speaker": "N",
+                      "text": "Speaker 4."
+                    },
+                    {
+                      "speaker": "4",
+                      "text": "I used to get really upset when I got something wrong. I'd tear up the page and start again. My teacher told me that mistakes were just information, and she'd give extra points for interesting wrong answers. It changed the way I deal with problems, even now."
+                    }
+                  ]
+                },
+                {
+                  "id": "l53",
+                  "type": "SHARED",
+                  "prompt": "Speaker 5",
+                  "options": null,
+                  "answers": [
+                    "C"
+                  ],
+                  "explanation": "Muy estricto ('No phones, no talking') pero trataba a todos igual: estricto pero justo.",
+                  "explanationEn": "Very strict but 'treated everyone exactly the same': strict but fair.",
+                  "audio": [
+                    {
+                      "speaker": "N",
+                      "text": "Speaker 5."
+                    },
+                    {
+                      "speaker": "5",
+                      "text": "Mr Ahmed was the science teacher everyone was scared of. No phones, no talking, homework in on time or you were in trouble. But he treated everyone exactly the same, and if you worked hard, he noticed. I respected him more than any other teacher."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "title": "Part 4",
+          "instructions": "Listen to an interview with Nadia Brooks, who creates sounds for video games, and pick the best answer (A, B or C). You can listen twice.",
+          "passage": null,
+          "choices": null,
+          "audio": [
+            {
+              "speaker": "A",
+              "text": "My guest today is Nadia Brooks, who creates the sounds for video games. Nadia, how did you get into this work?"
+            },
+            {
+              "speaker": "B",
+              "text": "Completely by accident. I studied music at university, and I was planning to become a piano teacher. Then a friend who was making a small game asked me to help with the music. I ended up spending far more time on the sound effects, footsteps, doors, rain, and I realised that was what I really loved."
+            },
+            {
+              "speaker": "A",
+              "text": "People imagine you have a huge library of recorded sounds. Is that right?"
+            },
+            {
+              "speaker": "B",
+              "text": "We do have libraries, but I try not to rely on them. Players notice when they hear the same thunder in three different games. So I record a lot myself. Last month I spent a whole morning in a forest at four a.m., just to get birdsong without any traffic in the background."
+            },
+            {
+              "speaker": "A",
+              "text": "What's the strangest way you've ever made a sound?"
+            },
+            {
+              "speaker": "B",
+              "text": "Probably the monster in my last game. Everyone expected me to use some kind of animal, but in the end it was me breathing into a glass jar, slowed down and mixed with the hum of a fridge. Sometimes the most ordinary objects work best."
+            },
+            {
+              "speaker": "A",
+              "text": "Is it a lonely job? You must spend hours shut away in a studio."
+            },
+            {
+              "speaker": "B",
+              "text": "People assume that, but actually I spend most of my day in meetings with designers and programmers. A sound only works if it fits what's happening on screen, so I can't just disappear and come back with something. If anything, I'd like a bit more time on my own!"
+            },
+            {
+              "speaker": "A",
+              "text": "What advice would you give someone who wants to do your job?"
+            },
+            {
+              "speaker": "B",
+              "text": "Listen more carefully to the world around you. Most people filter out ninety per cent of what they hear. I tell students to sit somewhere for ten minutes with their eyes closed and write down every sound. Expensive equipment can come later. A phone is enough to start with."
+            },
+            {
+              "speaker": "A",
+              "text": "How has the industry changed since you started?"
+            },
+            {
+              "speaker": "B",
+              "text": "Games are far bigger now, so there's much more work. But budgets for sound haven't grown at the same rate. Studios still tend to think about audio at the very end, when the money's already been spent, and that's frustrating."
+            },
+            {
+              "speaker": "A",
+              "text": "And what's next for you?"
+            },
+            {
+              "speaker": "B",
+              "text": "I've been asked to work on a game for blind players, where everything depends on sound. It's the biggest challenge of my career, and honestly, I can't wait to start."
+            }
+          ],
+          "items": [
+            {
+              "id": "l24",
+              "type": "CHOICE",
+              "prompt": "How did Nadia start working in sound design?",
+              "options": [
+                "She trained as a sound engineer at university.",
+                "She helped a friend with a project.",
+                "She worked as a music teacher first."
+              ],
+              "answers": [
+                "She helped a friend with a project."
+              ],
+              "explanation": "Un amigo que hacía un juego le pidió ayuda con la música. Estudió música (no sonido) y pensaba ser profesora de piano, pero no llegó a serlo.",
+              "explanationEn": "A friend making a game asked her to help with the music. She studied music, not sound, and only planned to be a piano teacher."
+            },
+            {
+              "id": "l25",
+              "type": "CHOICE",
+              "prompt": "Why does Nadia record many sounds herself?",
+              "options": [
+                "Ready-made sounds are too expensive.",
+                "Players recognise sounds from other games.",
+                "Library recordings are poor quality."
+              ],
+              "answers": [
+                "Players recognise sounds from other games."
+              ],
+              "explanation": "'Players notice when they hear the same thunder in three different games': los jugadores reconocen los sonidos repetidos. No habla de precio ni de calidad.",
+              "explanationEn": "'Players notice when they hear the same thunder in three different games.' She says nothing about price or quality."
+            },
+            {
+              "id": "l26",
+              "type": "CHOICE",
+              "prompt": "What does Nadia say about the sound of the monster?",
+              "options": [
+                "It came from a recording of a real animal.",
+                "She made it with ordinary things.",
+                "It took her a long time to get right."
+              ],
+              "answers": [
+                "She made it with ordinary things."
+              ],
+              "explanation": "Todos esperaban un animal, pero fue su respiración en un tarro de cristal y el zumbido de una nevera: 'the most ordinary objects work best'.",
+              "explanationEn": "Everyone expected an animal, but it was her breathing into a glass jar and the hum of a fridge: 'the most ordinary objects work best'."
+            },
+            {
+              "id": "l27",
+              "type": "CHOICE",
+              "prompt": "How does Nadia feel about working with other people?",
+              "options": [
+                "She would like more time to work alone.",
+                "She thinks the meetings are a waste of time.",
+                "She prefers working in a large team."
+              ],
+              "answers": [
+                "She would like more time to work alone."
+              ],
+              "explanation": "'If anything, I'd like a bit more time on my own!' Las reuniones le parecen necesarias, porque el sonido tiene que encajar con la imagen.",
+              "explanationEn": "'If anything, I'd like a bit more time on my own!' She thinks the meetings are necessary, because the sound must fit the picture."
+            },
+            {
+              "id": "l28",
+              "type": "CHOICE",
+              "prompt": "What is Nadia's main advice for people who want to do her job?",
+              "options": [
+                "Buy good recording equipment.",
+                "Pay more attention to everyday sounds.",
+                "Study music at university."
+              ],
+              "answers": [
+                "Pay more attention to everyday sounds."
+              ],
+              "explanation": "'Listen more carefully to the world around you.' Dice que el equipo caro puede esperar: con un móvil basta para empezar.",
+              "explanationEn": "'Listen more carefully to the world around you.' Expensive equipment can wait: a phone is enough to start."
+            },
+            {
+              "id": "l29",
+              "type": "CHOICE",
+              "prompt": "What frustrates Nadia about the games industry?",
+              "options": [
+                "There is less work than before.",
+                "Sound is often left until the end.",
+                "Games have become too long."
+              ],
+              "answers": [
+                "Sound is often left until the end."
+              ],
+              "explanation": "'Studios still tend to think about audio at the very end, when the money's already been spent.' De trabajo dice que hay mucho más.",
+              "explanationEn": "'Studios still tend to think about audio at the very end, when the money's already been spent.' There is much more work now."
+            },
+            {
+              "id": "l30",
+              "type": "CHOICE",
+              "prompt": "How does Nadia feel about her next project?",
+              "options": [
+                "worried that it might fail",
+                "excited about the challenge",
+                "unsure whether to accept it"
+              ],
+              "answers": [
+                "excited about the challenge"
+              ],
+              "explanation": "'It's the biggest challenge of my career, and honestly, I can't wait to start' (estoy deseando empezar).",
+              "explanationEn": "'It's the biggest challenge of my career, and honestly, I can't wait to start.'"
+            }
+          ],
+          "variants": [
+            {
+              "id": "part4b",
+              "title": "Part 4",
+              "instructions": "Listen to an interview with Sofia Grant, a marine biologist who studies coral reefs, and pick the best answer (A, B or C). You can listen twice.",
+              "passage": null,
+              "choices": null,
+              "items": [
+                {
+                  "id": "l54",
+                  "type": "CHOICE",
+                  "prompt": "What first made Sofia interested in the sea?",
+                  "options": [
+                    "a holiday by the coast",
+                    "a documentary she watched",
+                    "a teacher at school"
+                  ],
+                  "answers": [
+                    "a documentary she watched"
+                  ],
+                  "explanation": "Lo vio en el hospital tras romperse la pierna, unas veinte veces. Creció lejos de la costa.",
+                  "explanationEn": "She watched it in hospital after breaking her leg, about twenty times. She grew up far from the coast."
+                },
+                {
+                  "id": "l55",
+                  "type": "CHOICE",
+                  "prompt": "What does Sofia say about her working day?",
+                  "options": [
+                    "It depends on the weather.",
+                    "It always includes two dives.",
+                    "It is mostly spent filming."
+                  ],
+                  "answers": [
+                    "It depends on the weather."
+                  ],
+                  "explanation": "Con buen tiempo bucean dos veces; con viento, no salen y trabajan con datos.",
+                  "explanationEn": "Good weather means two dives; when it's windy they stay in and work on data."
+                },
+                {
+                  "id": "l56",
+                  "type": "CHOICE",
+                  "prompt": "What frustrates Sofia about news reports on reefs?",
+                  "options": [
+                    "They exaggerate the damage.",
+                    "They make people think nothing can be done.",
+                    "They ignore local pollution."
+                  ],
+                  "answers": [
+                    "They make people think nothing can be done."
+                  ],
+                  "explanation": "'The news focuses so much on disaster that people give up': la gente se rinde.",
+                  "explanationEn": "'The news focuses so much on disaster that people give up.'"
+                },
+                {
+                  "id": "l57",
+                  "type": "CHOICE",
+                  "prompt": "What does Sofia say about local fishermen?",
+                  "options": [
+                    "They know a lot about the reef.",
+                    "They are often against her research.",
+                    "They help her with diving."
+                  ],
+                  "answers": [
+                    "They know a lot about the reef."
+                  ],
+                  "explanation": "'Fishermen often know far more about changes in the reef than our instruments do.'",
+                  "explanationEn": "'Fishermen often know far more about changes in the reef than our instruments do.'"
+                },
+                {
+                  "id": "l58",
+                  "type": "CHOICE",
+                  "prompt": "What does Sofia find hardest about her job?",
+                  "options": [
+                    "the physical effort of diving",
+                    "being away from her daughter",
+                    "dealing with bad weather"
+                  ],
+                  "answers": [
+                    "being away from her daughter"
+                  ],
+                  "explanation": "'Being away from my family. My daughter is eight...'",
+                  "explanationEn": "'Being away from my family. My daughter is eight...'"
+                },
+                {
+                  "id": "l59",
+                  "type": "CHOICE",
+                  "prompt": "What is Sofia's main advice for young people?",
+                  "options": [
+                    "Become an expert diver.",
+                    "Learn to write well.",
+                    "Study abroad."
+                  ],
+                  "answers": [
+                    "Learn to write well."
+                  ],
+                  "explanation": "'Learn to write well. Seriously.' Bucear bien no basta si no sabes explicar tus resultados.",
+                  "explanationEn": "'Learn to write well. Seriously.' Diving well isn't enough if you can't explain your results."
+                },
+                {
+                  "id": "l60",
+                  "type": "CHOICE",
+                  "prompt": "How does Sofia feel about her new project?",
+                  "options": [
+                    "She thinks it could be very important.",
+                    "She is worried it may not work.",
+                    "She doubts children will enjoy it."
+                  ],
+                  "answers": [
+                    "She thinks it could be very important."
+                  ],
+                  "explanation": "'It might be the most important thing I've done.'",
+                  "explanationEn": "'It might be the most important thing I've done.'"
+                }
+              ],
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "Today I'm talking to Sofia Grant, who spends half the year studying coral reefs. Sofia, was the sea always your passion?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "Not at all! I grew up in a city far from the coast and didn't see the sea until I was twelve. What got me interested was actually a documentary I watched in hospital after breaking my leg. I watched it about twenty times."
+                },
+                {
+                  "speaker": "A",
+                  "text": "What does a normal day look like?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "There's no normal day, really. When the weather's good we dive twice a day, but if it's windy we can't go out at all, and then I spend the whole day on data, which is the less glamorous side nobody films."
+                },
+                {
+                  "speaker": "A",
+                  "text": "Are reefs as damaged as we hear?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "In many places, yes. But I think the news focuses so much on disaster that people give up. In fact, some reefs recover surprisingly quickly when local pollution is reduced. I find that hopeful, and I wish more people knew it."
+                },
+                {
+                  "speaker": "A",
+                  "text": "Do you work with local communities?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "Constantly. Fishermen often know far more about changes in the reef than our instruments do. Some of our best research questions came from conversations in the harbour café."
+                },
+                {
+                  "speaker": "A",
+                  "text": "What's the hardest part of the job?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "Being away from my family. My daughter is eight, and video calls are not the same. I've started taking her with me for part of the summer, which has helped a lot."
+                },
+                {
+                  "speaker": "A",
+                  "text": "What would you say to young people who want to do this?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "Learn to write well. Seriously. You can be a brilliant diver, but if you can't explain your results clearly, nobody will fund your work."
+                },
+                {
+                  "speaker": "A",
+                  "text": "And what's next?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "We're starting a project with schools, where children monitor a small reef near the coast. I honestly think it might be the most important thing I've done."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "from": 0,
+      "label": "Below B1"
+    },
+    {
+      "from": 0.45,
+      "label": "B1"
+    },
+    {
+      "from": 0.6,
+      "label": "B2"
+    },
+    {
+      "from": 0.8,
+      "label": "C1"
+    }
+  ]
+}

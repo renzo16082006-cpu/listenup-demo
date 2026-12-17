@@ -1,0 +1,502 @@
+[
+  {
+    "word": "achieve",
+    "meaningEs": "conseguir, lograr",
+    "exampleEn": "She worked hard to achieve her goals."
+  },
+  {
+    "word": "afford",
+    "meaningEs": "permitirse (pagar)",
+    "exampleEn": "I can't afford a new car right now."
+  },
+  {
+    "word": "annoying",
+    "meaningEs": "molesto, pesado",
+    "exampleEn": "That noise is really annoying."
+  },
+  {
+    "word": "anyway",
+    "meaningEs": "de todos modos",
+    "exampleEn": "It was raining, but we went out anyway."
+  },
+  {
+    "word": "appointment",
+    "meaningEs": "cita (médico, trabajo)",
+    "exampleEn": "I have a dentist appointment at five."
+  },
+  {
+    "word": "approach",
+    "meaningEs": "acercarse; enfoque",
+    "exampleEn": "We need a different approach to this problem."
+  },
+  {
+    "word": "argue",
+    "meaningEs": "discutir",
+    "exampleEn": "My neighbours argue every night."
+  },
+  {
+    "word": "aware",
+    "meaningEs": "consciente, al tanto",
+    "exampleEn": "Are you aware of the risks?"
+  },
+  {
+    "word": "awkward",
+    "meaningEs": "incómodo, violento",
+    "exampleEn": "There was an awkward silence after his joke."
+  },
+  {
+    "word": "bargain",
+    "meaningEs": "ganga",
+    "exampleEn": "These shoes were a real bargain."
+  },
+  {
+    "word": "behave",
+    "meaningEs": "comportarse",
+    "exampleEn": "The kids behaved very well at the party."
+  },
+  {
+    "word": "belong",
+    "meaningEs": "pertenecer, ser de",
+    "exampleEn": "Does this bag belong to you?"
+  },
+  {
+    "word": "bother",
+    "meaningEs": "molestar; molestarse en",
+    "exampleEn": "Sorry to bother you, but can I ask a question?"
+  },
+  {
+    "word": "brave",
+    "meaningEs": "valiente",
+    "exampleEn": "It was brave of you to tell the truth."
+  },
+  {
+    "word": "busy",
+    "meaningEs": "ocupado",
+    "exampleEn": "I'm too busy to go out this week."
+  },
+  {
+    "word": "career",
+    "meaningEs": "carrera profesional",
+    "exampleEn": "She wants a career in medicine."
+  },
+  {
+    "word": "cheat",
+    "meaningEs": "hacer trampa; engañar",
+    "exampleEn": "He was caught cheating in the exam."
+  },
+  {
+    "word": "complain",
+    "meaningEs": "quejarse",
+    "exampleEn": "Customers complained about the long wait."
+  },
+  {
+    "word": "confident",
+    "meaningEs": "seguro de sí mismo",
+    "exampleEn": "She feels confident about the interview."
+  },
+  {
+    "word": "convince",
+    "meaningEs": "convencer",
+    "exampleEn": "I couldn't convince him to come."
+  },
+  {
+    "word": "cope",
+    "meaningEs": "arreglárselas, sobrellevar",
+    "exampleEn": "How do you cope with so much stress?"
+  },
+  {
+    "word": "crowded",
+    "meaningEs": "abarrotado, lleno de gente",
+    "exampleEn": "The bus was so crowded I had to stand."
+  },
+  {
+    "word": "deal with",
+    "meaningEs": "ocuparse de, lidiar con",
+    "exampleEn": "I'll deal with the emails tomorrow."
+  },
+  {
+    "word": "decrease",
+    "meaningEs": "disminuir",
+    "exampleEn": "The number of smokers has decreased."
+  },
+  {
+    "word": "deserve",
+    "meaningEs": "merecer",
+    "exampleEn": "You deserve a holiday after all that work."
+  },
+  {
+    "word": "disappointed",
+    "meaningEs": "decepcionado",
+    "exampleEn": "I was disappointed with the ending of the film."
+  },
+  {
+    "word": "eager",
+    "meaningEs": "con ganas, deseoso",
+    "exampleEn": "The students were eager to start."
+  },
+  {
+    "word": "embarrassed",
+    "meaningEs": "avergonzado (no embarazada)",
+    "exampleEn": "I was so embarrassed when I fell over."
+  },
+  {
+    "word": "enjoy",
+    "meaningEs": "disfrutar",
+    "exampleEn": "I really enjoyed the concert."
+  },
+  {
+    "word": "enough",
+    "meaningEs": "suficiente",
+    "exampleEn": "We don't have enough chairs for everyone."
+  },
+  {
+    "word": "eventually",
+    "meaningEs": "al final, finalmente (no eventualmente)",
+    "exampleEn": "After hours of waiting, the bus eventually arrived."
+  },
+  {
+    "word": "exhausted",
+    "meaningEs": "agotado",
+    "exampleEn": "I'm exhausted after the long trip."
+  },
+  {
+    "word": "expensive",
+    "meaningEs": "caro",
+    "exampleEn": "London is an expensive city to live in."
+  },
+  {
+    "word": "fair",
+    "meaningEs": "justo",
+    "exampleEn": "It isn't fair that I always do the dishes."
+  },
+  {
+    "word": "figure out",
+    "meaningEs": "averiguar, entender",
+    "exampleEn": "I can't figure out how this app works."
+  },
+  {
+    "word": "forgive",
+    "meaningEs": "perdonar",
+    "exampleEn": "Please forgive me, I didn't mean it."
+  },
+  {
+    "word": "frightened",
+    "meaningEs": "asustado",
+    "exampleEn": "The little girl was frightened of the dark."
+  },
+  {
+    "word": "get along",
+    "meaningEs": "llevarse bien",
+    "exampleEn": "Do you get along with your sister?"
+  },
+  {
+    "word": "give up",
+    "meaningEs": "rendirse; dejar (un hábito)",
+    "exampleEn": "Don't give up, you're almost there!"
+  },
+  {
+    "word": "goal",
+    "meaningEs": "objetivo; gol",
+    "exampleEn": "My goal is to speak English fluently."
+  },
+  {
+    "word": "guess",
+    "meaningEs": "adivinar; suponer",
+    "exampleEn": "Guess who I saw at the supermarket!"
+  },
+  {
+    "word": "handle",
+    "meaningEs": "manejar, encargarse de",
+    "exampleEn": "Can you handle this on your own?"
+  },
+  {
+    "word": "hardly",
+    "meaningEs": "apenas",
+    "exampleEn": "I could hardly hear what she said."
+  },
+  {
+    "word": "improve",
+    "meaningEs": "mejorar",
+    "exampleEn": "Watching series will improve your listening."
+  },
+  {
+    "word": "in charge of",
+    "meaningEs": "a cargo de",
+    "exampleEn": "Who is in charge of the project?"
+  },
+  {
+    "word": "instead",
+    "meaningEs": "en lugar de eso",
+    "exampleEn": "We didn't take the bus. We walked instead."
+  },
+  {
+    "word": "jealous",
+    "meaningEs": "celoso, envidioso",
+    "exampleEn": "He's jealous of his brother's success."
+  },
+  {
+    "word": "keen on",
+    "meaningEs": "aficionado a, entusiasta de",
+    "exampleEn": "I'm not very keen on horror films."
+  },
+  {
+    "word": "lack",
+    "meaningEs": "falta, carencia",
+    "exampleEn": "The project failed because of a lack of money."
+  },
+  {
+    "word": "lazy",
+    "meaningEs": "vago, perezoso",
+    "exampleEn": "I feel lazy on Sunday mornings."
+  },
+  {
+    "word": "look forward to",
+    "meaningEs": "tener ganas de",
+    "exampleEn": "I'm looking forward to the weekend."
+  },
+  {
+    "word": "mess",
+    "meaningEs": "desorden, lío",
+    "exampleEn": "Your room is a complete mess!"
+  },
+  {
+    "word": "miss",
+    "meaningEs": "echar de menos; perder (un bus)",
+    "exampleEn": "I miss my friends from school."
+  },
+  {
+    "word": "nearly",
+    "meaningEs": "casi",
+    "exampleEn": "I nearly forgot your birthday."
+  },
+  {
+    "word": "nervous",
+    "meaningEs": "nervioso",
+    "exampleEn": "I always get nervous before exams."
+  },
+  {
+    "word": "obvious",
+    "meaningEs": "obvio",
+    "exampleEn": "The answer was obvious."
+  },
+  {
+    "word": "offer",
+    "meaningEs": "ofrecer; oferta",
+    "exampleEn": "They offered me a job in Madrid."
+  },
+  {
+    "word": "outcome",
+    "meaningEs": "resultado",
+    "exampleEn": "We're still waiting for the outcome of the meeting."
+  },
+  {
+    "word": "overcome",
+    "meaningEs": "superar",
+    "exampleEn": "She overcame her fear of flying."
+  },
+  {
+    "word": "owe",
+    "meaningEs": "deber (dinero o un favor)",
+    "exampleEn": "I owe you ten euros."
+  },
+  {
+    "word": "pretend",
+    "meaningEs": "fingir (no pretender)",
+    "exampleEn": "He pretended to be asleep."
+  },
+  {
+    "word": "proud",
+    "meaningEs": "orgulloso",
+    "exampleEn": "My parents are proud of me."
+  },
+  {
+    "word": "purpose",
+    "meaningEs": "propósito, finalidad",
+    "exampleEn": "What is the purpose of this meeting?"
+  },
+  {
+    "word": "quit",
+    "meaningEs": "dejar (un trabajo, un hábito)",
+    "exampleEn": "She quit her job to travel the world."
+  },
+  {
+    "word": "raise",
+    "meaningEs": "subir, levantar; criar",
+    "exampleEn": "Raise your hand if you have a question."
+  },
+  {
+    "word": "realise",
+    "meaningEs": "darse cuenta (no realizar)",
+    "exampleEn": "I didn't realise it was so late."
+  },
+  {
+    "word": "reliable",
+    "meaningEs": "fiable",
+    "exampleEn": "My old car isn't very reliable."
+  },
+  {
+    "word": "remind",
+    "meaningEs": "recordar a alguien",
+    "exampleEn": "Remind me to call my mum."
+  },
+  {
+    "word": "rent",
+    "meaningEs": "alquilar; alquiler",
+    "exampleEn": "We rent a small flat near the centre."
+  },
+  {
+    "word": "rude",
+    "meaningEs": "maleducado",
+    "exampleEn": "It's rude to talk with your mouth full."
+  },
+  {
+    "word": "run out of",
+    "meaningEs": "quedarse sin",
+    "exampleEn": "We've run out of milk."
+  },
+  {
+    "word": "scared",
+    "meaningEs": "asustado",
+    "exampleEn": "Are you scared of spiders?"
+  },
+  {
+    "word": "shy",
+    "meaningEs": "tímido",
+    "exampleEn": "He's too shy to speak in public."
+  },
+  {
+    "word": "skill",
+    "meaningEs": "habilidad",
+    "exampleEn": "Listening is an important skill."
+  },
+  {
+    "word": "smart",
+    "meaningEs": "listo, inteligente; elegante",
+    "exampleEn": "She's a very smart student."
+  },
+  {
+    "word": "solve",
+    "meaningEs": "resolver",
+    "exampleEn": "Can you solve this puzzle?"
+  },
+  {
+    "word": "spend",
+    "meaningEs": "gastar (dinero); pasar (tiempo)",
+    "exampleEn": "I spend too much time on my phone."
+  },
+  {
+    "word": "steal",
+    "meaningEs": "robar (una cosa)",
+    "exampleEn": "Somebody tried to steal my bike last night."
+  },
+  {
+    "word": "struggle",
+    "meaningEs": "costar mucho, luchar",
+    "exampleEn": "I struggle to understand fast speakers."
+  },
+  {
+    "word": "succeed",
+    "meaningEs": "tener éxito",
+    "exampleEn": "If you practise every day, you'll succeed."
+  },
+  {
+    "word": "suggest",
+    "meaningEs": "sugerir",
+    "exampleEn": "I suggest we leave early."
+  },
+  {
+    "word": "support",
+    "meaningEs": "apoyar; apoyo",
+    "exampleEn": "My family always supports me."
+  },
+  {
+    "word": "surprised",
+    "meaningEs": "sorprendido",
+    "exampleEn": "I was surprised to see him there."
+  },
+  {
+    "word": "take care of",
+    "meaningEs": "cuidar de",
+    "exampleEn": "Who takes care of your dog when you travel?"
+  },
+  {
+    "word": "tidy",
+    "meaningEs": "ordenado; ordenar",
+    "exampleEn": "Please tidy your room before dinner."
+  },
+  {
+    "word": "tired",
+    "meaningEs": "cansado",
+    "exampleEn": "I'm too tired to cook tonight."
+  },
+  {
+    "word": "trust",
+    "meaningEs": "confiar; confianza",
+    "exampleEn": "I trust you completely."
+  },
+  {
+    "word": "turn down",
+    "meaningEs": "rechazar; bajar (el volumen)",
+    "exampleEn": "She turned down the job offer."
+  },
+  {
+    "word": "unless",
+    "meaningEs": "a menos que",
+    "exampleEn": "We'll go to the beach unless it rains."
+  },
+  {
+    "word": "upset",
+    "meaningEs": "disgustado, molesto",
+    "exampleEn": "She was upset because nobody called her."
+  },
+  {
+    "word": "useful",
+    "meaningEs": "útil",
+    "exampleEn": "This app is really useful."
+  },
+  {
+    "word": "waste",
+    "meaningEs": "malgastar; desperdicio",
+    "exampleEn": "Don't waste water."
+  },
+  {
+    "word": "weird",
+    "meaningEs": "raro",
+    "exampleEn": "That's weird. The door was open."
+  },
+  {
+    "word": "whole",
+    "meaningEs": "entero, todo",
+    "exampleEn": "I ate the whole pizza by myself."
+  },
+  {
+    "word": "willing",
+    "meaningEs": "dispuesto",
+    "exampleEn": "Are you willing to help us?"
+  },
+  {
+    "word": "worried",
+    "meaningEs": "preocupado",
+    "exampleEn": "I'm worried about my exam."
+  },
+  {
+    "word": "worth",
+    "meaningEs": "que vale la pena",
+    "exampleEn": "The film is worth watching."
+  },
+  {
+    "word": "yet",
+    "meaningEs": "todavía (en preguntas y negativas)",
+    "exampleEn": "Have you finished yet?"
+  },
+  {
+    "word": "actually",
+    "meaningEs": "en realidad (no actualmente)",
+    "exampleEn": "I actually prefer tea to coffee."
+  },
+  {
+    "word": "sensible",
+    "meaningEs": "sensato (no sensible)",
+    "exampleEn": "That's a sensible decision."
+  }
+]

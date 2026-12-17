@@ -1,0 +1,4308 @@
+{
+  "id": "aptis",
+  "title": "A1–C practice (Aptis format)",
+  "level": "A1–C",
+  "passMark": 0.5,
+  "papers": [
+    {
+      "id": "core",
+      "title": "Core: Grammar and Vocabulary",
+      "minutes": 25,
+      "parts": [
+        {
+          "id": "grammar",
+          "title": "Grammar",
+          "instructions": "Choose the word or words that best complete each sentence. You get 25 questions from a bank, different every time.",
+          "passage": null,
+          "choices": null,
+          "items": [
+            {
+              "id": "g1",
+              "type": "CHOICE",
+              "prompt": "I ____ to the gym three times a week.",
+              "options": [
+                "go",
+                "goes",
+                "going"
+              ],
+              "answers": [
+                "go"
+              ],
+              "explanation": "Presente simple para costumbres: I go (sin -s, que es solo para he/she/it).",
+              "explanationEn": "Present simple for habits: I go (the -s is only for he/she/it)."
+            },
+            {
+              "id": "g2",
+              "type": "CHOICE",
+              "prompt": "She has lived here ____ 2015.",
+              "options": [
+                "for",
+                "since",
+                "from"
+              ],
+              "answers": [
+                "since"
+              ],
+              "explanation": "Since + el momento en que empezó (2015); for + cuánto tiempo (for ten years).",
+              "explanationEn": "Since + the starting point (2015); for + a period (for ten years)."
+            },
+            {
+              "id": "g3",
+              "type": "CHOICE",
+              "prompt": "If it ____ tomorrow, we'll stay at home.",
+              "options": [
+                "rains",
+                "will rain",
+                "rained"
+              ],
+              "answers": [
+                "rains"
+              ],
+              "explanation": "Primer condicional: if + presente, will + verbo. Detrás de if no va will.",
+              "explanationEn": "First conditional: if + present, will + verb. No 'will' after if."
+            },
+            {
+              "id": "g4",
+              "type": "CHOICE",
+              "prompt": "This is the ____ film I've ever seen.",
+              "options": [
+                "worse",
+                "worst",
+                "most bad"
+              ],
+              "answers": [
+                "worst"
+              ],
+              "explanation": "Superlativo de bad: the worst. Worse es el comparativo (worse than).",
+              "explanationEn": "Superlative of bad: the worst. Worse is the comparative (worse than)."
+            },
+            {
+              "id": "g5",
+              "type": "CHOICE",
+              "prompt": "We ____ dinner when the phone rang.",
+              "options": [
+                "were having",
+                "had",
+                "have had"
+              ],
+              "answers": [
+                "were having"
+              ],
+              "explanation": "Pasado continuo para la acción que estaba en marcha cuando otra la interrumpe (rang).",
+              "explanationEn": "Past continuous for the longer action interrupted by another (rang)."
+            },
+            {
+              "id": "g6",
+              "type": "CHOICE",
+              "prompt": "You ____ wear a uniform at my school. It's compulsory.",
+              "options": [
+                "have to",
+                "don't have to",
+                "mustn't"
+              ],
+              "answers": [
+                "have to"
+              ],
+              "explanation": "Compulsory = obligatorio: have to. Don't have to = no hace falta; mustn't = está prohibido.",
+              "explanationEn": "Compulsory means you have to. Don't have to = it's not necessary; mustn't = it's forbidden."
+            },
+            {
+              "id": "g7",
+              "type": "CHOICE",
+              "prompt": "I'm not used to ____ up so early.",
+              "options": [
+                "get",
+                "getting",
+                "got"
+              ],
+              "answers": [
+                "getting"
+              ],
+              "explanation": "Be used to + -ing = estar acostumbrado a. 'To' aquí es preposición.",
+              "explanationEn": "Be used to + -ing. Here 'to' is a preposition."
+            },
+            {
+              "id": "g8",
+              "type": "CHOICE",
+              "prompt": "The house ____ in 1920.",
+              "options": [
+                "was built",
+                "built",
+                "has built"
+              ],
+              "answers": [
+                "was built"
+              ],
+              "explanation": "Pasiva en pasado: la casa no construye, la construyeron: was built.",
+              "explanationEn": "Past passive: the house didn't build anything, it was built."
+            },
+            {
+              "id": "g9",
+              "type": "CHOICE",
+              "prompt": "He asked me where I ____.",
+              "options": [
+                "lived",
+                "do live",
+                "did I live"
+              ],
+              "answers": [
+                "lived"
+              ],
+              "explanation": "Pregunta indirecta: orden normal (sujeto + verbo) y el tiempo retrocede: where I lived.",
+              "explanationEn": "Reported question: normal word order and the tense goes back: where I lived."
+            },
+            {
+              "id": "g10",
+              "type": "CHOICE",
+              "prompt": "There isn't ____ milk left.",
+              "options": [
+                "some",
+                "any",
+                "many"
+              ],
+              "answers": [
+                "any"
+              ],
+              "explanation": "Any en frases negativas. Many va con contables (milk es incontable).",
+              "explanationEn": "Any in negative sentences. Many is for countable nouns (milk is uncountable)."
+            },
+            {
+              "id": "g11",
+              "type": "CHOICE",
+              "prompt": "I wish I ____ more free time.",
+              "options": [
+                "had",
+                "have",
+                "would have"
+              ],
+              "answers": [
+                "had"
+              ],
+              "explanation": "Wish + pasado para desear que el presente fuera distinto: I wish I had.",
+              "explanationEn": "Wish + past to want the present to be different: I wish I had."
+            },
+            {
+              "id": "g12",
+              "type": "CHOICE",
+              "prompt": "By next June, she ____ her degree.",
+              "options": [
+                "will have finished",
+                "will finish",
+                "finishes"
+              ],
+              "answers": [
+                "will have finished"
+              ],
+              "explanation": "By + momento futuro: futuro perfecto, algo que estará terminado antes de entonces.",
+              "explanationEn": "By + future time: future perfect, something completed before then."
+            },
+            {
+              "id": "g13",
+              "type": "CHOICE",
+              "prompt": "Neither Tom ____ Sara came to the party.",
+              "options": [
+                "nor",
+                "or",
+                "and"
+              ],
+              "answers": [
+                "nor"
+              ],
+              "explanation": "Neither ... nor = ni ... ni. Either va con or.",
+              "explanationEn": "Neither ... nor. Either goes with or."
+            },
+            {
+              "id": "g14",
+              "type": "CHOICE",
+              "prompt": "That's the restaurant ____ we had our first date.",
+              "options": [
+                "where",
+                "which",
+                "who"
+              ],
+              "answers": [
+                "where"
+              ],
+              "explanation": "Where para lugares cuando sigue una frase completa (we had our first date).",
+              "explanationEn": "Where for places when a full clause follows (we had our first date)."
+            },
+            {
+              "id": "g15",
+              "type": "CHOICE",
+              "prompt": "You'd better ____ a coat. It's cold.",
+              "options": [
+                "take",
+                "to take",
+                "taking"
+              ],
+              "answers": [
+                "take"
+              ],
+              "explanation": "Had better + infinitivo sin to: you'd better take.",
+              "explanationEn": "Had better + bare infinitive: you'd better take."
+            },
+            {
+              "id": "g16",
+              "type": "CHOICE",
+              "prompt": "She suggested ____ a taxi.",
+              "options": [
+                "taking",
+                "to take",
+                "take"
+              ],
+              "answers": [
+                "taking"
+              ],
+              "explanation": "Suggest + -ing: she suggested taking. No se dice 'suggest to take'.",
+              "explanationEn": "Suggest + -ing: she suggested taking. Not 'suggest to take'."
+            },
+            {
+              "id": "g17",
+              "type": "CHOICE",
+              "prompt": "I've been waiting ____ an hour.",
+              "options": [
+                "for",
+                "since",
+                "during"
+              ],
+              "answers": [
+                "for"
+              ],
+              "explanation": "For + duración (an hour). During va con un nombre de periodo (during the film).",
+              "explanationEn": "For + a length of time (an hour). During goes with a period (during the film)."
+            },
+            {
+              "id": "g18",
+              "type": "CHOICE",
+              "prompt": "If I had known, I ____ you.",
+              "options": [
+                "would have told",
+                "would tell",
+                "had told"
+              ],
+              "answers": [
+                "would have told"
+              ],
+              "explanation": "Tercer condicional: if + past perfect, would have + participio. Algo del pasado que no pasó.",
+              "explanationEn": "Third conditional: if + past perfect, would have + past participle."
+            },
+            {
+              "id": "g19",
+              "type": "CHOICE",
+              "prompt": "He's ____ tall to be a jockey.",
+              "options": [
+                "too",
+                "enough",
+                "very"
+              ],
+              "answers": [
+                "too"
+              ],
+              "explanation": "Too + adjetivo + to = demasiado ... para. Enough iría detrás (tall enough).",
+              "explanationEn": "Too + adjective + to. Enough would go after the adjective (tall enough)."
+            },
+            {
+              "id": "g20",
+              "type": "CHOICE",
+              "prompt": "Let's meet ____ Monday morning.",
+              "options": [
+                "on",
+                "in",
+                "at"
+              ],
+              "answers": [
+                "on"
+              ],
+              "explanation": "On con días, también con 'Monday morning'. In the morning, pero on Monday morning.",
+              "explanationEn": "On with days, also 'Monday morning'. In the morning, but on Monday morning."
+            },
+            {
+              "id": "g21",
+              "type": "CHOICE",
+              "prompt": "Hardly ____ arrived when it started to rain.",
+              "options": [
+                "had we",
+                "we had",
+                "did we"
+              ],
+              "answers": [
+                "had we"
+              ],
+              "explanation": "Con hardly al principio, inversión: hardly had we arrived (apenas habíamos llegado).",
+              "explanationEn": "With hardly at the start, invert subject and verb: hardly had we arrived."
+            },
+            {
+              "id": "g22",
+              "type": "CHOICE",
+              "prompt": "The more you practise, ____ you get.",
+              "options": [
+                "the better",
+                "better",
+                "the best"
+              ],
+              "answers": [
+                "the better"
+              ],
+              "explanation": "The + comparativo, the + comparativo: the more ..., the better (cuanto más, mejor).",
+              "explanationEn": "The + comparative, the + comparative: the more ..., the better."
+            },
+            {
+              "id": "g23",
+              "type": "CHOICE",
+              "prompt": "I can't find my keys. I must ____ them at work.",
+              "options": [
+                "have left",
+                "had left",
+                "leave"
+              ],
+              "answers": [
+                "have left"
+              ],
+              "explanation": "Must have + participio = deducción sobre el pasado: seguro que me las dejé.",
+              "explanationEn": "Must have + past participle = a deduction about the past."
+            },
+            {
+              "id": "g24",
+              "type": "CHOICE",
+              "prompt": "I'd rather you ____ smoke in here.",
+              "options": [
+                "didn't",
+                "don't",
+                "won't"
+              ],
+              "answers": [
+                "didn't"
+              ],
+              "explanation": "I'd rather + otra persona + pasado: I'd rather you didn't (preferiría que no).",
+              "explanationEn": "I'd rather + another person + past simple: I'd rather you didn't."
+            },
+            {
+              "id": "g25",
+              "type": "CHOICE",
+              "prompt": "It's time we ____ home.",
+              "options": [
+                "went",
+                "go",
+                "will go"
+              ],
+              "answers": [
+                "went"
+              ],
+              "explanation": "It's time + sujeto + pasado = ya es hora de que...: it's time we went.",
+              "explanationEn": "It's time + subject + past simple: it's time we went."
+            },
+            {
+              "id": "g26",
+              "type": "CHOICE",
+              "prompt": "She ____ in Madrid since she was a child.",
+              "options": [
+                "has lived",
+                "lives",
+                "is living"
+              ],
+              "answers": [
+                "has lived"
+              ],
+              "explanation": "Since + desde cuándo pide presente perfecto: has lived.",
+              "explanationEn": "Since + a starting point needs the present perfect: has lived."
+            },
+            {
+              "id": "g27",
+              "type": "CHOICE",
+              "prompt": "How ____ sugar do you take?",
+              "options": [
+                "much",
+                "many",
+                "a lot"
+              ],
+              "answers": [
+                "much"
+              ],
+              "explanation": "Sugar es incontable: how much. How many va con contables.",
+              "explanationEn": "Sugar is uncountable: how much. How many is for countable nouns."
+            },
+            {
+              "id": "g28",
+              "type": "CHOICE",
+              "prompt": "I'll call you when I ____ home.",
+              "options": [
+                "get",
+                "will get",
+                "got"
+              ],
+              "answers": [
+                "get"
+              ],
+              "explanation": "Después de when hablando del futuro va presente: when I get home.",
+              "explanationEn": "After when, talking about the future, we use the present: when I get home."
+            },
+            {
+              "id": "g29",
+              "type": "CHOICE",
+              "prompt": "He's the man ____ car was stolen.",
+              "options": [
+                "whose",
+                "who",
+                "which"
+              ],
+              "answers": [
+                "whose"
+              ],
+              "explanation": "Whose = cuyo: el coche de ese hombre.",
+              "explanationEn": "Whose shows possession: the man's car."
+            },
+            {
+              "id": "g30",
+              "type": "CHOICE",
+              "prompt": "We didn't go out ____ the rain.",
+              "options": [
+                "because of",
+                "because",
+                "although"
+              ],
+              "answers": [
+                "because of"
+              ],
+              "explanation": "Because of + nombre (the rain); because + frase completa (because it was raining).",
+              "explanationEn": "Because of + noun (the rain); because + clause (because it was raining)."
+            },
+            {
+              "id": "g31",
+              "type": "CHOICE",
+              "prompt": "This bag is ____ than that one.",
+              "options": [
+                "heavier",
+                "more heavy",
+                "heaviest"
+              ],
+              "answers": [
+                "heavier"
+              ],
+              "explanation": "Adjetivo corto acabado en -y: heavy → heavier than.",
+              "explanationEn": "Short adjective ending in -y: heavy → heavier than."
+            },
+            {
+              "id": "g32",
+              "type": "CHOICE",
+              "prompt": "Have you ever ____ to Japan?",
+              "options": [
+                "been",
+                "gone",
+                "went"
+              ],
+              "answers": [
+                "been"
+              ],
+              "explanation": "Have you ever been to = ¿has estado alguna vez en...? Gone significa que se fue y no ha vuelto.",
+              "explanationEn": "Have you ever been to... Gone means the person went and is still there."
+            },
+            {
+              "id": "g33",
+              "type": "CHOICE",
+              "prompt": "I ____ here for three years now.",
+              "options": [
+                "have worked",
+                "work",
+                "am working"
+              ],
+              "answers": [
+                "have worked"
+              ],
+              "explanation": "For + tiempo hasta ahora: presente perfecto (have worked).",
+              "explanationEn": "For + a period up to now: present perfect (have worked)."
+            },
+            {
+              "id": "g34",
+              "type": "CHOICE",
+              "prompt": "She told me she ____ tired.",
+              "options": [
+                "was",
+                "is being",
+                "were"
+              ],
+              "answers": [
+                "was"
+              ],
+              "explanation": "Estilo indirecto: told me + el verbo retrocede al pasado: she was tired.",
+              "explanationEn": "Reported speech after told: the verb moves back to the past: she was tired."
+            },
+            {
+              "id": "g35",
+              "type": "CHOICE",
+              "prompt": "You ____ smoke in the hospital. It's not allowed.",
+              "options": [
+                "mustn't",
+                "don't have to",
+                "needn't"
+              ],
+              "answers": [
+                "mustn't"
+              ],
+              "explanation": "Not allowed = prohibido: mustn't. Don't have to y needn't significan que no hace falta.",
+              "explanationEn": "Not allowed means it's forbidden: mustn't. Don't have to and needn't mean it's not necessary."
+            },
+            {
+              "id": "g36",
+              "type": "CHOICE",
+              "prompt": "The film was so ____ that I fell asleep.",
+              "options": [
+                "boring",
+                "bored",
+                "bore"
+              ],
+              "answers": [
+                "boring"
+              ],
+              "explanation": "-ing describe la cosa (the film was boring); -ed describe cómo te sientes (I was bored).",
+              "explanationEn": "-ing describes the thing (the film was boring); -ed describes how you feel (I was bored)."
+            },
+            {
+              "id": "g37",
+              "type": "CHOICE",
+              "prompt": "I'm looking forward ____ you.",
+              "options": [
+                "to seeing",
+                "to see",
+                "seeing"
+              ],
+              "answers": [
+                "to seeing"
+              ],
+              "explanation": "Look forward to + -ing: aquí 'to' es preposición.",
+              "explanationEn": "Look forward to + -ing: here 'to' is a preposition."
+            },
+            {
+              "id": "g38",
+              "type": "CHOICE",
+              "prompt": "If I ____ you, I'd take the job.",
+              "options": [
+                "were",
+                "am",
+                "would be"
+              ],
+              "answers": [
+                "were"
+              ],
+              "explanation": "Para aconsejar: If I were you (segundo condicional, con were).",
+              "explanationEn": "To give advice: If I were you (second conditional, with were)."
+            },
+            {
+              "id": "g39",
+              "type": "CHOICE",
+              "prompt": "The letter ____ yesterday.",
+              "options": [
+                "arrived",
+                "was arrived",
+                "has arrived"
+              ],
+              "answers": [
+                "arrived"
+              ],
+              "explanation": "Arrive no tiene pasiva, y con yesterday va pasado simple: arrived.",
+              "explanationEn": "Arrive has no passive, and yesterday needs the past simple: arrived."
+            },
+            {
+              "id": "g40",
+              "type": "CHOICE",
+              "prompt": "There are ____ people here than last year.",
+              "options": [
+                "fewer",
+                "less",
+                "little"
+              ],
+              "answers": [
+                "fewer"
+              ],
+              "explanation": "People es contable: fewer. Less va con incontables (less time).",
+              "explanationEn": "People is countable: fewer. Less is for uncountable nouns (less time)."
+            },
+            {
+              "id": "g41",
+              "type": "CHOICE",
+              "prompt": "He drives ____ than his brother.",
+              "options": [
+                "more carefully",
+                "more careful",
+                "carefullier"
+              ],
+              "answers": [
+                "more carefully"
+              ],
+              "explanation": "Para describir cómo conduce hace falta un adverbio: more carefully.",
+              "explanationEn": "To describe how he drives we need an adverb: more carefully."
+            },
+            {
+              "id": "g42",
+              "type": "CHOICE",
+              "prompt": "By the time we arrived, the film ____.",
+              "options": [
+                "had started",
+                "has started",
+                "started"
+              ],
+              "answers": [
+                "had started"
+              ],
+              "explanation": "Algo que pasó antes de otro momento del pasado: past perfect (had started).",
+              "explanationEn": "Something that happened before another past moment: past perfect (had started)."
+            },
+            {
+              "id": "g43",
+              "type": "CHOICE",
+              "prompt": "I'd like ____ the manager, please.",
+              "options": [
+                "to speak to",
+                "speaking to",
+                "speak to"
+              ],
+              "answers": [
+                "to speak to"
+              ],
+              "explanation": "Would like + to + infinitivo: I'd like to speak to.",
+              "explanationEn": "Would like + to + infinitive: I'd like to speak to."
+            },
+            {
+              "id": "g44",
+              "type": "CHOICE",
+              "prompt": "She's interested ____ learning Chinese.",
+              "options": [
+                "in",
+                "on",
+                "for"
+              ],
+              "answers": [
+                "in"
+              ],
+              "explanation": "Interested in = interesado en.",
+              "explanationEn": "Interested in."
+            },
+            {
+              "id": "g45",
+              "type": "CHOICE",
+              "prompt": "They ____ be at home. The lights are on.",
+              "options": [
+                "must",
+                "can't",
+                "mustn't"
+              ],
+              "answers": [
+                "must"
+              ],
+              "explanation": "Deducción segura: las luces están encendidas, así que must be (seguro que están).",
+              "explanationEn": "A logical deduction: the lights are on, so they must be at home."
+            },
+            {
+              "id": "g46",
+              "type": "CHOICE",
+              "prompt": "Not only ____ late, but he also forgot the tickets.",
+              "options": [
+                "was he",
+                "he was",
+                "he did"
+              ],
+              "answers": [
+                "was he"
+              ],
+              "explanation": "Con not only al principio, inversión: not only was he late.",
+              "explanationEn": "With not only at the start, invert subject and verb: not only was he late."
+            },
+            {
+              "id": "g47",
+              "type": "CHOICE",
+              "prompt": "The report needs ____ by Friday.",
+              "options": [
+                "to be finished",
+                "finishing to",
+                "finish"
+              ],
+              "answers": [
+                "to be finished"
+              ],
+              "explanation": "Need + to be + participio (pasiva): el informe tiene que estar terminado.",
+              "explanationEn": "Need + to be + past participle (passive): the report must be finished."
+            },
+            {
+              "id": "g48",
+              "type": "CHOICE",
+              "prompt": "I'd prefer ____ at home tonight.",
+              "options": [
+                "to stay",
+                "staying",
+                "stay"
+              ],
+              "answers": [
+                "to stay"
+              ],
+              "explanation": "Would prefer + to + infinitivo: I'd prefer to stay.",
+              "explanationEn": "Would prefer + to + infinitive: I'd prefer to stay."
+            },
+            {
+              "id": "g49",
+              "type": "CHOICE",
+              "prompt": "Had I known about the problem, I ____ something.",
+              "options": [
+                "would have done",
+                "would do",
+                "had done"
+              ],
+              "answers": [
+                "would have done"
+              ],
+              "explanation": "Had I known = If I had known (tercer condicional): would have done.",
+              "explanationEn": "Had I known = If I had known (third conditional): would have done."
+            },
+            {
+              "id": "g50",
+              "type": "CHOICE",
+              "prompt": "She denied ____ the money.",
+              "options": [
+                "taking",
+                "to take",
+                "take"
+              ],
+              "answers": [
+                "taking"
+              ],
+              "explanation": "Deny + -ing: she denied taking.",
+              "explanationEn": "Deny + -ing: she denied taking."
+            }
+          ],
+          "pick": 25
+        },
+        {
+          "id": "vocab1",
+          "title": "Vocabulary 1",
+          "instructions": "Choose the word from the list (A–J) that has the most similar meaning to each word.",
+          "passage": null,
+          "choices": [
+            {
+              "letter": "A",
+              "text": "wealthy"
+            },
+            {
+              "letter": "B",
+              "text": "finish"
+            },
+            {
+              "letter": "C",
+              "text": "large"
+            },
+            {
+              "letter": "D",
+              "text": "cross"
+            },
+            {
+              "letter": "E",
+              "text": "slow"
+            },
+            {
+              "letter": "F",
+              "text": "start"
+            },
+            {
+              "letter": "G",
+              "text": "calm"
+            },
+            {
+              "letter": "H",
+              "text": "fast"
+            },
+            {
+              "letter": "I",
+              "text": "poor"
+            },
+            {
+              "letter": "J",
+              "text": "small"
+            }
+          ],
+          "items": [
+            {
+              "id": "v1",
+              "type": "SHARED",
+              "prompt": "big",
+              "options": null,
+              "answers": [
+                "C"
+              ],
+              "explanation": "Big = large (grande).",
+              "explanationEn": "Big and large both mean of great size."
+            },
+            {
+              "id": "v2",
+              "type": "SHARED",
+              "prompt": "begin",
+              "options": null,
+              "answers": [
+                "F"
+              ],
+              "explanation": "Begin = start (empezar). Finish es lo contrario.",
+              "explanationEn": "Begin = start. Finish is the opposite."
+            },
+            {
+              "id": "v3",
+              "type": "SHARED",
+              "prompt": "quick",
+              "options": null,
+              "answers": [
+                "H"
+              ],
+              "explanation": "Quick = fast (rápido).",
+              "explanationEn": "Quick = fast."
+            },
+            {
+              "id": "v4",
+              "type": "SHARED",
+              "prompt": "rich",
+              "options": null,
+              "answers": [
+                "A"
+              ],
+              "explanation": "Rich = wealthy (rico, adinerado).",
+              "explanationEn": "Rich = wealthy."
+            },
+            {
+              "id": "v5",
+              "type": "SHARED",
+              "prompt": "angry",
+              "options": null,
+              "answers": [
+                "D"
+              ],
+              "explanation": "Cross, como adjetivo, significa enfadado: angry. Calm es lo contrario.",
+              "explanationEn": "As an adjective, cross means angry. Calm is the opposite."
+            }
+          ],
+          "variants": [
+            {
+              "id": "vocab1b",
+              "title": "Vocabulary 1",
+              "instructions": "Choose the word from the list (A–J) that has the most similar meaning to each word.",
+              "passage": null,
+              "choices": [
+                {
+                  "letter": "A",
+                  "text": "shut"
+                },
+                {
+                  "letter": "B",
+                  "text": "difficult"
+                },
+                {
+                  "letter": "C",
+                  "text": "easy"
+                },
+                {
+                  "letter": "D",
+                  "text": "tiny"
+                },
+                {
+                  "letter": "E",
+                  "text": "happy"
+                },
+                {
+                  "letter": "F",
+                  "text": "open"
+                },
+                {
+                  "letter": "G",
+                  "text": "loud"
+                },
+                {
+                  "letter": "H",
+                  "text": "clever"
+                },
+                {
+                  "letter": "I",
+                  "text": "stupid"
+                },
+                {
+                  "letter": "J",
+                  "text": "enormous"
+                }
+              ],
+              "items": [
+                {
+                  "id": "v26",
+                  "type": "SHARED",
+                  "prompt": "close",
+                  "options": null,
+                  "answers": [
+                    "A"
+                  ],
+                  "explanation": "Close = shut (cerrar).",
+                  "explanationEn": "Close = shut."
+                },
+                {
+                  "id": "v27",
+                  "type": "SHARED",
+                  "prompt": "hard",
+                  "options": null,
+                  "answers": [
+                    "B"
+                  ],
+                  "explanation": "Hard, en el sentido de complicado, = difficult. Easy es lo contrario.",
+                  "explanationEn": "Hard, meaning not easy, = difficult. Easy is the opposite."
+                },
+                {
+                  "id": "v28",
+                  "type": "SHARED",
+                  "prompt": "glad",
+                  "options": null,
+                  "answers": [
+                    "E"
+                  ],
+                  "explanation": "Glad = happy (contento).",
+                  "explanationEn": "Glad = happy."
+                },
+                {
+                  "id": "v29",
+                  "type": "SHARED",
+                  "prompt": "intelligent",
+                  "options": null,
+                  "answers": [
+                    "H"
+                  ],
+                  "explanation": "Intelligent = clever (listo).",
+                  "explanationEn": "Intelligent = clever."
+                },
+                {
+                  "id": "v30",
+                  "type": "SHARED",
+                  "prompt": "huge",
+                  "options": null,
+                  "answers": [
+                    "J"
+                  ],
+                  "explanation": "Huge = enormous (enorme). Tiny es lo contrario.",
+                  "explanationEn": "Huge = enormous. Tiny is the opposite."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vocab2",
+          "title": "Vocabulary 2",
+          "instructions": "Choose the word from the list (A–J) that matches each definition.",
+          "passage": null,
+          "choices": [
+            {
+              "letter": "A",
+              "text": "library"
+            },
+            {
+              "letter": "B",
+              "text": "complain"
+            },
+            {
+              "letter": "C",
+              "text": "salary"
+            },
+            {
+              "letter": "D",
+              "text": "author"
+            },
+            {
+              "letter": "E",
+              "text": "ticket"
+            },
+            {
+              "letter": "F",
+              "text": "apologise"
+            },
+            {
+              "letter": "G",
+              "text": "bookshop"
+            },
+            {
+              "letter": "H",
+              "text": "flight"
+            },
+            {
+              "letter": "I",
+              "text": "editor"
+            },
+            {
+              "letter": "J",
+              "text": "receipt"
+            }
+          ],
+          "items": [
+            {
+              "id": "v6",
+              "type": "SHARED",
+              "prompt": "a person who writes books",
+              "options": null,
+              "answers": [
+                "D"
+              ],
+              "explanation": "Author = autor o autora. Editor revisa el texto, no lo escribe.",
+              "explanationEn": "An author writes books; an editor checks them."
+            },
+            {
+              "id": "v7",
+              "type": "SHARED",
+              "prompt": "a place where you can borrow books",
+              "options": null,
+              "answers": [
+                "A"
+              ],
+              "explanation": "Library = biblioteca (se toman prestados). Bookshop = librería (se compran).",
+              "explanationEn": "In a library you borrow books; in a bookshop you buy them."
+            },
+            {
+              "id": "v8",
+              "type": "SHARED",
+              "prompt": "to say that you are sorry",
+              "options": null,
+              "answers": [
+                "F"
+              ],
+              "explanation": "Apologise = pedir perdón. Complain = quejarse.",
+              "explanationEn": "Apologise = say sorry. Complain = say you are unhappy about something."
+            },
+            {
+              "id": "v9",
+              "type": "SHARED",
+              "prompt": "the money you earn for your job",
+              "options": null,
+              "answers": [
+                "C"
+              ],
+              "explanation": "Salary = sueldo. Receipt = tique de compra.",
+              "explanationEn": "Salary = the money you earn. A receipt shows what you paid."
+            },
+            {
+              "id": "v10",
+              "type": "SHARED",
+              "prompt": "a journey by plane",
+              "options": null,
+              "answers": [
+                "H"
+              ],
+              "explanation": "Flight = vuelo. Ticket es el billete, no el viaje.",
+              "explanationEn": "A flight is the journey; the ticket is what you buy."
+            }
+          ],
+          "variants": [
+            {
+              "id": "vocab2b",
+              "title": "Vocabulary 2",
+              "instructions": "Choose the word from the list (A–J) that matches each definition.",
+              "passage": null,
+              "choices": [
+                {
+                  "letter": "A",
+                  "text": "nurse"
+                },
+                {
+                  "letter": "B",
+                  "text": "pilot"
+                },
+                {
+                  "letter": "C",
+                  "text": "menu"
+                },
+                {
+                  "letter": "D",
+                  "text": "passport"
+                },
+                {
+                  "letter": "E",
+                  "text": "chef"
+                },
+                {
+                  "letter": "F",
+                  "text": "luggage"
+                },
+                {
+                  "letter": "G",
+                  "text": "waiter"
+                },
+                {
+                  "letter": "H",
+                  "text": "recipe"
+                },
+                {
+                  "letter": "I",
+                  "text": "dentist"
+                },
+                {
+                  "letter": "J",
+                  "text": "timetable"
+                }
+              ],
+              "items": [
+                {
+                  "id": "v31",
+                  "type": "SHARED",
+                  "prompt": "a person who looks after your teeth",
+                  "options": null,
+                  "answers": [
+                    "I"
+                  ],
+                  "explanation": "Dentist = dentista.",
+                  "explanationEn": "A dentist looks after your teeth."
+                },
+                {
+                  "id": "v32",
+                  "type": "SHARED",
+                  "prompt": "the bags you take on a journey",
+                  "options": null,
+                  "answers": [
+                    "F"
+                  ],
+                  "explanation": "Luggage = equipaje.",
+                  "explanationEn": "Luggage is the bags you travel with."
+                },
+                {
+                  "id": "v33",
+                  "type": "SHARED",
+                  "prompt": "instructions for cooking a dish",
+                  "options": null,
+                  "answers": [
+                    "H"
+                  ],
+                  "explanation": "Recipe = receta. Menu es la lista de platos de un restaurante.",
+                  "explanationEn": "A recipe tells you how to cook something; a menu lists dishes."
+                },
+                {
+                  "id": "v34",
+                  "type": "SHARED",
+                  "prompt": "a list of times when buses or trains leave",
+                  "options": null,
+                  "answers": [
+                    "J"
+                  ],
+                  "explanation": "Timetable = horario.",
+                  "explanationEn": "A timetable shows when buses or trains leave."
+                },
+                {
+                  "id": "v35",
+                  "type": "SHARED",
+                  "prompt": "a person who brings food to your table",
+                  "options": null,
+                  "answers": [
+                    "G"
+                  ],
+                  "explanation": "Waiter = camarero. Chef cocina.",
+                  "explanationEn": "A waiter serves food; a chef cooks it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vocab3",
+          "title": "Vocabulary 3",
+          "instructions": "Complete each sentence with a word from the list (A–J).",
+          "passage": null,
+          "choices": [
+            {
+              "letter": "A",
+              "text": "borrow"
+            },
+            {
+              "letter": "B",
+              "text": "lend"
+            },
+            {
+              "letter": "C",
+              "text": "do"
+            },
+            {
+              "letter": "D",
+              "text": "find"
+            },
+            {
+              "letter": "E",
+              "text": "brush"
+            },
+            {
+              "letter": "F",
+              "text": "lost"
+            },
+            {
+              "letter": "G",
+              "text": "missed"
+            },
+            {
+              "letter": "H",
+              "text": "make"
+            },
+            {
+              "letter": "I",
+              "text": "wash"
+            },
+            {
+              "letter": "J",
+              "text": "look"
+            }
+          ],
+          "items": [
+            {
+              "id": "v11",
+              "type": "SHARED",
+              "prompt": "Could you ____ me your pen for a minute?",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "Lend = prestar (dar). Borrow = pedir prestado (recibir): could you lend me.",
+              "explanationEn": "Lend = give for a time. Borrow = take for a time: could you lend me."
+            },
+            {
+              "id": "v12",
+              "type": "SHARED",
+              "prompt": "I can't ____ my keys anywhere.",
+              "options": null,
+              "answers": [
+                "D"
+              ],
+              "explanation": "Can't find = no encuentro. Look necesitaría 'for' (look for).",
+              "explanationEn": "Can't find. Look would need 'for' (look for)."
+            },
+            {
+              "id": "v13",
+              "type": "SHARED",
+              "prompt": "Don't forget to ____ your teeth.",
+              "options": null,
+              "answers": [
+                "E"
+              ],
+              "explanation": "Brush your teeth = cepillarse los dientes. Con 'teeth' no se usa wash.",
+              "explanationEn": "Brush your teeth. We don't say 'wash your teeth'."
+            },
+            {
+              "id": "v14",
+              "type": "SHARED",
+              "prompt": "She ____ the bus because she got up late.",
+              "options": null,
+              "answers": [
+                "G"
+              ],
+              "explanation": "Miss the bus = perder el autobús (no llegar a tiempo). Lost es perder un objeto.",
+              "explanationEn": "Miss the bus = not catch it. Lose is for objects."
+            },
+            {
+              "id": "v15",
+              "type": "SHARED",
+              "prompt": "We need to ____ a decision soon.",
+              "options": null,
+              "answers": [
+                "H"
+              ],
+              "explanation": "Make a decision = tomar una decisión. Con decision va make, no do.",
+              "explanationEn": "Make a decision. Decision goes with make, not do."
+            }
+          ],
+          "variants": [
+            {
+              "id": "vocab3b",
+              "title": "Vocabulary 3",
+              "instructions": "Complete each sentence with a word from the list (A–J).",
+              "passage": null,
+              "choices": [
+                {
+                  "letter": "A",
+                  "text": "take"
+                },
+                {
+                  "letter": "B",
+                  "text": "spend"
+                },
+                {
+                  "letter": "C",
+                  "text": "pass"
+                },
+                {
+                  "letter": "D",
+                  "text": "waste"
+                },
+                {
+                  "letter": "E",
+                  "text": "tell"
+                },
+                {
+                  "letter": "F",
+                  "text": "say"
+                },
+                {
+                  "letter": "G",
+                  "text": "catch"
+                },
+                {
+                  "letter": "H",
+                  "text": "keep"
+                },
+                {
+                  "letter": "I",
+                  "text": "win"
+                },
+                {
+                  "letter": "J",
+                  "text": "earn"
+                }
+              ],
+              "items": [
+                {
+                  "id": "v36",
+                  "type": "SHARED",
+                  "prompt": "How much do you ____ a month in your job?",
+                  "options": null,
+                  "answers": [
+                    "J"
+                  ],
+                  "explanation": "Earn = ganar (dinero trabajando). Win es ganar un premio o partido.",
+                  "explanationEn": "Earn money by working. Win is for prizes or matches."
+                },
+                {
+                  "id": "v37",
+                  "type": "SHARED",
+                  "prompt": "Can you ____ me the time, please?",
+                  "options": null,
+                  "answers": [
+                    "E"
+                  ],
+                  "explanation": "Tell someone the time. Say no lleva a la persona detrás.",
+                  "explanationEn": "Tell someone the time. Say doesn't take a person after it."
+                },
+                {
+                  "id": "v38",
+                  "type": "SHARED",
+                  "prompt": "Don't ____ your money on things you don't need.",
+                  "options": null,
+                  "answers": [
+                    "D"
+                  ],
+                  "explanation": "Waste money = malgastar dinero.",
+                  "explanationEn": "Waste money = use it badly."
+                },
+                {
+                  "id": "v39",
+                  "type": "SHARED",
+                  "prompt": "We need to run if we want to ____ the last train.",
+                  "options": null,
+                  "answers": [
+                    "G"
+                  ],
+                  "explanation": "Catch a train = coger un tren a tiempo.",
+                  "explanationEn": "Catch a train = get on it in time."
+                },
+                {
+                  "id": "v40",
+                  "type": "SHARED",
+                  "prompt": "I hope I ____ my driving test tomorrow.",
+                  "options": null,
+                  "answers": [
+                    "C"
+                  ],
+                  "explanation": "Pass a test = aprobar. Take a test = presentarse.",
+                  "explanationEn": "Pass a test = succeed. Take a test = do it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vocab4",
+          "title": "Vocabulary 4",
+          "instructions": "Choose the word from the list (A–J) that is most often used with each word.",
+          "passage": null,
+          "choices": [
+            {
+              "letter": "A",
+              "text": "attention"
+            },
+            {
+              "letter": "B",
+              "text": "accent"
+            },
+            {
+              "letter": "C",
+              "text": "hour"
+            },
+            {
+              "letter": "D",
+              "text": "homework"
+            },
+            {
+              "letter": "E",
+              "text": "food"
+            },
+            {
+              "letter": "F",
+              "text": "photo"
+            },
+            {
+              "letter": "G",
+              "text": "party"
+            },
+            {
+              "letter": "H",
+              "text": "weather"
+            },
+            {
+              "letter": "I",
+              "text": "mistake"
+            },
+            {
+              "letter": "J",
+              "text": "traffic"
+            }
+          ],
+          "items": [
+            {
+              "id": "v16",
+              "type": "SHARED",
+              "prompt": "rush ____",
+              "options": null,
+              "answers": [
+                "C"
+              ],
+              "explanation": "Rush hour = hora punta.",
+              "explanationEn": "Rush hour = the busiest time for traffic."
+            },
+            {
+              "id": "v17",
+              "type": "SHARED",
+              "prompt": "pay ____",
+              "options": null,
+              "answers": [
+                "A"
+              ],
+              "explanation": "Pay attention = prestar atención.",
+              "explanationEn": "Pay attention = listen or watch carefully."
+            },
+            {
+              "id": "v18",
+              "type": "SHARED",
+              "prompt": "fast ____",
+              "options": null,
+              "answers": [
+                "E"
+              ],
+              "explanation": "Fast food = comida rápida.",
+              "explanationEn": "Fast food = quick, ready-made meals."
+            },
+            {
+              "id": "v19",
+              "type": "SHARED",
+              "prompt": "take a ____",
+              "options": null,
+              "answers": [
+                "F"
+              ],
+              "explanation": "Take a photo = hacer una foto.",
+              "explanationEn": "Take a photo."
+            },
+            {
+              "id": "v20",
+              "type": "SHARED",
+              "prompt": "a strong ____",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "A strong accent = un acento marcado.",
+              "explanationEn": "A strong accent = an accent that is easy to notice."
+            }
+          ],
+          "variants": [
+            {
+              "id": "vocab4b",
+              "title": "Vocabulary 4",
+              "instructions": "Choose the word from the list (A–J) that is most often used with each word.",
+              "passage": null,
+              "choices": [
+                {
+                  "letter": "A",
+                  "text": "bed"
+                },
+                {
+                  "letter": "B",
+                  "text": "friends"
+                },
+                {
+                  "letter": "C",
+                  "text": "breakfast"
+                },
+                {
+                  "letter": "D",
+                  "text": "noise"
+                },
+                {
+                  "letter": "E",
+                  "text": "shower"
+                },
+                {
+                  "letter": "F",
+                  "text": "sense"
+                },
+                {
+                  "letter": "G",
+                  "text": "joke"
+                },
+                {
+                  "letter": "H",
+                  "text": "rain"
+                },
+                {
+                  "letter": "I",
+                  "text": "money"
+                },
+                {
+                  "letter": "J",
+                  "text": "way"
+                }
+              ],
+              "items": [
+                {
+                  "id": "v41",
+                  "type": "SHARED",
+                  "prompt": "make ____",
+                  "options": null,
+                  "answers": [
+                    "F"
+                  ],
+                  "explanation": "Make sense = tener sentido.",
+                  "explanationEn": "Make sense = be logical."
+                },
+                {
+                  "id": "v42",
+                  "type": "SHARED",
+                  "prompt": "heavy ____",
+                  "options": null,
+                  "answers": [
+                    "H"
+                  ],
+                  "explanation": "Heavy rain = lluvia fuerte.",
+                  "explanationEn": "Heavy rain = a lot of rain."
+                },
+                {
+                  "id": "v43",
+                  "type": "SHARED",
+                  "prompt": "tell a ____",
+                  "options": null,
+                  "answers": [
+                    "G"
+                  ],
+                  "explanation": "Tell a joke = contar un chiste.",
+                  "explanationEn": "Tell a joke."
+                },
+                {
+                  "id": "v44",
+                  "type": "SHARED",
+                  "prompt": "lose your ____",
+                  "options": null,
+                  "answers": [
+                    "J"
+                  ],
+                  "explanation": "Lose your way = perderse.",
+                  "explanationEn": "Lose your way = get lost."
+                },
+                {
+                  "id": "v45",
+                  "type": "SHARED",
+                  "prompt": "have a ____",
+                  "options": null,
+                  "answers": [
+                    "E"
+                  ],
+                  "explanation": "Have a shower = ducharse.",
+                  "explanationEn": "Have a shower = wash under a shower."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vocab5",
+          "title": "Vocabulary 5",
+          "instructions": "Choose the word from the list (A–J) that has the opposite meaning to each word.",
+          "passage": null,
+          "choices": [
+            {
+              "letter": "A",
+              "text": "modern"
+            },
+            {
+              "letter": "B",
+              "text": "depart"
+            },
+            {
+              "letter": "C",
+              "text": "kind"
+            },
+            {
+              "letter": "D",
+              "text": "expensive"
+            },
+            {
+              "letter": "E",
+              "text": "mean"
+            },
+            {
+              "letter": "F",
+              "text": "reach"
+            },
+            {
+              "letter": "G",
+              "text": "old"
+            },
+            {
+              "letter": "H",
+              "text": "free"
+            },
+            {
+              "letter": "I",
+              "text": "lend"
+            },
+            {
+              "letter": "J",
+              "text": "keep"
+            }
+          ],
+          "items": [
+            {
+              "id": "v21",
+              "type": "SHARED",
+              "prompt": "cheap",
+              "options": null,
+              "answers": [
+                "D"
+              ],
+              "explanation": "Cheap (barato) ↔ expensive (caro).",
+              "explanationEn": "Cheap ↔ expensive."
+            },
+            {
+              "id": "v22",
+              "type": "SHARED",
+              "prompt": "arrive",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "Arrive (llegar) ↔ depart (salir). Reach significa llegar, es un sinónimo.",
+              "explanationEn": "Arrive ↔ depart. Reach is a synonym."
+            },
+            {
+              "id": "v23",
+              "type": "SHARED",
+              "prompt": "borrow",
+              "options": null,
+              "answers": [
+                "I"
+              ],
+              "explanation": "Borrow (pedir prestado) ↔ lend (prestar).",
+              "explanationEn": "Borrow ↔ lend."
+            },
+            {
+              "id": "v24",
+              "type": "SHARED",
+              "prompt": "ancient",
+              "options": null,
+              "answers": [
+                "A"
+              ],
+              "explanation": "Ancient (antiguo) ↔ modern. Old es un sinónimo.",
+              "explanationEn": "Ancient ↔ modern. Old is a synonym."
+            },
+            {
+              "id": "v25",
+              "type": "SHARED",
+              "prompt": "generous",
+              "options": null,
+              "answers": [
+                "E"
+              ],
+              "explanation": "Generous (generoso) ↔ mean (tacaño). Kind es parecido a generous.",
+              "explanationEn": "Generous ↔ mean (not willing to give). Kind is similar to generous."
+            }
+          ],
+          "variants": [
+            {
+              "id": "vocab5b",
+              "title": "Vocabulary 5",
+              "instructions": "Choose the word from the list (A–J) that has the opposite meaning to each word.",
+              "passage": null,
+              "choices": [
+                {
+                  "letter": "A",
+                  "text": "dangerous"
+                },
+                {
+                  "letter": "B",
+                  "text": "lazy"
+                },
+                {
+                  "letter": "C",
+                  "text": "empty"
+                },
+                {
+                  "letter": "D",
+                  "text": "win"
+                },
+                {
+                  "letter": "E",
+                  "text": "shallow"
+                },
+                {
+                  "letter": "F",
+                  "text": "push"
+                },
+                {
+                  "letter": "G",
+                  "text": "remember"
+                },
+                {
+                  "letter": "H",
+                  "text": "polite"
+                },
+                {
+                  "letter": "I",
+                  "text": "heavy"
+                },
+                {
+                  "letter": "J",
+                  "text": "full"
+                }
+              ],
+              "items": [
+                {
+                  "id": "v46",
+                  "type": "SHARED",
+                  "prompt": "safe",
+                  "options": null,
+                  "answers": [
+                    "A"
+                  ],
+                  "explanation": "Safe (seguro) ↔ dangerous (peligroso).",
+                  "explanationEn": "Safe ↔ dangerous."
+                },
+                {
+                  "id": "v47",
+                  "type": "SHARED",
+                  "prompt": "forget",
+                  "options": null,
+                  "answers": [
+                    "G"
+                  ],
+                  "explanation": "Forget (olvidar) ↔ remember (recordar).",
+                  "explanationEn": "Forget ↔ remember."
+                },
+                {
+                  "id": "v48",
+                  "type": "SHARED",
+                  "prompt": "deep",
+                  "options": null,
+                  "answers": [
+                    "E"
+                  ],
+                  "explanation": "Deep (profundo) ↔ shallow (poco profundo).",
+                  "explanationEn": "Deep ↔ shallow."
+                },
+                {
+                  "id": "v49",
+                  "type": "SHARED",
+                  "prompt": "rude",
+                  "options": null,
+                  "answers": [
+                    "H"
+                  ],
+                  "explanation": "Rude (maleducado) ↔ polite (educado).",
+                  "explanationEn": "Rude ↔ polite."
+                },
+                {
+                  "id": "v50",
+                  "type": "SHARED",
+                  "prompt": "pull",
+                  "options": null,
+                  "answers": [
+                    "F"
+                  ],
+                  "explanation": "Pull (tirar) ↔ push (empujar).",
+                  "explanationEn": "Pull ↔ push."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Reading",
+      "minutes": 35,
+      "parts": [
+        {
+          "id": "part1",
+          "title": "Part 1 (A1–A2)",
+          "instructions": "Read the email and choose the word that best fits each gap.",
+          "passage": "Hi Mum,\n\nI arrived at the hotel at six o'clock. The room is very (1) ____ and has a lovely view of the sea. Tomorrow we are going to (2) ____ the old castle. The weather is really hot, so I need to (3) ____ some sun cream. The food here is (4) ____. I had fish for dinner. I'll (5) ____ you again on Sunday.\n\nLove,\nEmma",
+          "choices": null,
+          "items": [
+            {
+              "id": "r1",
+              "type": "CHOICE",
+              "prompt": "1",
+              "options": [
+                "big",
+                "tall",
+                "long"
+              ],
+              "answers": [
+                "big"
+              ],
+              "explanation": "The room is very big: grande. Tall es para personas o edificios altos; long, para cosas largas.",
+              "explanationEn": "The room is very big. Tall is for people or buildings; long is for length."
+            },
+            {
+              "id": "r2",
+              "type": "CHOICE",
+              "prompt": "2",
+              "options": [
+                "visit",
+                "travel",
+                "go"
+              ],
+              "answers": [
+                "visit"
+              ],
+              "explanation": "Visit the castle = visitar el castillo. Go necesitaría 'to' (go to the castle).",
+              "explanationEn": "Visit the castle. Go would need 'to' (go to the castle)."
+            },
+            {
+              "id": "r3",
+              "type": "CHOICE",
+              "prompt": "3",
+              "options": [
+                "buy",
+                "pay",
+                "spend"
+              ],
+              "answers": [
+                "buy"
+              ],
+              "explanation": "Buy some sun cream = comprar crema. Pay va con el precio (pay 10 euros).",
+              "explanationEn": "Buy some sun cream. Pay goes with the money (pay 10 euros)."
+            },
+            {
+              "id": "r4",
+              "type": "CHOICE",
+              "prompt": "4",
+              "options": [
+                "delicious",
+                "hungry",
+                "thirsty"
+              ],
+              "answers": [
+                "delicious"
+              ],
+              "explanation": "La comida es delicious (riquísima). Hungry y thirsty describen a personas.",
+              "explanationEn": "The food is delicious. Hungry and thirsty describe people."
+            },
+            {
+              "id": "r5",
+              "type": "CHOICE",
+              "prompt": "5",
+              "options": [
+                "call",
+                "talk",
+                "say"
+              ],
+              "answers": [
+                "call"
+              ],
+              "explanation": "Call you = llamarte. Talk y say no llevan a la persona detrás sin preposición.",
+              "explanationEn": "Call you. Talk and say need a preposition before the person."
+            }
+          ],
+          "variants": [
+            {
+              "id": "part1b",
+              "title": "Part 1 (A1–A2)",
+              "instructions": "Read the email and choose the word that best fits each gap.",
+              "passage": "Hi Sara,\n\nThanks for your message. I'm sorry I can't come to your party on Saturday. I have to (1) ____ for my exams. My brother is going to (2) ____ me some of his old books. Next week I'm (3) ____, so we can meet. Do you want to go to the (4) ____? There's a new film I really want to see. (5) ____ me know!\n\nTom",
+              "choices": null,
+              "items": [
+                {
+                  "id": "r25",
+                  "type": "CHOICE",
+                  "prompt": "1",
+                  "options": [
+                    "study",
+                    "learn",
+                    "teach"
+                  ],
+                  "answers": [
+                    "study"
+                  ],
+                  "explanation": "Study for an exam = estudiar para un examen. Learn es aprender algo concreto.",
+                  "explanationEn": "Study for an exam. Learn is for a specific skill or fact."
+                },
+                {
+                  "id": "r26",
+                  "type": "CHOICE",
+                  "prompt": "2",
+                  "options": [
+                    "lend",
+                    "borrow",
+                    "take"
+                  ],
+                  "answers": [
+                    "lend"
+                  ],
+                  "explanation": "Lend me = prestarme (él me los da). Borrow es pedir prestado.",
+                  "explanationEn": "Lend me = give me for a time. Borrow is to take for a time."
+                },
+                {
+                  "id": "r27",
+                  "type": "CHOICE",
+                  "prompt": "3",
+                  "options": [
+                    "free",
+                    "empty",
+                    "open"
+                  ],
+                  "answers": [
+                    "free"
+                  ],
+                  "explanation": "I'm free = estoy libre, no tengo nada que hacer.",
+                  "explanationEn": "I'm free = I have no plans."
+                },
+                {
+                  "id": "r28",
+                  "type": "CHOICE",
+                  "prompt": "4",
+                  "options": [
+                    "cinema",
+                    "library",
+                    "office"
+                  ],
+                  "answers": [
+                    "cinema"
+                  ],
+                  "explanation": "Quiere ver una película nueva: the cinema.",
+                  "explanationEn": "He wants to see a new film: the cinema."
+                },
+                {
+                  "id": "r29",
+                  "type": "CHOICE",
+                  "prompt": "5",
+                  "options": [
+                    "Let",
+                    "Make",
+                    "Tell"
+                  ],
+                  "answers": [
+                    "Let"
+                  ],
+                  "explanation": "Let me know = avísame, dime algo.",
+                  "explanationEn": "Let me know = tell me your answer."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "title": "Part 2 (A2–B1)",
+          "instructions": "The sentences below tell a story. The first sentence is given. Choose the sentence (A–E) that comes in each position.",
+          "passage": "1. Maria Lopez opened her first café in 2010.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Because of this, she needed more space, so she moved to a bigger building."
+            },
+            {
+              "letter": "B",
+              "text": "Today, she owns six cafés and employs more than fifty people."
+            },
+            {
+              "letter": "C",
+              "text": "At first, it was very small and had only four tables."
+            },
+            {
+              "letter": "D",
+              "text": "Two years after the move, she opened a second café in the city centre."
+            },
+            {
+              "letter": "E",
+              "text": "However, her cakes soon became famous in the neighbourhood."
+            }
+          ],
+          "items": [
+            {
+              "id": "r6",
+              "type": "SHARED",
+              "prompt": "Sentence 2",
+              "options": null,
+              "answers": [
+                "C"
+              ],
+              "explanation": "Después de abrir su primer café, 'At first' cuenta cómo era al principio: muy pequeño.",
+              "explanationEn": "After she opened her first café, 'At first' describes how it was at the beginning."
+            },
+            {
+              "id": "r7",
+              "type": "SHARED",
+              "prompt": "Sentence 3",
+              "options": null,
+              "answers": [
+                "E"
+              ],
+              "explanation": "'However' contrasta: era pequeño, pero sus pasteles se hicieron famosos.",
+              "explanationEn": "'However' contrasts: it was small, but her cakes became famous."
+            },
+            {
+              "id": "r8",
+              "type": "SHARED",
+              "prompt": "Sentence 4",
+              "options": null,
+              "answers": [
+                "A"
+              ],
+              "explanation": "'Because of this' = por esa fama necesitó más sitio.",
+              "explanationEn": "'Because of this' refers to the fame of her cakes: she needed more space."
+            },
+            {
+              "id": "r9",
+              "type": "SHARED",
+              "prompt": "Sentence 5",
+              "options": null,
+              "answers": [
+                "D"
+              ],
+              "explanation": "'Two years after the move' necesita que antes se haya contado la mudanza (the move).",
+              "explanationEn": "'Two years after the move' needs the move to be mentioned first."
+            },
+            {
+              "id": "r10",
+              "type": "SHARED",
+              "prompt": "Sentence 6",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "'Today' cierra la historia con cómo está ahora.",
+              "explanationEn": "'Today' ends the story with the situation now."
+            }
+          ],
+          "variants": [
+            {
+              "id": "part2b",
+              "title": "Part 2 (A2–B1)",
+              "instructions": "The sentences below tell a story. The first sentence is given. Choose the sentence (A–E) that comes in each position.",
+              "passage": "1. Last summer, Tom decided to cycle from his home in Bristol to his grandmother's house in Scotland.",
+              "choices": [
+                {
+                  "letter": "A",
+                  "text": "On the third day, however, it started to rain heavily and his bike got a flat tyre."
+                },
+                {
+                  "letter": "B",
+                  "text": "He spent a month planning the route and training every weekend."
+                },
+                {
+                  "letter": "C",
+                  "text": "Luckily, a farmer stopped and helped him repair it in his garage."
+                },
+                {
+                  "letter": "D",
+                  "text": "When he finally arrived, his grandmother had made his favourite cake."
+                },
+                {
+                  "letter": "E",
+                  "text": "After that, the weather improved and he cycled the rest of the way without problems."
+                }
+              ],
+              "items": [
+                {
+                  "id": "r30",
+                  "type": "SHARED",
+                  "prompt": "Sentence 2",
+                  "options": null,
+                  "answers": [
+                    "B"
+                  ],
+                  "explanation": "Primero se prepara: planea la ruta y entrena.",
+                  "explanationEn": "First he prepares: he plans the route and trains."
+                },
+                {
+                  "id": "r31",
+                  "type": "SHARED",
+                  "prompt": "Sentence 3",
+                  "options": null,
+                  "answers": [
+                    "A"
+                  ],
+                  "explanation": "'On the third day, however' cuenta el primer problema del viaje.",
+                  "explanationEn": "'On the third day, however' introduces the first problem of the journey."
+                },
+                {
+                  "id": "r32",
+                  "type": "SHARED",
+                  "prompt": "Sentence 4",
+                  "options": null,
+                  "answers": [
+                    "C"
+                  ],
+                  "explanation": "'Luckily' y 'repair it': alguien arregla la rueda pinchada.",
+                  "explanationEn": "'Luckily' and 'repair it': someone fixes the flat tyre."
+                },
+                {
+                  "id": "r33",
+                  "type": "SHARED",
+                  "prompt": "Sentence 5",
+                  "options": null,
+                  "answers": [
+                    "E"
+                  ],
+                  "explanation": "'After that' sigue después del arreglo: mejora el tiempo.",
+                  "explanationEn": "'After that' follows the repair: the weather improves."
+                },
+                {
+                  "id": "r34",
+                  "type": "SHARED",
+                  "prompt": "Sentence 6",
+                  "options": null,
+                  "answers": [
+                    "D"
+                  ],
+                  "explanation": "'When he finally arrived' cierra la historia.",
+                  "explanationEn": "'When he finally arrived' ends the story."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "title": "Part 3 (B1)",
+          "instructions": "Four people give their opinion about children having smartphones. Read the texts and answer the questions. Choose a person (A–D). You can choose a person more than once.",
+          "passage": null,
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Paul: My son got his first phone at eleven, when he started going to school on his own. For me it's about safety: I like knowing I can reach him. But I set clear rules – no phone at the dinner table and none in the bedroom at night."
+            },
+            {
+              "letter": "B",
+              "text": "Sofia: I think we worry too much. Children have always found ways to waste time, and before phones it was television. What matters is that parents talk to their kids about what they see online. Banning phones just makes them more attractive."
+            },
+            {
+              "letter": "C",
+              "text": "Grace: I'm a teacher, and I see the effects every day. Pupils who spend hours on their phones find it really hard to concentrate in class. I'd prefer children not to have smartphones until they're at least fourteen. A basic phone for calls is enough."
+            },
+            {
+              "letter": "D",
+              "text": "Daniel: My daughter is twelve and she still doesn't have a smartphone. All her friends do, and she sometimes feels left out of their group chats. I understand that, but I think she'll be fine. In a couple of years I'll probably change my mind."
+            }
+          ],
+          "items": [
+            {
+              "id": "r11",
+              "type": "SHARED",
+              "prompt": "Who thinks phones affect children's concentration?",
+              "options": null,
+              "answers": [
+                "C"
+              ],
+              "explanation": "Grace, profesora: los alumnos que pasan horas con el móvil 'find it really hard to concentrate'.",
+              "explanationEn": "Grace, a teacher: pupils who spend hours on their phones 'find it really hard to concentrate'."
+            },
+            {
+              "id": "r12",
+              "type": "SHARED",
+              "prompt": "Who has rules about phones at home?",
+              "options": null,
+              "answers": [
+                "A"
+              ],
+              "explanation": "Paul: 'I set clear rules – no phone at the dinner table and none in the bedroom at night'.",
+              "explanationEn": "Paul: 'I set clear rules – no phone at the dinner table and none in the bedroom at night'."
+            },
+            {
+              "id": "r13",
+              "type": "SHARED",
+              "prompt": "Who thinks parents should talk to their children about the internet?",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "Sofia: 'What matters is that parents talk to their kids about what they see online'.",
+              "explanationEn": "Sofia: 'What matters is that parents talk to their kids about what they see online'."
+            },
+            {
+              "id": "r14",
+              "type": "SHARED",
+              "prompt": "Whose child sometimes feels left out?",
+              "options": null,
+              "answers": [
+                "D"
+              ],
+              "explanation": "Daniel: su hija 'sometimes feels left out of their group chats'.",
+              "explanationEn": "Daniel's daughter 'sometimes feels left out of their group chats'."
+            },
+            {
+              "id": "r15",
+              "type": "SHARED",
+              "prompt": "Who gave a child a phone for safety reasons?",
+              "options": null,
+              "answers": [
+                "A"
+              ],
+              "explanation": "Paul: 'For me it's about safety: I like knowing I can reach him'.",
+              "explanationEn": "Paul: 'For me it's about safety: I like knowing I can reach him'."
+            },
+            {
+              "id": "r16",
+              "type": "SHARED",
+              "prompt": "Who thinks a basic phone is enough?",
+              "options": null,
+              "answers": [
+                "C"
+              ],
+              "explanation": "Grace: 'A basic phone for calls is enough'.",
+              "explanationEn": "Grace: 'A basic phone for calls is enough'."
+            },
+            {
+              "id": "r17",
+              "type": "SHARED",
+              "prompt": "Who believes banning phones makes them more attractive?",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "Sofia: 'Banning phones just makes them more attractive'.",
+              "explanationEn": "Sofia: 'Banning phones just makes them more attractive'."
+            }
+          ],
+          "variants": [
+            {
+              "id": "part3b",
+              "title": "Part 3 (B1)",
+              "instructions": "Four people give their opinion about working from home. Read the texts and answer the questions. Choose a person (A–D). You can choose a person more than once.",
+              "passage": null,
+              "choices": [
+                {
+                  "letter": "A",
+                  "text": "Daniel: Since I started working from home two years ago, I've saved hours every week because I don't travel to the office. I use that time to go running. The only thing I miss is chatting with colleagues at lunch."
+                },
+                {
+                  "letter": "B",
+                  "text": "Rosa: I tried it during the pandemic and I hated it. My flat is small, and I was working at the kitchen table next to my children. I'm much more productive in the office, where I can close the door."
+                },
+                {
+                  "letter": "C",
+                  "text": "Kevin: I think the best option is a mix. I go to the office on Mondays and Thursdays for meetings, and I work from home the rest of the week. My company pays for my internet, which helps."
+                },
+                {
+                  "letter": "D",
+                  "text": "Helen: As a manager, I find it harder to help new employees when everyone is at home. They can't learn by watching more experienced people. I think young workers should be in the office most days."
+                }
+              ],
+              "items": [
+                {
+                  "id": "r35",
+                  "type": "SHARED",
+                  "prompt": "Who uses the time they save to do exercise?",
+                  "options": null,
+                  "answers": [
+                    "A"
+                  ],
+                  "explanation": "Daniel ahorra horas de viaje y sale a correr.",
+                  "explanationEn": "Daniel saves travel time and goes running."
+                },
+                {
+                  "id": "r36",
+                  "type": "SHARED",
+                  "prompt": "Who doesn't have enough space at home?",
+                  "options": null,
+                  "answers": [
+                    "B"
+                  ],
+                  "explanation": "Rosa: su piso es pequeño y trabajaba en la mesa de la cocina.",
+                  "explanationEn": "Rosa: her flat is small and she worked at the kitchen table."
+                },
+                {
+                  "id": "r37",
+                  "type": "SHARED",
+                  "prompt": "Who goes to the office on some days only?",
+                  "options": null,
+                  "answers": [
+                    "C"
+                  ],
+                  "explanation": "Kevin va lunes y jueves y el resto trabaja en casa.",
+                  "explanationEn": "Kevin goes on Mondays and Thursdays and works from home the rest."
+                },
+                {
+                  "id": "r38",
+                  "type": "SHARED",
+                  "prompt": "Who is worried about people who are new to their job?",
+                  "options": null,
+                  "answers": [
+                    "D"
+                  ],
+                  "explanation": "Helen: los nuevos no aprenden viendo a los que tienen experiencia.",
+                  "explanationEn": "Helen: new employees can't learn by watching experienced people."
+                },
+                {
+                  "id": "r39",
+                  "type": "SHARED",
+                  "prompt": "Who gets help with costs from their employer?",
+                  "options": null,
+                  "answers": [
+                    "C"
+                  ],
+                  "explanation": "A Kevin la empresa le paga internet.",
+                  "explanationEn": "Kevin's company pays for his internet."
+                },
+                {
+                  "id": "r40",
+                  "type": "SHARED",
+                  "prompt": "Who misses the social side of the office?",
+                  "options": null,
+                  "answers": [
+                    "A"
+                  ],
+                  "explanation": "Daniel echa de menos charlar con los compañeros en la comida.",
+                  "explanationEn": "Daniel misses chatting with colleagues at lunch."
+                },
+                {
+                  "id": "r41",
+                  "type": "SHARED",
+                  "prompt": "Who works better in the office?",
+                  "options": null,
+                  "answers": [
+                    "B"
+                  ],
+                  "explanation": "Rosa: I'm much more productive in the office.",
+                  "explanationEn": "Rosa: I'm much more productive in the office."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "title": "Part 4 (B2)",
+          "instructions": "Read the article. Choose the best heading (A–H) for each paragraph. There is one extra heading.",
+          "passage": "The secret life of sleep\n\n1. Almost everyone has experienced a night of poor sleep, followed by a day of tiredness, bad temper and poor concentration. Yet until quite recently, sleep was largely ignored by science, seen as nothing more than a pause in normal life.\n\n2. We now know that the sleeping brain is remarkably busy. During the night it sorts through the day's experiences, deciding what to store and what to throw away. People who sleep after learning something new remember it far better than those who stay awake.\n\n3. Sleep also plays a role in physical health. Long-term studies have linked regular short sleep with weight gain, heart disease and a weaker immune system. Even a single bad night can reduce the body's ability to fight off a cold.\n\n4. How much sleep do we actually need? The answer varies with age. Newborn babies sleep up to seventeen hours a day, teenagers need around nine, and most adults function best on seven to eight. Very few people can manage on less than six without harm.\n\n5. Teenagers face a particular problem. During adolescence the body clock shifts, so young people naturally feel sleepy later at night and want to wake later in the morning. Early school start times work directly against this natural rhythm.\n\n6. Modern life does not help. Bright screens late at night trick the brain into thinking it is still daytime, delaying the hormone that makes us feel sleepy. Many experts recommend switching off devices at least an hour before bed.\n\n7. The good news is that small changes can make a big difference. Going to bed and getting up at the same time every day, keeping the bedroom cool and dark, and avoiding coffee after lunch are simple habits that most people can adopt.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Out of step with the timetable"
+            },
+            {
+              "letter": "B",
+              "text": "Protecting the body"
+            },
+            {
+              "letter": "C",
+              "text": "Dreams and what they mean"
+            },
+            {
+              "letter": "D",
+              "text": "A neglected subject"
+            },
+            {
+              "letter": "E",
+              "text": "Simple steps to better nights"
+            },
+            {
+              "letter": "F",
+              "text": "Sorting memories"
+            },
+            {
+              "letter": "G",
+              "text": "The problem with screens"
+            },
+            {
+              "letter": "H",
+              "text": "Different needs at different ages"
+            }
+          ],
+          "items": [
+            {
+              "id": "r18",
+              "type": "SHARED",
+              "prompt": "Paragraph 1",
+              "options": null,
+              "answers": [
+                "D"
+              ],
+              "explanation": "Hasta hace poco la ciencia ignoraba el sueño: 'largely ignored by science'.",
+              "explanationEn": "Until recently sleep was 'largely ignored by science'."
+            },
+            {
+              "id": "r19",
+              "type": "SHARED",
+              "prompt": "Paragraph 2",
+              "options": null,
+              "answers": [
+                "F"
+              ],
+              "explanation": "El cerebro ordena lo vivido y decide qué guardar: ordena los recuerdos.",
+              "explanationEn": "The brain sorts the day's experiences and decides what to store: sorting memories."
+            },
+            {
+              "id": "r20",
+              "type": "SHARED",
+              "prompt": "Paragraph 3",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "Dormir poco se relaciona con enfermedades y defensas más débiles: dormir protege el cuerpo.",
+              "explanationEn": "Short sleep is linked with illness and a weaker immune system: sleep protects the body."
+            },
+            {
+              "id": "r21",
+              "type": "SHARED",
+              "prompt": "Paragraph 4",
+              "options": null,
+              "answers": [
+                "H"
+              ],
+              "explanation": "Cuánto hay que dormir según la edad: bebés, adolescentes y adultos.",
+              "explanationEn": "How much sleep we need at different ages: babies, teenagers and adults."
+            },
+            {
+              "id": "r22",
+              "type": "SHARED",
+              "prompt": "Paragraph 5",
+              "options": null,
+              "answers": [
+                "A"
+              ],
+              "explanation": "El reloj de los adolescentes va más tarde que el horario del instituto: 'work directly against this natural rhythm'.",
+              "explanationEn": "Teenagers' body clocks don't match early school times: they 'work directly against this natural rhythm'."
+            },
+            {
+              "id": "r23",
+              "type": "SHARED",
+              "prompt": "Paragraph 6",
+              "options": null,
+              "answers": [
+                "G"
+              ],
+              "explanation": "Las pantallas de noche engañan al cerebro y retrasan el sueño.",
+              "explanationEn": "Screens at night trick the brain and delay sleep."
+            },
+            {
+              "id": "r24",
+              "type": "SHARED",
+              "prompt": "Paragraph 7",
+              "options": null,
+              "answers": [
+                "E"
+              ],
+              "explanation": "Pequeños hábitos que ayudan a dormir mejor. C sobra: el texto no habla de sueños.",
+              "explanationEn": "Small habits that help us sleep better. C is extra: the text is not about dreams."
+            }
+          ],
+          "variants": [
+            {
+              "id": "part4b",
+              "title": "Part 4 (B2)",
+              "instructions": "Read the article. Choose the best heading (A–H) for each paragraph. There is one extra heading.",
+              "passage": "Why we keep things we don't need\n\n1. Look inside almost any cupboard and you will find objects that have not been used for years: cables for phones that no longer exist, clothes that no longer fit, presents that were never opened. Most of us say we would like to have less, and yet the cupboards stay full.\n\n2. Psychologists explain that we value things more simply because they belong to us. In one famous experiment, people who were given a mug asked for twice as much money to sell it as other people were willing to pay. Owning something, even for a few minutes, made it feel more valuable.\n\n3. Many objects also carry memories. A concert ticket or a child's first shoes are not useful, but throwing them away can feel like throwing away a part of our past. For this reason, people often find it easier to give away expensive items than cheap ones with a personal story.\n\n4. Another reason is fear of the future. 'What if I need it one day?' is the question that keeps old cables and spare parts in our drawers. In reality, studies suggest that most of these 'just in case' items are never used again.\n\n5. Shops and advertisers understand these feelings well. Free gifts, limited editions and collections are designed to make us want more, and online shopping has made buying so easy that objects arrive before we have really decided we want them.\n\n6. Having too many possessions is not only a question of space. Researchers have found that people who describe their homes as cluttered report higher levels of stress, and they spend more time looking for things they have lost.\n\n7. Experts suggest starting small: one drawer, one shelf, ten minutes a day. Taking a photo of an object before giving it away can help us keep the memory without keeping the thing.",
+              "choices": [
+                {
+                  "letter": "A",
+                  "text": "Easy ways to begin"
+                },
+                {
+                  "letter": "B",
+                  "text": "The power of ownership"
+                },
+                {
+                  "letter": "C",
+                  "text": "A problem we all recognise"
+                },
+                {
+                  "letter": "D",
+                  "text": "Saving things for later"
+                },
+                {
+                  "letter": "E",
+                  "text": "Why possessions make us happy"
+                },
+                {
+                  "letter": "F",
+                  "text": "Objects as reminders"
+                },
+                {
+                  "letter": "G",
+                  "text": "More than a lack of room"
+                },
+                {
+                  "letter": "H",
+                  "text": "Encouraged to buy"
+                }
+              ],
+              "items": [
+                {
+                  "id": "r42",
+                  "type": "SHARED",
+                  "prompt": "Paragraph 1",
+                  "options": null,
+                  "answers": [
+                    "C"
+                  ],
+                  "explanation": "Describe algo que casi todos reconocemos: armarios llenos de cosas sin usar.",
+                  "explanationEn": "It describes something almost everyone recognises: cupboards full of unused things."
+                },
+                {
+                  "id": "r43",
+                  "type": "SHARED",
+                  "prompt": "Paragraph 2",
+                  "options": null,
+                  "answers": [
+                    "B"
+                  ],
+                  "explanation": "Valoramos más las cosas solo por ser nuestras (el experimento de la taza).",
+                  "explanationEn": "We value things more just because they are ours (the mug experiment)."
+                },
+                {
+                  "id": "r44",
+                  "type": "SHARED",
+                  "prompt": "Paragraph 3",
+                  "options": null,
+                  "answers": [
+                    "F"
+                  ],
+                  "explanation": "Los objetos guardan recuerdos: son recordatorios del pasado.",
+                  "explanationEn": "Objects carry memories: they are reminders of the past."
+                },
+                {
+                  "id": "r45",
+                  "type": "SHARED",
+                  "prompt": "Paragraph 4",
+                  "options": null,
+                  "answers": [
+                    "D"
+                  ],
+                  "explanation": "Guardamos cosas por si acaso (just in case) las necesitamos.",
+                  "explanationEn": "We keep things just in case we need them."
+                },
+                {
+                  "id": "r46",
+                  "type": "SHARED",
+                  "prompt": "Paragraph 5",
+                  "options": null,
+                  "answers": [
+                    "H"
+                  ],
+                  "explanation": "Tiendas y anuncios nos empujan a comprar más.",
+                  "explanationEn": "Shops and advertisers push us to buy more."
+                },
+                {
+                  "id": "r47",
+                  "type": "SHARED",
+                  "prompt": "Paragraph 6",
+                  "options": null,
+                  "answers": [
+                    "G"
+                  ],
+                  "explanation": "No es solo cuestión de espacio: también produce estrés.",
+                  "explanationEn": "It isn't only about space: it also causes stress."
+                },
+                {
+                  "id": "r48",
+                  "type": "SHARED",
+                  "prompt": "Paragraph 7",
+                  "options": null,
+                  "answers": [
+                    "A"
+                  ],
+                  "explanation": "Consejos para empezar poco a poco.",
+                  "explanationEn": "Advice for starting small."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "minutes": 40,
+      "parts": [
+        {
+          "id": "part1",
+          "title": "Part 1 (A1–B1)",
+          "instructions": "Listen and choose the correct answer. The 13 recordings come from a bank, so they change every time. You can listen to each recording twice.",
+          "passage": null,
+          "choices": null,
+          "items": [
+            {
+              "id": "l1",
+              "type": "CHOICE",
+              "prompt": "What is the man's phone number?",
+              "options": [
+                "077 452 913",
+                "077 425 913",
+                "077 452 931"
+              ],
+              "answers": [
+                "077 452 913"
+              ],
+              "explanation": "Oh seven seven (077), four five two (452), nine one three (913). 'Oh' se usa para el cero.",
+              "explanationEn": "Oh seven seven, four five two, nine one three. 'Oh' is used for zero.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "Can I have your phone number, please?"
+                },
+                {
+                  "speaker": "A",
+                  "text": "Sure. It's oh seven seven, four five two, nine one three."
+                }
+              ]
+            },
+            {
+              "id": "l2",
+              "type": "CHOICE",
+              "prompt": "What time does the train leave?",
+              "options": [
+                "4:20",
+                "4:40",
+                "6:20"
+              ],
+              "answers": [
+                "4:20"
+              ],
+              "explanation": "Twenty past four = las cuatro y veinte. El seis es el andén (platform).",
+              "explanationEn": "Twenty past four = 4:20. Six is the platform.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "The next train to Bristol leaves at twenty past four, from platform six."
+                }
+              ]
+            },
+            {
+              "id": "l3",
+              "type": "CHOICE",
+              "prompt": "Where are they going to meet?",
+              "options": [
+                "at the café",
+                "outside the cinema",
+                "at the station"
+              ],
+              "answers": [
+                "outside the cinema"
+              ],
+              "explanation": "El café cierra los domingos, así que quedan 'outside the cinema instead'.",
+              "explanationEn": "The café is closed on Sundays, so they meet 'outside the cinema instead'.",
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "Shall we meet at the café?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "It's closed on Sundays. Let's meet outside the cinema instead."
+                }
+              ]
+            },
+            {
+              "id": "l4",
+              "type": "CHOICE",
+              "prompt": "What does the woman decide to buy?",
+              "options": [
+                "a shirt",
+                "a book",
+                "a watch"
+              ],
+              "answers": [
+                "a book"
+              ],
+              "explanation": "Descarta la ropa ('Not clothes') y se decide: 'Yes, I think a book'.",
+              "explanationEn": "She rules out clothes and decides: 'Yes, I think a book'.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "I'm looking for a present for my brother. Not clothes, he never wears what I buy him. Maybe a book? Yes, I think a book."
+                }
+              ]
+            },
+            {
+              "id": "l5",
+              "type": "CHOICE",
+              "prompt": "How much does the woman pay?",
+              "options": [
+                "£12",
+                "£15",
+                "£20"
+              ],
+              "answers": [
+                "£12"
+              ],
+              "explanation": "Es estudiante, así que paga doce libras en vez de quince.",
+              "explanationEn": "She is a student, so she pays twelve pounds instead of fifteen.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "One ticket, please. I'm a student."
+                },
+                {
+                  "speaker": "A",
+                  "text": "Then that's twelve pounds instead of fifteen."
+                }
+              ]
+            },
+            {
+              "id": "l6",
+              "type": "CHOICE",
+              "prompt": "What will the weather be like tomorrow?",
+              "options": [
+                "rainy",
+                "sunny and cold",
+                "warm and windy"
+              ],
+              "answers": [
+                "sunny and cold"
+              ],
+              "explanation": "'Tomorrow will be sunny but cold'. La lluvia es de hoy.",
+              "explanationEn": "'Tomorrow will be sunny but cold.' The rain is today.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Today's rain will clear overnight, and tomorrow will be sunny but cold, with strong winds in the afternoon."
+                }
+              ]
+            },
+            {
+              "id": "l7",
+              "type": "CHOICE",
+              "prompt": "Why is the man calling?",
+              "options": [
+                "to change a product",
+                "to cancel an order",
+                "to complain about a late delivery"
+              ],
+              "answers": [
+                "to change a product"
+              ],
+              "explanation": "Llegó ayer (no tarde) y es la talla equivocada: 'I'd like to change it'.",
+              "explanationEn": "It arrived yesterday, but it's the wrong size: 'I'd like to change it'.",
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "Hello, I'm calling about my order. It arrived yesterday, but it's the wrong size, so I'd like to change it."
+                }
+              ]
+            },
+            {
+              "id": "l8",
+              "type": "CHOICE",
+              "prompt": "What is the woman's job?",
+              "options": [
+                "teacher",
+                "student",
+                "nurse"
+              ],
+              "answers": [
+                "teacher"
+              ],
+              "explanation": "Corrige deberes (mark homework) y prepara clases: es profesora.",
+              "explanationEn": "She marks homework and prepares lessons: she is a teacher.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "I spend most of my day in the classroom, but in the afternoons I also mark homework and prepare lessons."
+                }
+              ]
+            },
+            {
+              "id": "l9",
+              "type": "CHOICE",
+              "prompt": "How does the man usually get to work when it is dry?",
+              "options": [
+                "by car",
+                "by bike",
+                "by bus"
+              ],
+              "answers": [
+                "by bike"
+              ],
+              "explanation": "'I cycle when it's dry': en bici. El coche era antes y el autobús, cuando llueve.",
+              "explanationEn": "'I cycle when it's dry.' The car was before, and the bus is for rainy days.",
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "I used to drive, but parking was too expensive. Now I cycle when it's dry and take the bus when it rains."
+                }
+              ]
+            },
+            {
+              "id": "l10",
+              "type": "CHOICE",
+              "prompt": "What did the woman think of the hotel?",
+              "options": [
+                "She would stay there again.",
+                "She was unhappy with the staff.",
+                "She enjoyed the breakfast."
+              ],
+              "answers": [
+                "She would stay there again."
+              ],
+              "explanation": "'I'd definitely go back'. El personal le encantó y el desayuno 'nothing special'.",
+              "explanationEn": "'I'd definitely go back.' She loved the staff; the breakfast was 'nothing special'.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "The room was tiny and the breakfast was nothing special, but the staff were so friendly that I'd definitely go back."
+                }
+              ]
+            },
+            {
+              "id": "l11",
+              "type": "CHOICE",
+              "prompt": "What is the speaker's main point?",
+              "options": [
+                "Short, regular practice works best.",
+                "Languages are very hard to learn.",
+                "You need to study for hours."
+              ],
+              "answers": [
+                "Short, regular practice works best."
+              ],
+              "explanation": "Quince minutos al día funcionan mejor que tres horas a la semana: práctica corta y regular.",
+              "explanationEn": "Fifteen minutes a day beats three hours once a week.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "A lot of people think they need to study for hours to learn a language. In my experience, fifteen minutes every day is far more effective than three hours once a week."
+                }
+              ]
+            },
+            {
+              "id": "l12",
+              "type": "CHOICE",
+              "prompt": "Why is the train late?",
+              "options": [
+                "because of bad weather",
+                "because of a problem with the signals",
+                "because the train has broken down"
+              ],
+              "answers": [
+                "because of a problem with the signals"
+              ],
+              "explanation": "'Due to a fault with the signals': un fallo en las señales, no en el tren.",
+              "explanationEn": "'Due to a fault with the signals', not with the train.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "We apologise for the delay to the ten fifteen service to Leeds. This is due to a fault with the signals near York. The train is now expected at ten forty."
+                }
+              ]
+            },
+            {
+              "id": "l13",
+              "type": "CHOICE",
+              "prompt": "How does the woman feel about her new job?",
+              "options": [
+                "She regrets changing jobs.",
+                "She is positive about it, although it is hard.",
+                "She finds it too easy."
+              ],
+              "answers": [
+                "She is positive about it, although it is hard."
+              ],
+              "explanation": "Es más duro de lo que pensaba, pero aprende mucho y 'I really don't regret' haber cambiado.",
+              "explanationEn": "It's harder than she thought, but she is learning a lot and doesn't regret it.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "It's much harder than I thought, and the hours are long, but I'm learning so much. I really don't regret leaving my old job."
+                }
+              ]
+            },
+            {
+              "id": "l26",
+              "type": "CHOICE",
+              "prompt": "Where is the woman's phone?",
+              "options": [
+                "in her bag",
+                "on the kitchen table",
+                "in the car"
+              ],
+              "answers": [
+                "on the kitchen table"
+              ],
+              "explanation": "Pensaba que estaba en el bolso, pero está en la mesa de la cocina, junto al frutero.",
+              "explanationEn": "She thought it was in her bag, but it's on the kitchen table, next to the fruit bowl.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "I can't find my phone anywhere. I thought it was in my bag, but it isn't."
+                },
+                {
+                  "speaker": "A",
+                  "text": "Didn't you leave it on the kitchen table?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "Oh yes, here it is, next to the fruit bowl."
+                }
+              ]
+            },
+            {
+              "id": "l27",
+              "type": "CHOICE",
+              "prompt": "What day is the meeting now?",
+              "options": [
+                "Wednesday",
+                "Thursday",
+                "Friday"
+              ],
+              "answers": [
+                "Thursday"
+              ],
+              "explanation": "Ha pasado 'from Wednesday to Thursday': ahora es el jueves.",
+              "explanationEn": "It has moved 'from Wednesday to Thursday'.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Just a reminder that this week's team meeting has moved from Wednesday to Thursday. Same time, same room."
+                }
+              ]
+            },
+            {
+              "id": "l28",
+              "type": "CHOICE",
+              "prompt": "How many people are coming to dinner?",
+              "options": [
+                "four",
+                "five",
+                "six"
+              ],
+              "answers": [
+                "six"
+              ],
+              "explanation": "Nosotros dos (2) + tus padres (2) + mi hermana (1) + su novio (1) = 6.",
+              "explanationEn": "Us two (2) + your parents (2) + my sister (1) + her boyfriend (1) = 6.",
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "So, how many for dinner on Saturday?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "Well, there's us two, your parents and my sister. Oh, and her boyfriend."
+                }
+              ]
+            },
+            {
+              "id": "l29",
+              "type": "CHOICE",
+              "prompt": "What does the man order?",
+              "options": [
+                "a coffee",
+                "a mint tea",
+                "a hot chocolate"
+              ],
+              "answers": [
+                "a mint tea"
+              ],
+              "explanation": "Cambia de idea: 'I'll have a tea. Mint'.",
+              "explanationEn": "He changes his mind: 'I'll have a tea. Mint.'",
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "A coffee, please. Actually, no, it's too late for coffee. I'll have a tea. Mint, if you have it."
+                }
+              ]
+            },
+            {
+              "id": "l30",
+              "type": "CHOICE",
+              "prompt": "Where does the woman work?",
+              "options": [
+                "in a library",
+                "in a bookshop",
+                "in a school office"
+              ],
+              "answers": [
+                "in a library"
+              ],
+              "explanation": "Coloca libros devueltos y ayuda a estudiantes con sus trabajos: una biblioteca.",
+              "explanationEn": "She puts returned books back and helps students with projects: a library.",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "I start at eight, check that all the books are back on the shelves, and help students find what they need for their projects."
+                }
+              ]
+            },
+            {
+              "id": "l31",
+              "type": "CHOICE",
+              "prompt": "What is the weather like now?",
+              "options": [
+                "It is raining.",
+                "It has stopped raining.",
+                "It is snowing."
+              ],
+              "answers": [
+                "It has stopped raining."
+              ],
+              "explanation": "'It's stopped raining at last': ya no llueve.",
+              "explanationEn": "'It's stopped raining at last.'",
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "Look, it's stopped raining at last. Shall we go for a walk before it starts again?"
+                }
+              ]
+            },
+            {
+              "id": "l32",
+              "type": "CHOICE",
+              "prompt": "Why is the woman calling?",
+              "options": [
+                "to cancel an appointment",
+                "to remind someone about an appointment",
+                "to change an appointment"
+              ],
+              "answers": [
+                "to remind someone about an appointment"
+              ],
+              "explanation": "'I'm calling to remind you about your appointment': para recordarla.",
+              "explanationEn": "'I'm calling to remind you about your appointment.'",
+              "audio": [
+                {
+                  "speaker": "B",
+                  "text": "Hi, it's Ana from the dentist's. I'm calling to remind you about your appointment tomorrow at half past nine."
+                }
+              ]
+            },
+            {
+              "id": "l33",
+              "type": "CHOICE",
+              "prompt": "What does the speaker suggest?",
+              "options": [
+                "booking tickets early",
+                "travelling at night",
+                "buying tickets at the station"
+              ],
+              "answers": [
+                "booking tickets early"
+              ],
+              "explanation": "'Book at least two weeks in advance': reservar con antelación.",
+              "explanationEn": "'Book at least two weeks in advance.'",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "If you want to save money on train tickets, book at least two weeks in advance. Prices go up a lot in the last few days."
+                }
+              ]
+            }
+          ],
+          "pick": 13
+        },
+        {
+          "id": "part2",
+          "title": "Part 2 (B1)",
+          "instructions": "Four people are talking about how they relax at the weekend. Choose what each speaker does (A–F). There are two extra options. You can listen twice.",
+          "passage": null,
+          "choices": [
+            {
+              "letter": "A",
+              "text": "reading"
+            },
+            {
+              "letter": "B",
+              "text": "cooking"
+            },
+            {
+              "letter": "C",
+              "text": "gardening"
+            },
+            {
+              "letter": "D",
+              "text": "running"
+            },
+            {
+              "letter": "E",
+              "text": "painting"
+            },
+            {
+              "letter": "F",
+              "text": "listening to music"
+            }
+          ],
+          "items": [
+            {
+              "id": "l14",
+              "type": "SHARED",
+              "prompt": "Speaker 1",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "Se pasa la mañana en la cocina probando recetas: cocinar.",
+              "explanationEn": "The speaker spends the morning in the kitchen trying recipes: cooking.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Speaker 1."
+                },
+                {
+                  "speaker": "1",
+                  "text": "On Saturdays I get up early and spend the whole morning in the kitchen. I try a new recipe every week, and then I invite friends round to eat it. Some people find it stressful, but for me it's the best way to switch off."
+                }
+              ]
+            },
+            {
+              "id": "l15",
+              "type": "SHARED",
+              "prompt": "Speaker 2",
+              "options": null,
+              "answers": [
+                "C"
+              ],
+              "explanation": "Antes corría (la trampa), pero ahora cuida sus plantas: jardinería.",
+              "explanationEn": "The speaker used to run (the trap), but now looks after plants: gardening.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Speaker 2."
+                },
+                {
+                  "speaker": "2",
+                  "text": "I used to go running, but I hurt my knee last year. Now I spend my free time outside with my plants. There's always something to do: watering, cutting, planting new seeds. It keeps me calm."
+                }
+              ]
+            },
+            {
+              "id": "l16",
+              "type": "SHARED",
+              "prompt": "Speaker 3",
+              "options": null,
+              "answers": [
+                "E"
+              ],
+              "explanation": "Va al parque con un cuaderno y acuarelas: pintar.",
+              "explanationEn": "Goes to the park with a sketchbook and watercolours: painting.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Speaker 3."
+                },
+                {
+                  "speaker": "3",
+                  "text": "My flat is tiny, so I can't do much at home. On Sundays I go to the park with a sketchbook and some watercolours and spend hours trying to capture the trees and the people. I'm not very good, but I love it."
+                }
+              ]
+            },
+            {
+              "id": "l17",
+              "type": "SHARED",
+              "prompt": "Speaker 4",
+              "options": null,
+              "answers": [
+                "A"
+              ],
+              "explanation": "Una novela en el sofá: leer. Dice que ni siquiera pone música (la trampa de la F).",
+              "explanationEn": "A novel on the sofa: reading. No music at all (the trap is F).",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Speaker 4."
+                },
+                {
+                  "speaker": "4",
+                  "text": "After a long week, I just want to lie on the sofa with a good novel. I don't even put any music on. I need complete silence. I usually finish a book every weekend."
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "id": "part2b",
+              "title": "Part 2 (B1)",
+              "instructions": "Four people are talking about how they get to work. Choose how each speaker travels (A–F). There are two extra options. You can listen twice.",
+              "passage": null,
+              "choices": [
+                {
+                  "letter": "A",
+                  "text": "by car"
+                },
+                {
+                  "letter": "B",
+                  "text": "on foot"
+                },
+                {
+                  "letter": "C",
+                  "text": "by bike"
+                },
+                {
+                  "letter": "D",
+                  "text": "by train"
+                },
+                {
+                  "letter": "E",
+                  "text": "by scooter"
+                },
+                {
+                  "letter": "F",
+                  "text": "by bus"
+                }
+              ],
+              "items": [
+                {
+                  "id": "l34",
+                  "type": "SHARED",
+                  "prompt": "Speaker 1",
+                  "options": null,
+                  "answers": [
+                    "B"
+                  ],
+                  "explanation": "Vive a diez minutos y va andando todos los días: a pie.",
+                  "explanationEn": "Lives ten minutes away and walks every day: on foot.",
+                  "audio": [
+                    {
+                      "speaker": "N",
+                      "text": "Speaker 1."
+                    },
+                    {
+                      "speaker": "1",
+                      "text": "I live only ten minutes from the office, so I walk every day, even when it rains. It's my thinking time."
+                    }
+                  ]
+                },
+                {
+                  "id": "l35",
+                  "type": "SHARED",
+                  "prompt": "Speaker 2",
+                  "options": null,
+                  "answers": [
+                    "D"
+                  ],
+                  "explanation": "Antes conducía (la trampa), ahora va en tren.",
+                  "explanationEn": "Used to drive (the trap); now takes the train.",
+                  "audio": [
+                    {
+                      "speaker": "N",
+                      "text": "Speaker 2."
+                    },
+                    {
+                      "speaker": "2",
+                      "text": "I used to drive, but the traffic was terrible. Now I take the train and read a book on the way. I actually look forward to my journey."
+                    }
+                  ]
+                },
+                {
+                  "id": "l36",
+                  "type": "SHARED",
+                  "prompt": "Speaker 3",
+                  "options": null,
+                  "answers": [
+                    "C"
+                  ],
+                  "explanation": "'I cycle to work': en bici.",
+                  "explanationEn": "'I cycle to work': by bike.",
+                  "audio": [
+                    {
+                      "speaker": "N",
+                      "text": "Speaker 3."
+                    },
+                    {
+                      "speaker": "3",
+                      "text": "I cycle to work. It takes forty minutes, but I don't need to go to the gym any more."
+                    }
+                  ]
+                },
+                {
+                  "id": "l37",
+                  "type": "SHARED",
+                  "prompt": "Speaker 4",
+                  "options": null,
+                  "answers": [
+                    "F"
+                  ],
+                  "explanation": "El autobús para delante de su casa: en autobús.",
+                  "explanationEn": "The bus stops outside the house: by bus.",
+                  "audio": [
+                    {
+                      "speaker": "N",
+                      "text": "Speaker 4."
+                    },
+                    {
+                      "speaker": "4",
+                      "text": "The bus stops right outside my house, so it's the easiest option. Sometimes it's crowded, but I usually get a seat."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "title": "Part 3 (B2)",
+          "instructions": "Listen to a man and a woman talking about online shopping. Who expresses each opinion: the man, the woman, or both? You can listen twice.",
+          "passage": null,
+          "choices": null,
+          "items": [
+            {
+              "id": "l18",
+              "type": "CHOICE",
+              "prompt": "Online shopping can be cheaper.",
+              "options": [
+                "the man",
+                "the woman",
+                "both"
+              ],
+              "answers": [
+                "both"
+              ],
+              "explanation": "Él dice que compara precios fácilmente y ella, que 'you often find better prices online': los dos.",
+              "explanationEn": "He compares prices easily and she says 'you often find better prices online': both."
+            },
+            {
+              "id": "l19",
+              "type": "CHOICE",
+              "prompt": "Local shops need to change to survive.",
+              "options": [
+                "the man",
+                "the woman",
+                "both"
+              ],
+              "answers": [
+                "the man"
+              ],
+              "explanation": "Él: 'shops have to adapt'. Ella solo se preocupa por las tiendas que cierran.",
+              "explanationEn": "He says 'shops have to adapt'. She only worries about shops closing."
+            },
+            {
+              "id": "l20",
+              "type": "CHOICE",
+              "prompt": "Returning things is annoying.",
+              "options": [
+                "the man",
+                "the woman",
+                "both"
+              ],
+              "answers": [
+                "both"
+              ],
+              "explanation": "Ella: 'Sending things back is such a nuisance'; él: 'Returns are a pain, I admit'.",
+              "explanationEn": "She: 'Sending things back is such a nuisance'; he: 'Returns are a pain, I admit'."
+            },
+            {
+              "id": "l21",
+              "type": "CHOICE",
+              "prompt": "Deliveries are bad for the environment.",
+              "options": [
+                "the man",
+                "the woman",
+                "both"
+              ],
+              "answers": [
+                "the woman"
+              ],
+              "explanation": "Lo dice ella; él no está de acuerdo ('I'm not so sure'): una furgoneta puede contaminar menos que cincuenta coches.",
+              "explanationEn": "She says it; he disagrees ('I'm not so sure'): one van may be better than fifty cars."
+            }
+          ],
+          "audio": [
+            {
+              "speaker": "A",
+              "text": "I do almost all my shopping online now. It saves me so much time, and I can compare prices really easily."
+            },
+            {
+              "speaker": "B",
+              "text": "I agree it's convenient, and you often find better prices online. But I worry about what it's doing to local shops. Our high street has lost three shops this year."
+            },
+            {
+              "speaker": "A",
+              "text": "That's true, but shops have to adapt. If they offered a better experience, people would still go."
+            },
+            {
+              "speaker": "B",
+              "text": "Maybe. Personally, I like seeing and touching things before I buy them, especially clothes. Sending things back is such a nuisance."
+            },
+            {
+              "speaker": "A",
+              "text": "Returns are a pain, I admit. I sent back a pair of shoes twice last month."
+            },
+            {
+              "speaker": "B",
+              "text": "And all those deliveries can't be good for the environment."
+            },
+            {
+              "speaker": "A",
+              "text": "I'm not so sure. One van delivering to fifty houses might be better than fifty people driving to the shops."
+            }
+          ],
+          "variants": [
+            {
+              "id": "part3b",
+              "title": "Part 3 (B2)",
+              "instructions": "Listen to a man and a woman talking about learning to cook. Who expresses each opinion: the man, the woman, or both? You can listen twice.",
+              "passage": null,
+              "choices": null,
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "I never learnt to cook at home. My parents both worked late, so we ate a lot of ready meals. I wish schools taught cooking properly."
+                },
+                {
+                  "speaker": "B",
+                  "text": "So do I. Everyone should leave school knowing how to make a few simple, healthy meals. It's as important as maths, really."
+                },
+                {
+                  "speaker": "A",
+                  "text": "These days I watch videos online. You can learn almost anything that way, and it's free."
+                },
+                {
+                  "speaker": "B",
+                  "text": "Maybe, but I think you learn much more by cooking next to someone. My grandmother taught me, and she corrected me all the time. A video can't do that."
+                },
+                {
+                  "speaker": "A",
+                  "text": "True. And honestly, I find cooking every evening a bit stressful after work."
+                },
+                {
+                  "speaker": "B",
+                  "text": "Really? For me it's the most relaxing part of the day. I put some music on and forget about everything."
+                }
+              ],
+              "items": [
+                {
+                  "id": "l38",
+                  "type": "CHOICE",
+                  "prompt": "Schools should teach cooking.",
+                  "options": [
+                    "the man",
+                    "the woman",
+                    "both"
+                  ],
+                  "answers": [
+                    "both"
+                  ],
+                  "explanation": "Él lo desea (I wish schools taught cooking) y ella está de acuerdo (So do I).",
+                  "explanationEn": "He wishes schools taught it and she agrees (So do I)."
+                },
+                {
+                  "id": "l39",
+                  "type": "CHOICE",
+                  "prompt": "Videos are a good way to learn to cook.",
+                  "options": [
+                    "the man",
+                    "the woman",
+                    "both"
+                  ],
+                  "answers": [
+                    "the man"
+                  ],
+                  "explanation": "Él aprende con vídeos; ella prefiere cocinar con alguien.",
+                  "explanationEn": "He learns from videos; she prefers cooking with someone."
+                },
+                {
+                  "id": "l40",
+                  "type": "CHOICE",
+                  "prompt": "It is best to learn from another person.",
+                  "options": [
+                    "the man",
+                    "the woman",
+                    "both"
+                  ],
+                  "answers": [
+                    "the woman"
+                  ],
+                  "explanation": "Ella: you learn much more by cooking next to someone.",
+                  "explanationEn": "She says you learn much more by cooking next to someone."
+                },
+                {
+                  "id": "l41",
+                  "type": "CHOICE",
+                  "prompt": "Cooking helps them relax.",
+                  "options": [
+                    "the man",
+                    "the woman",
+                    "both"
+                  ],
+                  "answers": [
+                    "the woman"
+                  ],
+                  "explanation": "Para ella es lo más relajante del día; a él le estresa.",
+                  "explanationEn": "For her it is the most relaxing part of the day; he finds it stressful."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "title": "Part 4 (B2) – Talk 1",
+          "instructions": "Listen to a museum director talking about an experiment. Choose the best answer. You can listen twice.",
+          "passage": null,
+          "choices": null,
+          "items": [
+            {
+              "id": "l22",
+              "type": "CHOICE",
+              "prompt": "What does the speaker say about keeping objects behind glass?",
+              "options": [
+                "There are good reasons for it.",
+                "All museums should stop doing it.",
+                "Visitors prefer it."
+              ],
+              "answers": [
+                "There are good reasons for it."
+              ],
+              "explanation": "'I understand why: some objects are fragile and can never be replaced'. Entiende el motivo, aunque probaron otra cosa.",
+              "explanationEn": "'I understand why: some objects are fragile and can never be replaced.'"
+            },
+            {
+              "id": "l23",
+              "type": "CHOICE",
+              "prompt": "What was the main result of the experiment?",
+              "options": [
+                "Visitors remembered the objects they had touched.",
+                "Visitors lost interest in the originals.",
+                "Visitors left those rooms more quickly."
+              ],
+              "answers": [
+                "Visitors remembered the objects they had touched."
+              ],
+              "explanation": "Una semana después, 'the objects they had handled were the ones they talked about'. Además se quedaban el doble de tiempo, no menos.",
+              "explanationEn": "A week later, 'the objects they had handled were the ones they talked about'. They also stayed twice as long."
+            }
+          ],
+          "audio": [
+            {
+              "speaker": "N",
+              "text": "For a long time, museums have treated objects as things that must be protected from visitors. Everything sits behind glass, and the signs say do not touch. I understand why: some objects are fragile and can never be replaced."
+            },
+            {
+              "speaker": "N",
+              "text": "But in our museum we decided to try something different. For about a third of our collection, we made high-quality copies that visitors can pick up and examine. The results surprised even us. Visitors stayed twice as long in those rooms, and when we asked them a week later what they remembered, the objects they had handled were the ones they talked about."
+            },
+            {
+              "speaker": "N",
+              "text": "Some colleagues worried that the copies would make the originals seem less special. In fact, the opposite happened: people were more curious about the real thing after holding a copy."
+            }
+          ],
+          "variants": [
+            {
+              "id": "part4b",
+              "title": "Part 4 (B2) – Talk 1",
+              "instructions": "Listen to a city planner talking about car-free streets. Choose the best answer. You can listen twice.",
+              "passage": null,
+              "choices": null,
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "When we first proposed closing the main shopping street to cars, the strongest opposition came from the shop owners themselves. They were convinced that if customers couldn't park outside, they would simply go to the shopping centre instead."
+                },
+                {
+                  "speaker": "N",
+                  "text": "We agreed to try it for six months and to measure everything. What we found was that people on foot or on bikes spend less on each visit, but they come much more often. By the end of the trial, sales in most shops had risen, and the owners who had protested were asking us to make it permanent."
+                }
+              ],
+              "items": [
+                {
+                  "id": "l42",
+                  "type": "CHOICE",
+                  "prompt": "Who was most against the plan at first?",
+                  "options": [
+                    "Shop owners",
+                    "Drivers who lived nearby",
+                    "The shopping centre"
+                  ],
+                  "answers": [
+                    "Shop owners"
+                  ],
+                  "explanation": "La oposición más fuerte vino de los propios comerciantes.",
+                  "explanationEn": "The strongest opposition came from the shop owners themselves."
+                },
+                {
+                  "id": "l43",
+                  "type": "CHOICE",
+                  "prompt": "Why did sales rise during the trial?",
+                  "options": [
+                    "Each customer spent more money.",
+                    "Customers visited more frequently.",
+                    "The shopping centre closed."
+                  ],
+                  "answers": [
+                    "Customers visited more frequently."
+                  ],
+                  "explanation": "Gastan menos en cada visita, pero vienen mucho más a menudo.",
+                  "explanationEn": "They spend less per visit, but come much more often."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part5",
+          "title": "Part 4 (B2) – Talk 2",
+          "instructions": "Listen to a nutritionist talking about breakfast. Choose the best answer. You can listen twice.",
+          "passage": null,
+          "choices": null,
+          "items": [
+            {
+              "id": "l24",
+              "type": "CHOICE",
+              "prompt": "What does the speaker say about the idea that breakfast is the most important meal?",
+              "options": [
+                "Research does not clearly support it.",
+                "Many studies have proved it.",
+                "It is only true for children."
+              ],
+              "answers": [
+                "Research does not clearly support it."
+              ],
+              "explanation": "'The evidence is actually quite mixed': los estudios no lo demuestran claramente.",
+              "explanationEn": "'The evidence is actually quite mixed': research does not clearly prove it."
+            },
+            {
+              "id": "l25",
+              "type": "CHOICE",
+              "prompt": "What is the speaker's advice?",
+              "options": [
+                "Always eat breakfast to stay slim.",
+                "Eat breakfast only if you are hungry.",
+                "Have sugary cereal for energy."
+              ],
+              "answers": [
+                "Eat breakfast only if you are hungry."
+              ],
+              "explanation": "'Not to force yourself': si tienes hambre, algo nutritivo; si no, 'there's no need to worry'.",
+              "explanationEn": "'Not to force yourself': eat something nourishing if you're hungry; if not, 'there's no need to worry'."
+            }
+          ],
+          "audio": [
+            {
+              "speaker": "N",
+              "text": "You've probably heard that breakfast is the most important meal of the day. Everybody repeats it, but the evidence is actually quite mixed. Some studies found that people who eat breakfast are slimmer, but that may simply be because breakfast eaters tend to have healthier habits in general."
+            },
+            {
+              "speaker": "N",
+              "text": "When researchers asked people to change their routine, adding or skipping breakfast made very little difference to their weight. So my advice is not to force yourself. If you're hungry in the morning, eat something nourishing, like eggs, yoghurt or fruit, rather than sugary cereal. If you're not hungry, there's no need to worry. What matters far more is what you eat over the whole day."
+            }
+          ],
+          "variants": [
+            {
+              "id": "part5b",
+              "title": "Part 4 (B2) – Talk 2",
+              "instructions": "Listen to a psychologist talking about boredom. Choose the best answer. You can listen twice.",
+              "passage": null,
+              "choices": null,
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Most of us try to avoid boredom at all costs. The moment we have nothing to do, we reach for our phones. But boredom is not simply a waste of time. Several studies have shown that people who were given a boring task first, such as copying numbers from a phone book, came up with more creative ideas afterwards than people who went straight to the creative task."
+                },
+                {
+                  "speaker": "N",
+                  "text": "The reason seems to be that when the mind has nothing to focus on, it starts to wander, and that is when unexpected connections appear. So I'm not saying we should look for boredom, but the next time you are waiting for a bus, try leaving your phone in your pocket. You might be surprised by what you think of."
+                }
+              ],
+              "items": [
+                {
+                  "id": "l44",
+                  "type": "CHOICE",
+                  "prompt": "What did the studies show?",
+                  "options": [
+                    "Boredom can lead to more creative thinking.",
+                    "Bored people work more slowly.",
+                    "Phones make people more creative."
+                  ],
+                  "answers": [
+                    "Boredom can lead to more creative thinking."
+                  ],
+                  "explanation": "Quienes hicieron antes una tarea aburrida tuvieron ideas más creativas.",
+                  "explanationEn": "People who did a boring task first had more creative ideas."
+                },
+                {
+                  "id": "l45",
+                  "type": "CHOICE",
+                  "prompt": "What does the speaker suggest?",
+                  "options": [
+                    "Doing boring tasks every day",
+                    "Not always using your phone when you are waiting",
+                    "Copying numbers to relax"
+                  ],
+                  "answers": [
+                    "Not always using your phone when you are waiting"
+                  ],
+                  "explanation": "No dice que busquemos el aburrimiento: solo que dejemos el móvil en el bolsillo al esperar.",
+                  "explanationEn": "She doesn't say we should look for boredom: just leave the phone in your pocket while waiting."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Writing",
+      "minutes": 50,
+      "parts": [
+        {
+          "id": "part1",
+          "title": "Part 1 (A1)",
+          "instructions": "You want to join a cooking club. You have to fill in a form and then answer some messages from other members. Answer each question in the form with 1–5 words.",
+          "passage": null,
+          "choices": null,
+          "items": [
+            {
+              "id": "w1",
+              "type": "WRITING",
+              "prompt": "1. What is your favourite food?\n2. Where do you usually eat?\n3. When do you cook?\n4. Who do you cook for?\n5. What can you cook well?",
+              "options": null,
+              "answers": null,
+              "explanation": null,
+              "explanationEn": null,
+              "writing": {
+                "minWords": 5,
+                "maxWords": 25,
+                "letter": false,
+                "startsWith": null,
+                "notes": [],
+                "model": "1. Pasta with tomato sauce\n2. At home\n3. At the weekend\n4. My family\n5. Spanish omelette",
+                "minParagraphs": 1,
+                "linkers": []
+              }
+            }
+          ],
+          "variants": [
+            {
+              "id": "part1b",
+              "title": "Part 1 (A1)",
+              "instructions": "You want to join a walking club. You have to fill in a form and then answer some messages from other members. Answer each question in the form with 1–5 words.",
+              "passage": null,
+              "choices": null,
+              "items": [
+                {
+                  "id": "w6",
+                  "type": "WRITING",
+                  "prompt": "1. Where do you live?\n2. What do you wear when you walk?\n3. Who do you go walking with?\n4. When are you free?\n5. What do you like to see on a walk?",
+                  "options": null,
+                  "answers": null,
+                  "explanation": null,
+                  "explanationEn": null,
+                  "writing": {
+                    "minWords": 5,
+                    "maxWords": 25,
+                    "letter": false,
+                    "startsWith": null,
+                    "notes": [],
+                    "model": "1. In a flat in Madrid\n2. Boots and a jacket\n3. My sister\n4. On Sunday mornings\n5. Rivers and birds",
+                    "minParagraphs": 1,
+                    "linkers": []
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "title": "Part 2 (A2)",
+          "instructions": "You are a new member of the cooking club. Fill in the form. Write in sentences. Use 20–30 words.",
+          "passage": null,
+          "choices": null,
+          "items": [
+            {
+              "id": "w2",
+              "type": "WRITING",
+              "prompt": "Please tell us about your favourite meal and why you like it.",
+              "options": null,
+              "answers": null,
+              "explanation": null,
+              "explanationEn": null,
+              "writing": {
+                "minWords": 20,
+                "maxWords": 30,
+                "letter": false,
+                "startsWith": null,
+                "notes": [
+                  {
+                    "text": "Your favourite meal",
+                    "keywords": [
+                      "favourite",
+                      "like",
+                      "love",
+                      "best"
+                    ]
+                  },
+                  {
+                    "text": "Why you like it",
+                    "keywords": [
+                      "because",
+                      "since",
+                      "as",
+                      "reminds",
+                      "delicious",
+                      "tasty"
+                    ]
+                  }
+                ],
+                "model": "My favourite meal is my grandmother's paella. I love it because it reminds me of summer holidays by the sea, when the whole family sits together.",
+                "minParagraphs": 1,
+                "linkers": []
+              }
+            }
+          ],
+          "variants": [
+            {
+              "id": "part2b",
+              "title": "Part 2 (A2)",
+              "instructions": "You are a new member of the walking club. Fill in the form. Write in sentences. Use 20–30 words.",
+              "passage": null,
+              "choices": null,
+              "items": [
+                {
+                  "id": "w7",
+                  "type": "WRITING",
+                  "prompt": "Please tell us about your favourite place for a walk and why you like it.",
+                  "options": null,
+                  "answers": null,
+                  "explanation": null,
+                  "explanationEn": null,
+                  "writing": {
+                    "minWords": 20,
+                    "maxWords": 30,
+                    "letter": false,
+                    "startsWith": null,
+                    "notes": [
+                      {
+                        "text": "Your favourite place",
+                        "keywords": [
+                          "favourite",
+                          "like",
+                          "love",
+                          "best"
+                        ]
+                      },
+                      {
+                        "text": "Why you like it",
+                        "keywords": [
+                          "because",
+                          "since",
+                          "as",
+                          "beautiful",
+                          "quiet",
+                          "views",
+                          "peaceful"
+                        ]
+                      }
+                    ],
+                    "model": "My favourite place for a walk is the path along the river near my town. I love it because it is quiet and I often see ducks and herons.",
+                    "minParagraphs": 1,
+                    "linkers": []
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "title": "Part 3 (B1)",
+          "instructions": "You are talking to other members of the club in a chat room. Answer their questions. Write 30–40 words for each answer.",
+          "passage": null,
+          "choices": null,
+          "items": [
+            {
+              "id": "w3",
+              "type": "WRITING",
+              "prompt": "Lily: Hi! Welcome to the club. Why did you decide to join?\n\nOmar: What's the best meal you've ever had in a restaurant? Tell us about it.\n\nRuth: We're planning a cooking competition. What do you think the prize should be?",
+              "options": null,
+              "answers": null,
+              "explanation": null,
+              "explanationEn": null,
+              "writing": {
+                "minWords": 90,
+                "maxWords": 130,
+                "letter": false,
+                "startsWith": null,
+                "notes": [
+                  {
+                    "text": "Answer Lily: why you joined",
+                    "keywords": [
+                      "join",
+                      "joined",
+                      "because",
+                      "want",
+                      "learn"
+                    ]
+                  },
+                  {
+                    "text": "Answer Omar: the best meal",
+                    "keywords": [
+                      "restaurant",
+                      "best",
+                      "meal",
+                      "ate",
+                      "had"
+                    ]
+                  },
+                  {
+                    "text": "Answer Ruth: the prize",
+                    "keywords": [
+                      "prize",
+                      "should",
+                      "could",
+                      "think",
+                      "voucher",
+                      "dinner"
+                    ]
+                  }
+                ],
+                "model": "Hi Lily! I joined because I live on my own and I'm tired of eating the same things every week. I'd love to learn some new recipes and also meet people who enjoy cooking.\n\nThe best meal I've ever had was in a small restaurant in Lisbon. We ate grilled fish with potatoes and salad. It was simple, but so fresh, and the view of the river was amazing.\n\nI think the prize should be a dinner for two at a good restaurant, because the winner could get new ideas there. Then they could share them with us at the next class!",
+                "minParagraphs": 3
+              }
+            }
+          ],
+          "variants": [
+            {
+              "id": "part3b",
+              "title": "Part 3 (B1)",
+              "instructions": "You are talking to other members of the club in a chat room. Answer their questions. Write 30–40 words for each answer.",
+              "passage": null,
+              "choices": null,
+              "items": [
+                {
+                  "id": "w8",
+                  "type": "WRITING",
+                  "prompt": "Tom: Hi! Welcome to the club. How often do you go walking?\n\nAisha: What was the most difficult walk you have ever done? Tell us about it.\n\nPeter: We want to organise a weekend trip. Where do you think we should go?",
+                  "options": null,
+                  "answers": null,
+                  "explanation": null,
+                  "explanationEn": null,
+                  "writing": {
+                    "minWords": 90,
+                    "maxWords": 130,
+                    "letter": false,
+                    "startsWith": null,
+                    "notes": [
+                      {
+                        "text": "Answer Tom: how often you walk",
+                        "keywords": [
+                          "every",
+                          "once",
+                          "twice",
+                          "often",
+                          "week",
+                          "weekend",
+                          "month",
+                          "usually"
+                        ]
+                      },
+                      {
+                        "text": "Answer Aisha: the most difficult walk",
+                        "keywords": [
+                          "difficult",
+                          "hard",
+                          "tough",
+                          "climb",
+                          "mountain",
+                          "tired"
+                        ]
+                      },
+                      {
+                        "text": "Answer Peter: where to go",
+                        "keywords": [
+                          "should",
+                          "could",
+                          "think",
+                          "suggest",
+                          "go to",
+                          "how about"
+                        ]
+                      }
+                    ],
+                    "model": "Hi Tom! I usually go walking every Sunday, but in summer I also walk on Wednesday evenings after work, because it is light until late and the parks are cooler then.\n\nThe most difficult walk I have ever done was up a mountain in the Pyrenees. It took eight hours and it started to snow at the top, so I was very tired and cold when we finally got back.\n\nI think we should go to the coast, because the paths along the cliffs are beautiful and not too hard. We could stay in a small hotel and eat fresh fish in the evening.",
+                    "minParagraphs": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "title": "Part 4 (B1–B2) – Email to a friend",
+          "instructions": "Read the email from the club. Write an email to your friend, who is also a member. Tell your friend how you feel about the changes. Write about 50 words.",
+          "passage": "From: City Cooking Club\n\nDear member,\n\nWe are sorry to tell you that the club's kitchen will close for three months for repairs. During this time, classes will move to the community centre, which is thirty minutes from the city centre, and they will be on Tuesday evenings instead of Saturday mornings.\n\nPlease let us know if you have any questions.\n\nThe Club Manager",
+          "choices": null,
+          "items": [
+            {
+              "id": "w4",
+              "type": "WRITING",
+              "prompt": "Write your email to your friend.",
+              "options": null,
+              "answers": null,
+              "explanation": null,
+              "explanationEn": null,
+              "writing": {
+                "minWords": 40,
+                "maxWords": 60,
+                "letter": true,
+                "startsWith": null,
+                "notes": [
+                  {
+                    "text": "How you feel about the changes",
+                    "keywords": [
+                      "feel",
+                      "annoyed",
+                      "disappointed",
+                      "happy",
+                      "sad",
+                      "upset",
+                      "shame",
+                      "great",
+                      "worried"
+                    ]
+                  }
+                ],
+                "model": "Hi Marta,\n\nDid you see the email from the club? I'm quite annoyed, because Tuesday evenings are terrible for me. I finish work at seven, so I'll never get to the community centre on time. Shall we write to the manager together?\n\nSpeak soon,\nPablo",
+                "minParagraphs": 2,
+                "linkers": []
+              }
+            }
+          ],
+          "variants": [
+            {
+              "id": "part4b",
+              "title": "Part 4 (B1–B2) – Email to a friend",
+              "instructions": "Read the email from the club. Write an email to your friend, who is also a member. Tell your friend how you feel about the changes. Write about 50 words.",
+              "passage": "From: Green Hills Walking Club\n\nDear member,\n\nWe are writing to let you know that, from next month, our weekend walks will start at 7 a.m. instead of 9 a.m., to avoid the afternoon heat. Also, members will now have to pay £5 for each walk to cover the cost of the bus.\n\nPlease contact us if you have any questions.\n\nThe Club Organiser",
+              "choices": null,
+              "items": [
+                {
+                  "id": "w9",
+                  "type": "WRITING",
+                  "prompt": "Write your email to your friend.",
+                  "options": null,
+                  "answers": null,
+                  "explanation": null,
+                  "explanationEn": null,
+                  "writing": {
+                    "minWords": 40,
+                    "maxWords": 60,
+                    "letter": true,
+                    "startsWith": null,
+                    "notes": [
+                      {
+                        "text": "How you feel about the changes",
+                        "keywords": [
+                          "feel",
+                          "annoyed",
+                          "disappointed",
+                          "happy",
+                          "sad",
+                          "upset",
+                          "shame",
+                          "great",
+                          "worried",
+                          "not happy"
+                        ]
+                      }
+                    ],
+                    "model": "Hi Lucy,\n\nHave you read the club email? I'm a bit annoyed about the new times. Seven in the morning is really early for me on a Saturday! I understand about the heat, but paying five pounds every week is a lot too.\n\nSee you soon,\nDiego",
+                    "minParagraphs": 2,
+                    "linkers": []
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "part5",
+          "title": "Part 4 (B1–B2) – Email to the manager",
+          "instructions": "Now write an email to the club manager. Explain how the changes affect you and suggest a solution. Write 120–150 words.",
+          "passage": "From: City Cooking Club\n\nDear member,\n\nWe are sorry to tell you that the club's kitchen will close for three months for repairs. During this time, classes will move to the community centre, which is thirty minutes from the city centre, and they will be on Tuesday evenings instead of Saturday mornings.\n\nPlease let us know if you have any questions.\n\nThe Club Manager",
+          "choices": null,
+          "items": [
+            {
+              "id": "w5",
+              "type": "WRITING",
+              "prompt": "Write your email to the manager.",
+              "options": null,
+              "answers": null,
+              "explanation": null,
+              "explanationEn": null,
+              "writing": {
+                "minWords": 115,
+                "maxWords": 160,
+                "letter": true,
+                "startsWith": null,
+                "notes": [
+                  {
+                    "text": "How the changes affect you",
+                    "keywords": [
+                      "affect",
+                      "work",
+                      "finish",
+                      "difficult",
+                      "impossible",
+                      "can't",
+                      "cannot",
+                      "problem",
+                      "far"
+                    ]
+                  },
+                  {
+                    "text": "Suggest a solution",
+                    "keywords": [
+                      "suggest",
+                      "could",
+                      "would it be possible",
+                      "perhaps",
+                      "instead",
+                      "online",
+                      "alternative",
+                      "solution"
+                    ]
+                  }
+                ],
+                "model": "Dear Manager,\n\nThank you for letting us know about the repairs to the kitchen. I understand that the work is necessary; however, I am writing because the new arrangements will be very difficult for me.\n\nI work until seven on weekdays, and the community centre is thirty minutes from the city centre, so I would miss at least half of every Tuesday class. Several other members are in the same situation.\n\nI would like to suggest two possible solutions. Firstly, the classes could stay on Saturday mornings at the community centre, as it is usually free at weekends. Alternatively, you could record the Tuesday classes so that members who cannot attend are able to follow them online.\n\nI hope you will consider these ideas. I look forward to hearing from you.\n\nYours sincerely,\nPablo Ortega",
+                "minParagraphs": 4,
+                "linkers": [
+                  "however",
+                  "although",
+                  "whereas",
+                  "while",
+                  "in addition",
+                  "furthermore",
+                  "moreover",
+                  "therefore",
+                  "as a result",
+                  "despite",
+                  "for example",
+                  "for instance",
+                  "because",
+                  "since",
+                  "unless",
+                  "also",
+                  "so that",
+                  "in order to",
+                  "as well as",
+                  "on the other hand"
+                ]
+              }
+            }
+          ],
+          "variants": [
+            {
+              "id": "part5b",
+              "title": "Part 4 (B1–B2) – Email to the organiser",
+              "instructions": "Now write an email to the club organiser. Explain how the changes affect you and suggest a solution. Write 120–150 words.",
+              "passage": "From: Green Hills Walking Club\n\nDear member,\n\nWe are writing to let you know that, from next month, our weekend walks will start at 7 a.m. instead of 9 a.m., to avoid the afternoon heat. Also, members will now have to pay £5 for each walk to cover the cost of the bus.\n\nPlease contact us if you have any questions.\n\nThe Club Organiser",
+              "choices": null,
+              "items": [
+                {
+                  "id": "w10",
+                  "type": "WRITING",
+                  "prompt": "Write your email to the organiser.",
+                  "options": null,
+                  "answers": null,
+                  "explanation": null,
+                  "explanationEn": null,
+                  "writing": {
+                    "minWords": 115,
+                    "maxWords": 160,
+                    "letter": true,
+                    "startsWith": null,
+                    "notes": [
+                      {
+                        "text": "How the changes affect you",
+                        "keywords": [
+                          "affect",
+                          "difficult",
+                          "impossible",
+                          "can't",
+                          "cannot",
+                          "problem",
+                          "early",
+                          "expensive",
+                          "afford"
+                        ]
+                      },
+                      {
+                        "text": "Suggest a solution",
+                        "keywords": [
+                          "suggest",
+                          "could",
+                          "would it be possible",
+                          "perhaps",
+                          "instead",
+                          "alternative",
+                          "solution"
+                        ]
+                      }
+                    ],
+                    "model": "Dear Organiser,\n\nThank you for your email about the new arrangements for the weekend walks. I understand that walking in the afternoon heat can be dangerous; however, the changes will cause some problems for me.\n\nFirstly, I live outside the city and there are no buses early on Saturday mornings, so it will be almost impossible for me to arrive by seven. In addition, paying five pounds for every walk is quite expensive for students like me, as we already pay the yearly membership.\n\nI would like to suggest two possible solutions. Perhaps the walks could start at eight instead, which would still avoid the worst of the heat. Furthermore, members who come every week could buy a cheaper monthly bus ticket.\n\nI hope you will consider these ideas.\n\nKind regards,\nElena Martín",
+                    "minParagraphs": 4,
+                    "linkers": [
+                      "however",
+                      "although",
+                      "whereas",
+                      "while",
+                      "in addition",
+                      "furthermore",
+                      "moreover",
+                      "therefore",
+                      "as a result",
+                      "despite",
+                      "for example",
+                      "for instance",
+                      "because",
+                      "since",
+                      "unless",
+                      "also",
+                      "so that",
+                      "in order to",
+                      "as well as",
+                      "on the other hand"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "from": 0,
+      "label": "A1"
+    },
+    {
+      "from": 0.2,
+      "label": "A2"
+    },
+    {
+      "from": 0.4,
+      "label": "B1"
+    },
+    {
+      "from": 0.6,
+      "label": "B2"
+    },
+    {
+      "from": 0.8,
+      "label": "C"
+    }
+  ]
+}

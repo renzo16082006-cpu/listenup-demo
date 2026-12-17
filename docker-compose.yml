@@ -1,0 +1,60 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?Copy .env.example to .env first}
+      POSTGRES_USER: ${POSTGRES_USER:?Copy .env.example to .env first}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Copy .env.example to .env first}
+    ports:
+      # Solo accesible desde este ordenador (para ejecutar el backend fuera de Docker).
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  backend:
+    build: ./backend
+    environment:
+      DB_HOST: db
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      # Opcionales: sin ellas la app arranca igual, pero sin usuario ADMIN.
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      JWT_SECRET: ${JWT_SECRET:?Add JWT_SECRET to .env (see .env.example)}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      # Swagger en http://localhost:8080/swagger-ui.html (en la nube va apagado).
+      API_DOCS_ENABLED: ${API_DOCS_ENABLED:-true}
+      # Demo: registro cerrado; se entra como invitado (ver .env.example).
+      REGISTRATION_ENABLED: ${REGISTRATION_ENABLED:-false}
+      GUESTS_PER_HOUR: ${GUESTS_PER_HOUR:-10}
+      # Opcionales: traducción automática (ver .env.example).
+      MYMEMORY_EMAIL: ${MYMEMORY_EMAIL:-}
+      DEEPL_API_KEY: ${DEEPL_API_KEY:-}
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs http://localhost:8080/api/health || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 20s
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:3000:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  db-data:

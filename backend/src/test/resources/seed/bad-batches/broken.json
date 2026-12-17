@@ -1,0 +1,15 @@
+[
+  {
+    "collection": "No such collection",
+    "youtube_video_id": "TESTVIDEO04",
+    "start_seconds": 5.0,
+    "end_seconds": 9.0,
+    "transcript": "A clip from a batch.",
+    "level": "A1",
+    "accent": "US",
+    "source_name": "Test channel",
+    "source_url": "https://www.youtube.com/watch?v=TESTVIDEO04",
+    "is_demo": false,
+    "hints": ["batch"]
+  }
+]

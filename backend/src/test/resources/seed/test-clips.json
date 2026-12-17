@@ -1,0 +1,32 @@
+[
+  {
+    "collection": "Everyday phrases",
+    "youtube_video_id": "TESTVIDEO01",
+    "start_seconds": 12.0,
+    "end_seconds": 16.5,
+    "transcript": "This is a test sentence.",
+    "level": "A2",
+    "accent": "US",
+    "source_name": "Test channel",
+    "source_url": "https://www.youtube.com/watch?v=TESTVIDEO01",
+    "is_demo": true,
+    "hints": ["test", "sentence"]
+  },
+  {
+    "collection": "TED talks",
+    "youtube_video_id": "TESTVIDEO02",
+    "start_seconds": 45.0,
+    "end_seconds": 52.0,
+    "transcript": "Another test sentence for the seeder.",
+    "level": "B2",
+    "accent": "UK",
+    "source_name": "Test channel",
+    "source_url": "https://www.youtube.com/watch?v=TESTVIDEO02",
+    "is_demo": false,
+    "hints": [],
+    "lines": [
+      { "start_seconds": 45.0, "end_seconds": 48.3, "text": "Another test sentence" },
+      { "start_seconds": 48.0, "text": "for the seeder." }
+    ]
+  }
+]

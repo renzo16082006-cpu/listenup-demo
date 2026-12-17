@@ -1,0 +1,5 @@
+# Todo el texto se guarda con saltos de línea LF, también en Windows. Los scripts que se ejecutan
+# dentro de contenedores Linux (mvnw) fallarían con CRLF, y Prettier también exige LF.
+* text=auto eol=lf
+
+*.cmd text eol=crlf

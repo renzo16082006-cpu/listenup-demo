@@ -1,0 +1,2141 @@
+{
+  "id": "eoi-b2",
+  "title": "B2 practice (EOI format)",
+  "level": "B2",
+  "passMark": 0.5,
+  "papers": [
+    {
+      "id": "reading",
+      "title": "Reading (Comprensión de textos escritos)",
+      "minutes": 70,
+      "parts": [
+        {
+          "id": "task1",
+          "title": "Task 1",
+          "instructions": "Read the article and choose the best heading (A–H) for each paragraph (1–6). There are two extra headings which you do not need to use.",
+          "passage": "Why we should all walk more\n\n1. For most of human history, walking was simply how people got around. Today, many of us walk less than a kilometre a day and drive even to the corner shop. Researchers estimate that the average European adult now takes fewer than 5,000 steps a day, roughly half of what our grandparents managed.\n\n2. The physical benefits are well known: regular walking strengthens the heart, helps control weight and reduces the risk of diabetes. What is less known is how little effort these benefits require. Studies suggest that just twenty minutes a day can cut the risk of early death by almost a third.\n\n3. Walking also changes the way we think. Many writers and scientists have described how their best ideas came to them on long walks, and experiments seem to support them: people who walk before a creative task produce more original answers than those who sit still.\n\n4. Then there is the effect on our towns. When people walk instead of driving, streets become quieter and safer, and local shops benefit. Some cities that have widened pavements and closed roads to traffic have seen the number of shoppers in their high streets rise by up to forty per cent.\n\n5. Of course, not everyone finds it easy. Many suburbs were designed around the car, with no pavements and long distances between homes and services. For people living there, walking to work or school can be unpleasant or even dangerous.\n\n6. The solution, experts say, is to make walking the easy choice rather than a heroic one. That means safe routes, good lighting, benches and trees for shade. As one urban planner put it, 'People don't need to be told to walk. They need places where walking makes sense.'",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "Good for the imagination"
+            },
+            {
+              "letter": "B",
+              "text": "Not built for feet"
+            },
+            {
+              "letter": "C",
+              "text": "A habit we have lost"
+            },
+            {
+              "letter": "D",
+              "text": "Why doctors disagree"
+            },
+            {
+              "letter": "E",
+              "text": "Making it the natural option"
+            },
+            {
+              "letter": "F",
+              "text": "Small effort, big rewards"
+            },
+            {
+              "letter": "G",
+              "text": "A trend that will not last"
+            },
+            {
+              "letter": "H",
+              "text": "Better neighbourhoods"
+            }
+          ],
+          "items": [
+            {
+              "id": "r1",
+              "type": "SHARED",
+              "prompt": "Paragraph 1",
+              "options": null,
+              "answers": [
+                "C"
+              ],
+              "explanation": "Antes caminar era lo normal y ahora damos la mitad de pasos que nuestros abuelos: es una costumbre que hemos perdido.",
+              "explanationEn": "Walking used to be normal and now we take half the steps our grandparents did: a habit we have lost."
+            },
+            {
+              "id": "r2",
+              "type": "SHARED",
+              "prompt": "Paragraph 2",
+              "options": null,
+              "answers": [
+                "F"
+              ],
+              "explanation": "La idea clave es 'how little effort these benefits require': veinte minutos al día bastan para grandes beneficios. Nadie dice que los médicos no estén de acuerdo (D).",
+              "explanationEn": "The key idea is 'how little effort these benefits require': twenty minutes a day bring big benefits. Nobody says doctors disagree (D)."
+            },
+            {
+              "id": "r3",
+              "type": "SHARED",
+              "prompt": "Paragraph 3",
+              "options": null,
+              "answers": [
+                "A"
+              ],
+              "explanation": "Habla de cómo caminar cambia la forma de pensar y da ideas más originales: es bueno para la imaginación.",
+              "explanationEn": "It is about how walking changes the way we think and leads to more original ideas: good for the imagination."
+            },
+            {
+              "id": "r4",
+              "type": "SHARED",
+              "prompt": "Paragraph 4",
+              "options": null,
+              "answers": [
+                "H"
+              ],
+              "explanation": "'The effect on our towns': calles más tranquilas y seguras y más clientes en las tiendas. Mejora los barrios.",
+              "explanationEn": "'The effect on our towns': quieter, safer streets and more shoppers. Better neighbourhoods."
+            },
+            {
+              "id": "r5",
+              "type": "SHARED",
+              "prompt": "Paragraph 5",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "Muchos barrios se diseñaron para el coche, sin aceras: no están hechos para ir a pie.",
+              "explanationEn": "Many suburbs were designed around the car, with no pavements: not built for feet."
+            },
+            {
+              "id": "r6",
+              "type": "SHARED",
+              "prompt": "Paragraph 6",
+              "options": null,
+              "answers": [
+                "E"
+              ],
+              "explanation": "'Make walking the easy choice rather than a heroic one': que caminar sea la opción natural. G sobra: nadie dice que sea una moda pasajera.",
+              "explanationEn": "'Make walking the easy choice rather than a heroic one': the natural option. G is extra: nobody says it is a passing trend."
+            }
+          ],
+          "variants": [
+            {
+              "id": "task1b",
+              "title": "Task 1",
+              "instructions": "Read the article and choose the best heading (A–H) for each paragraph (1–6). There are two extra headings which you do not need to use.",
+              "passage": "Learning an instrument as an adult\n\n1. Many adults say they regret giving up music lessons as children. The good news is that it is never too late: more and more people in their forties, fifties and sixties are picking up an instrument for the first time.\n\n2. Researchers have found that learning an instrument exercises many parts of the brain at once. Reading notes, moving the fingers and listening at the same time seems to improve memory and attention, even in later life.\n\n3. Adults do have some disadvantages. Their fingers are less flexible than children's, and they usually have less free time. Most teachers, however, say the biggest problem is the fear of sounding bad in front of others.\n\n4. To overcome this, many beginners join group classes, where everyone makes the same mistakes. Others prefer online lessons, which they can take at home without anyone listening.\n\n5. Choosing the right instrument also matters. Experts recommend picking something you genuinely love listening to, rather than something that seems easy. Motivation, they say, is more important than talent.\n\n6. Finally, beginners should set realistic goals. Practising for fifteen minutes every day is far more useful than a three-hour session once a week, and small achievements keep people going.",
+              "choices": [
+                {
+                  "letter": "A",
+                  "text": "What holds adults back"
+                },
+                {
+                  "letter": "B",
+                  "text": "The cost of a good instrument"
+                },
+                {
+                  "letter": "C",
+                  "text": "Little and often"
+                },
+                {
+                  "letter": "D",
+                  "text": "Never too late"
+                },
+                {
+                  "letter": "E",
+                  "text": "Follow your ears"
+                },
+                {
+                  "letter": "F",
+                  "text": "A workout for the brain"
+                },
+                {
+                  "letter": "G",
+                  "text": "Why children learn faster"
+                },
+                {
+                  "letter": "H",
+                  "text": "Learning with others or alone"
+                }
+              ],
+              "items": [
+                {
+                  "id": "r21",
+                  "type": "SHARED",
+                  "prompt": "Paragraph 1",
+                  "options": null,
+                  "answers": [
+                    "D"
+                  ],
+                  "explanation": "Cada vez más adultos empiezan a tocar un instrumento: nunca es tarde.",
+                  "explanationEn": "More and more adults start an instrument: it's never too late."
+                },
+                {
+                  "id": "r22",
+                  "type": "SHARED",
+                  "prompt": "Paragraph 2",
+                  "options": null,
+                  "answers": [
+                    "F"
+                  ],
+                  "explanation": "Leer notas, mover los dedos y escuchar a la vez ejercita el cerebro.",
+                  "explanationEn": "Reading notes, moving fingers and listening at once exercises the brain."
+                },
+                {
+                  "id": "r23",
+                  "type": "SHARED",
+                  "prompt": "Paragraph 3",
+                  "options": null,
+                  "answers": [
+                    "A"
+                  ],
+                  "explanation": "Las desventajas de los adultos, sobre todo el miedo a sonar mal: lo que les frena. G es la trampa: el texto no explica por qué los niños aprenden antes.",
+                  "explanationEn": "Adults' disadvantages, above all the fear of sounding bad: what holds them back. G is the trap: the text doesn't say why children learn faster."
+                },
+                {
+                  "id": "r24",
+                  "type": "SHARED",
+                  "prompt": "Paragraph 4",
+                  "options": null,
+                  "answers": [
+                    "H"
+                  ],
+                  "explanation": "Clases en grupo o en línea, en casa: con otros o a solas.",
+                  "explanationEn": "Group classes or online lessons at home: with others or alone."
+                },
+                {
+                  "id": "r25",
+                  "type": "SHARED",
+                  "prompt": "Paragraph 5",
+                  "options": null,
+                  "answers": [
+                    "E"
+                  ],
+                  "explanation": "Elegir un instrumento que te encante escuchar: 'follow your ears'.",
+                  "explanationEn": "Choose an instrument you love listening to: follow your ears."
+                },
+                {
+                  "id": "r26",
+                  "type": "SHARED",
+                  "prompt": "Paragraph 6",
+                  "options": null,
+                  "answers": [
+                    "C"
+                  ],
+                  "explanation": "Quince minutos al día mejor que tres horas a la semana: poco y a menudo.",
+                  "explanationEn": "Fifteen minutes a day beats three hours a week: little and often."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "task2",
+          "title": "Task 2",
+          "instructions": "Read the article and choose the best answer (A, B or C) for each question.",
+          "passage": "Four days, same pay\n\nWhen a small marketing company in Valencia announced last year that its employees would work four days a week for the same salary, many in the industry predicted disaster. Twelve months on, the company's director, Elena Ruiz, says profits are up and almost nobody has left.\n\n'People assumed we would simply squeeze five days of work into four,' she explains. 'That was never the idea. We looked at how we spent our time and found that around a fifth of the week went on meetings that didn't need to happen.' The company cut regular meetings to a maximum of thirty minutes and banned internal emails after six in the evening.\n\nNot everything went smoothly. In the first two months, several clients complained that they could not reach anyone on Fridays. The company solved the problem by dividing staff into two groups, so that half the team takes Monday off and the other half Friday.\n\nEmployees are enthusiastic. Marcos, a graphic designer, says the extra day has changed his life. 'I used to spend the weekend recovering from the week. Now I have one day for chores and two days to actually enjoy.' Others say they feel more focused at work, knowing that time is limited.\n\nCritics point out that what works for a small office may not work everywhere. Hospitals, schools and shops cannot simply close for an extra day, and hiring more staff to cover the gaps would be expensive. Ruiz accepts this. 'I'm not saying every business should copy us,' she says. 'I'm saying every business should at least ask whether the way it works still makes sense.'",
+          "choices": null,
+          "items": [
+            {
+              "id": "r7",
+              "type": "CHOICE",
+              "prompt": "What did many people expect when the company announced the change?",
+              "options": [
+                "that it would fail",
+                "that staff would leave",
+                "that other companies would copy it"
+              ],
+              "answers": [
+                "that it would fail"
+              ],
+              "explanation": "'Many in the industry predicted disaster': esperaban un desastre. Que nadie se fuera es lo que pasó después, no lo que esperaban.",
+              "explanationEn": "'Many in the industry predicted disaster.' That almost nobody left is what happened later, not what people expected."
+            },
+            {
+              "id": "r8",
+              "type": "CHOICE",
+              "prompt": "How did the company reduce working time?",
+              "options": [
+                "by asking staff to work longer days",
+                "by cutting unnecessary meetings",
+                "by hiring more employees"
+              ],
+              "answers": [
+                "by cutting unnecessary meetings"
+              ],
+              "explanation": "Descubrieron que una quinta parte de la semana se iba en reuniones innecesarias y las acortaron. Ruiz niega que metieran cinco días de trabajo en cuatro.",
+              "explanationEn": "They found a fifth of the week went on unnecessary meetings and cut them. Ruiz denies squeezing five days of work into four."
+            },
+            {
+              "id": "r9",
+              "type": "CHOICE",
+              "prompt": "What problem did the company have at first?",
+              "options": [
+                "Clients could not contact anyone on Fridays.",
+                "Staff argued about which day to take off.",
+                "Profits fell for two months."
+              ],
+              "answers": [
+                "Clients could not contact anyone on Fridays."
+              ],
+              "explanation": "'Several clients complained that they could not reach anyone on Fridays.' Los beneficios subieron, no bajaron.",
+              "explanationEn": "'Several clients complained that they could not reach anyone on Fridays.' Profits went up, not down."
+            },
+            {
+              "id": "r10",
+              "type": "CHOICE",
+              "prompt": "How did the company solve that problem?",
+              "options": [
+                "by opening on Saturdays",
+                "by giving staff different days off",
+                "by asking clients to call on Mondays"
+              ],
+              "answers": [
+                "by giving staff different days off"
+              ],
+              "explanation": "Dividieron la plantilla en dos grupos: la mitad libra el lunes y la otra mitad el viernes.",
+              "explanationEn": "They divided staff into two groups: half take Monday off and half take Friday off."
+            },
+            {
+              "id": "r11",
+              "type": "CHOICE",
+              "prompt": "What does Marcos say about the extra day?",
+              "options": [
+                "He uses it to rest after a hard week.",
+                "It lets him enjoy his weekends more.",
+                "He spends it on extra work."
+              ],
+              "answers": [
+                "It lets him enjoy his weekends more."
+              ],
+              "explanation": "Antes usaba el fin de semana para recuperarse; ahora tiene un día para tareas y 'two days to actually enjoy'.",
+              "explanationEn": "He used to spend the weekend recovering; now he has a day for chores and 'two days to actually enjoy'."
+            },
+            {
+              "id": "r12",
+              "type": "CHOICE",
+              "prompt": "What is Elena Ruiz's view about other businesses?",
+              "options": [
+                "They should all adopt a four-day week.",
+                "They should think about how they organise work.",
+                "They cannot afford to change anything."
+              ],
+              "answers": [
+                "They should think about how they organise work."
+              ],
+              "explanation": "'I'm not saying every business should copy us ... every business should at least ask whether the way it works still makes sense': que se lo planteen, no que la copien.",
+              "explanationEn": "'I'm not saying every business should copy us ... every business should at least ask whether the way it works still makes sense.'"
+            }
+          ],
+          "variants": [
+            {
+              "id": "task2b",
+              "title": "Task 2",
+              "instructions": "Read the article and choose the best answer (A, B or C) for each question.",
+              "passage": "The town that switched off the street lights\n\nWhen the council of a small town in northern Spain decided to turn off half of its street lights after midnight, the reaction was immediate. Local newspapers printed angry letters, and some residents warned that crime would rise. Two years later, the mayor, Luis Herrera, admits he was nervous too. 'Nobody wants to be the person who made the streets dangerous,' he says.\n\nThe original reason was money. Energy prices had doubled, and lighting empty streets at four in the morning was costing the town more than its whole budget for youth activities. 'We were paying to light roads where nobody walked,' Herrera explains. The council kept the lights on near the hospital, the train station and the main square, and asked residents which other streets they used at night.\n\nThe results surprised everyone. Police figures show no increase in burglaries or car crime; in fact, reported crime fell slightly. Experts are careful about the numbers. 'Two years is a short time, and crime depends on many things,' says Marta Gil, a researcher who studies urban safety. 'But it does suggest that more light does not automatically mean more security.'\n\nThere have been unexpected benefits, too. A local astronomy club now organises star-watching evenings that attract visitors from nearby cities, and scientists have noticed that some species of birds and insects are returning to the town's parks. Not everyone is convinced, however. Some older residents say they feel less comfortable walking home late, even if the statistics say they are safe. The council has responded by installing lights that switch on automatically when someone walks past.\n\nOther towns are now watching closely. 'We didn't do anything revolutionary,' says Herrera. 'We just asked a simple question: who are these lights for?'",
+              "choices": null,
+              "items": [
+                {
+                  "id": "r35",
+                  "type": "CHOICE",
+                  "prompt": "How did people first react to the council's decision?",
+                  "options": [
+                    "They were worried about safety.",
+                    "They wanted more lights in the centre.",
+                    "They asked the council to save more money."
+                  ],
+                  "answers": [
+                    "They were worried about safety."
+                  ],
+                  "explanation": "Hubo cartas enfadadas y algunos avisaron de que subiría la delincuencia.",
+                  "explanationEn": "There were angry letters and some warned that crime would rise."
+                },
+                {
+                  "id": "r36",
+                  "type": "CHOICE",
+                  "prompt": "Why did the council decide to turn off the lights?",
+                  "options": [
+                    "To reduce crime",
+                    "Because of the cost of energy",
+                    "Because residents asked for it"
+                  ],
+                  "answers": [
+                    "Because of the cost of energy"
+                  ],
+                  "explanation": "The original reason was money: la energía se había duplicado.",
+                  "explanationEn": "The original reason was money: energy prices had doubled."
+                },
+                {
+                  "id": "r37",
+                  "type": "CHOICE",
+                  "prompt": "Which lights did the council keep on?",
+                  "options": [
+                    "All the lights in residential streets",
+                    "Lights in important places and busy streets",
+                    "Only the lights in the main square"
+                  ],
+                  "answers": [
+                    "Lights in important places and busy streets"
+                  ],
+                  "explanation": "Dejaron las del hospital, la estación y la plaza, y las calles que los vecinos usaban de noche.",
+                  "explanationEn": "They kept those near the hospital, station and square, and the streets residents used at night."
+                },
+                {
+                  "id": "r38",
+                  "type": "CHOICE",
+                  "prompt": "What does Marta Gil think about the crime figures?",
+                  "options": [
+                    "They prove that darkness reduces crime.",
+                    "They are interesting but not conclusive.",
+                    "They are not reliable at all."
+                  ],
+                  "answers": [
+                    "They are interesting but not conclusive."
+                  ],
+                  "explanation": "Dice que dos años es poco tiempo, pero que sugiere algo: interesante, no definitivo.",
+                  "explanationEn": "She says two years is short, but it suggests something: interesting, not conclusive."
+                },
+                {
+                  "id": "r39",
+                  "type": "CHOICE",
+                  "prompt": "What has the council done for residents who feel uncomfortable?",
+                  "options": [
+                    "Turned all the lights back on",
+                    "Installed lights that react to movement",
+                    "Organised evening walks"
+                  ],
+                  "answers": [
+                    "Installed lights that react to movement"
+                  ],
+                  "explanation": "Pusieron luces que se encienden solas al pasar alguien.",
+                  "explanationEn": "They installed lights that switch on automatically when someone walks past."
+                },
+                {
+                  "id": "r40",
+                  "type": "CHOICE",
+                  "prompt": "What is the mayor's main message at the end?",
+                  "options": [
+                    "The idea was completely new.",
+                    "Decisions should start from people's real needs.",
+                    "Other towns should copy them immediately."
+                  ],
+                  "answers": [
+                    "Decisions should start from people's real needs."
+                  ],
+                  "explanation": "Dice que no hicieron nada revolucionario: solo preguntarse para quién son las luces.",
+                  "explanationEn": "He says it wasn't revolutionary: they just asked who the lights are for."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "task3",
+          "title": "Task 3",
+          "instructions": "Read the text and choose the word (A–J) which best fits each gap (13–20). There are two extra words which you do not need to use.",
+          "passage": "Can we trust online reviews?\n\nBefore booking a hotel or trying a new restaurant, most of us now check what other customers have said. But how (13) ____ are these reviews? A recent study found that up to one in seven reviews on some websites may be fake, written either by the businesses (14) ____ or by companies paid to attack their competitors.\n\nSpotting a fake is not always easy, but there are some (15) ____ signs. Reviews that are extremely positive or extremely negative, with little detail, should make us (16) ____. So should a sudden rush of five-star reviews posted within a few days of each other.\n\nWebsites (17) ____ that they are fighting the problem, using software that detects unusual patterns. However, consumer groups argue that the fines for publishing fake reviews are too low to (18) ____ dishonest businesses.\n\nIn the meantime, experts recommend reading a (19) ____ of reviews rather than relying on the overall score, and paying particular attention to the three-star ones, which tend to be the most (20) ____.",
+          "choices": [
+            {
+              "letter": "A",
+              "text": "suspicious"
+            },
+            {
+              "letter": "B",
+              "text": "range"
+            },
+            {
+              "letter": "C",
+              "text": "claim"
+            },
+            {
+              "letter": "D",
+              "text": "quickly"
+            },
+            {
+              "letter": "E",
+              "text": "reliable"
+            },
+            {
+              "letter": "F",
+              "text": "balanced"
+            },
+            {
+              "letter": "G",
+              "text": "themselves"
+            },
+            {
+              "letter": "H",
+              "text": "deny"
+            },
+            {
+              "letter": "I",
+              "text": "warning"
+            },
+            {
+              "letter": "J",
+              "text": "discourage"
+            }
+          ],
+          "items": [
+            {
+              "id": "r13",
+              "type": "SHARED",
+              "prompt": "13",
+              "options": null,
+              "answers": [
+                "E"
+              ],
+              "explanation": "How + adjetivo + are: how reliable = ¿hasta qué punto son fiables?",
+              "explanationEn": "How + adjective + are: how reliable are these reviews?"
+            },
+            {
+              "id": "r14",
+              "type": "SHARED",
+              "prompt": "14",
+              "options": null,
+              "answers": [
+                "G"
+              ],
+              "explanation": "The businesses themselves = los propios negocios, frente a otras empresas pagadas.",
+              "explanationEn": "The businesses themselves, as opposed to other companies paid to do it."
+            },
+            {
+              "id": "r15",
+              "type": "SHARED",
+              "prompt": "15",
+              "options": null,
+              "answers": [
+                "I"
+              ],
+              "explanation": "Warning signs = señales de alarma. Va un adjetivo/nombre delante de 'signs'.",
+              "explanationEn": "Warning signs = signs that something is wrong."
+            },
+            {
+              "id": "r16",
+              "type": "SHARED",
+              "prompt": "16",
+              "options": null,
+              "answers": [
+                "A"
+              ],
+              "explanation": "Make us + adjetivo: make us suspicious = hacernos sospechar.",
+              "explanationEn": "Make us + adjective: make us suspicious."
+            },
+            {
+              "id": "r17",
+              "type": "SHARED",
+              "prompt": "17",
+              "options": null,
+              "answers": [
+                "C"
+              ],
+              "explanation": "Websites claim that... = las webs aseguran que... 'Deny' (negar) no tiene sentido: dicen que sí luchan contra el problema.",
+              "explanationEn": "Websites claim that they are fighting the problem. 'Deny' would mean the opposite."
+            },
+            {
+              "id": "r18",
+              "type": "SHARED",
+              "prompt": "18",
+              "options": null,
+              "answers": [
+                "J"
+              ],
+              "explanation": "Too low to discourage = demasiado bajas para disuadir a los negocios deshonestos.",
+              "explanationEn": "The fines are too low to discourage dishonest businesses."
+            },
+            {
+              "id": "r19",
+              "type": "SHARED",
+              "prompt": "19",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "A range of = una variedad de: leer reseñas variadas en vez de fiarse de la nota media.",
+              "explanationEn": "A range of reviews = many different reviews, not just the overall score."
+            },
+            {
+              "id": "r20",
+              "type": "SHARED",
+              "prompt": "20",
+              "options": null,
+              "answers": [
+                "F"
+              ],
+              "explanation": "Las de tres estrellas suelen ser 'the most balanced': las más equilibradas, con lo bueno y lo malo.",
+              "explanationEn": "Three-star reviews tend to be the most balanced: they mention good and bad points."
+            }
+          ],
+          "variants": [
+            {
+              "id": "task3b",
+              "title": "Task 3",
+              "instructions": "Read the text and choose the word (A–J) which best fits each gap (13–20). There are two extra words which you do not need to use.",
+              "passage": "Working from a café\n\nMore and more freelancers now choose to work from cafés rather than at home. For many, the (13) ____ noise helps them concentrate, and being surrounded by people makes them feel less (14) ____.\n\nCafé owners, however, have mixed feelings. A customer who buys one coffee and stays for six hours takes up a table that could (15) ____ be used by several paying customers. Some cafés have started to (16) ____ the time people can use the wifi, while others have introduced a minimum spend per hour.\n\nFreelancers argue that they are (17) ____ customers on quiet weekday mornings, when cafés would be empty. Most agree that the (18) ____ is to be polite: order regularly, don't (19) ____ your things over several tables, and leave when it gets busy. As one owner put it, 'It's a question of (20) ____ sense.'",
+              "choices": [
+                {
+                  "letter": "A",
+                  "text": "key"
+                },
+                {
+                  "letter": "B",
+                  "text": "lonely"
+                },
+                {
+                  "letter": "C",
+                  "text": "rarely"
+                },
+                {
+                  "letter": "D",
+                  "text": "spread"
+                },
+                {
+                  "letter": "E",
+                  "text": "background"
+                },
+                {
+                  "letter": "F",
+                  "text": "common"
+                },
+                {
+                  "letter": "G",
+                  "text": "limit"
+                },
+                {
+                  "letter": "H",
+                  "text": "expensive"
+                },
+                {
+                  "letter": "I",
+                  "text": "otherwise"
+                },
+                {
+                  "letter": "J",
+                  "text": "regular"
+                }
+              ],
+              "items": [
+                {
+                  "id": "r27",
+                  "type": "SHARED",
+                  "prompt": "13",
+                  "options": null,
+                  "answers": [
+                    "E"
+                  ],
+                  "explanation": "Background noise = ruido de fondo.",
+                  "explanationEn": "Background noise = the general noise around you."
+                },
+                {
+                  "id": "r28",
+                  "type": "SHARED",
+                  "prompt": "14",
+                  "options": null,
+                  "answers": [
+                    "B"
+                  ],
+                  "explanation": "Make them feel less + adjetivo: lonely (solos).",
+                  "explanationEn": "Make them feel less + adjective: lonely."
+                },
+                {
+                  "id": "r29",
+                  "type": "SHARED",
+                  "prompt": "15",
+                  "options": null,
+                  "answers": [
+                    "I"
+                  ],
+                  "explanation": "Could otherwise be used = que si no podría usarse.",
+                  "explanationEn": "Could otherwise be used = could be used if things were different."
+                },
+                {
+                  "id": "r30",
+                  "type": "SHARED",
+                  "prompt": "16",
+                  "options": null,
+                  "answers": [
+                    "G"
+                  ],
+                  "explanation": "Limit the time = limitar el tiempo de wifi.",
+                  "explanationEn": "Limit the time people can use the wifi."
+                },
+                {
+                  "id": "r31",
+                  "type": "SHARED",
+                  "prompt": "17",
+                  "options": null,
+                  "answers": [
+                    "J"
+                  ],
+                  "explanation": "Regular customers = clientes habituales.",
+                  "explanationEn": "Regular customers = people who come often."
+                },
+                {
+                  "id": "r32",
+                  "type": "SHARED",
+                  "prompt": "18",
+                  "options": null,
+                  "answers": [
+                    "A"
+                  ],
+                  "explanation": "The key is to... = lo fundamental es...",
+                  "explanationEn": "The key is to... = the most important thing is to..."
+                },
+                {
+                  "id": "r33",
+                  "type": "SHARED",
+                  "prompt": "19",
+                  "options": null,
+                  "answers": [
+                    "D"
+                  ],
+                  "explanation": "Spread your things over several tables = desparramar tus cosas.",
+                  "explanationEn": "Spread your things over several tables."
+                },
+                {
+                  "id": "r34",
+                  "type": "SHARED",
+                  "prompt": "20",
+                  "options": null,
+                  "answers": [
+                    "F"
+                  ],
+                  "explanation": "Common sense = sentido común.",
+                  "explanationEn": "Common sense = good, practical judgement."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "title": "Listening (Comprensión de textos orales)",
+      "minutes": 40,
+      "parts": [
+        {
+          "id": "task1",
+          "title": "Task 1",
+          "instructions": "You will hear a conversation between two colleagues, Ana and Ben, about working from home. Choose the best answer (A, B or C) for each question. You can listen twice.",
+          "passage": null,
+          "choices": null,
+          "audio": [
+            {
+              "speaker": "A",
+              "text": "So, Ben, it's been six months since you started working from home full-time. How's it going?"
+            },
+            {
+              "speaker": "B",
+              "text": "Better than I expected, honestly. The first few weeks were strange, though. I kept working until nine or ten at night, because there was no clear end to the day."
+            },
+            {
+              "speaker": "A",
+              "text": "That's exactly what worries me. How did you sort it out?"
+            },
+            {
+              "speaker": "B",
+              "text": "I started going for a walk at half past five every day, as if I were leaving the office. When I get back, the laptop stays closed."
+            },
+            {
+              "speaker": "A",
+              "text": "And don't you feel lonely?"
+            },
+            {
+              "speaker": "B",
+              "text": "A bit, at first. I really missed the chats over coffee. Now I go into the office on Wednesdays, mainly to see people. I don't actually get much work done that day!"
+            },
+            {
+              "speaker": "A",
+              "text": "What about money? I've heard heating bills go up."
+            },
+            {
+              "speaker": "B",
+              "text": "They do, in winter. But I'm saving far more on travel than I'm spending on heating. The train used to cost me nearly two hundred euros a month."
+            },
+            {
+              "speaker": "A",
+              "text": "Would you ever go back to the office full-time?"
+            },
+            {
+              "speaker": "B",
+              "text": "Only if they paid me a lot more. What I value most is time. I get almost two hours back every day, and I spend them with my kids."
+            },
+            {
+              "speaker": "A",
+              "text": "Hmm. I'm still not sure it would suit me. I need people around me to stay motivated."
+            },
+            {
+              "speaker": "B",
+              "text": "Then try it for a month first. That's what I'd recommend. Some people love it, and some people hate it."
+            }
+          ],
+          "items": [
+            {
+              "id": "l1",
+              "type": "CHOICE",
+              "prompt": "What problem did Ben have at the beginning?",
+              "options": [
+                "He found it hard to stop working.",
+                "He couldn't concentrate at home.",
+                "His laptop didn't work properly."
+              ],
+              "answers": [
+                "He found it hard to stop working."
+              ],
+              "explanation": "Trabajaba hasta las nueve o las diez porque 'there was no clear end to the day': le costaba parar.",
+              "explanationEn": "He worked until nine or ten because 'there was no clear end to the day'."
+            },
+            {
+              "id": "l2",
+              "type": "CHOICE",
+              "prompt": "How did he solve it?",
+              "options": [
+                "He sets an alarm at the end of the day.",
+                "He goes for a walk at the same time every day.",
+                "He works in a different room."
+              ],
+              "answers": [
+                "He goes for a walk at the same time every day."
+              ],
+              "explanation": "'I started going for a walk at half past five every day, as if I were leaving the office.'",
+              "explanationEn": "'I started going for a walk at half past five every day, as if I were leaving the office.'"
+            },
+            {
+              "id": "l3",
+              "type": "CHOICE",
+              "prompt": "Why does Ben go into the office on Wednesdays?",
+              "options": [
+                "to attend important meetings",
+                "to get more work done",
+                "to spend time with colleagues"
+              ],
+              "answers": [
+                "to spend time with colleagues"
+              ],
+              "explanation": "'Mainly to see people'. Y dice que ese día no trabaja mucho, así que no es para trabajar más.",
+              "explanationEn": "'Mainly to see people'. He says he doesn't get much work done that day."
+            },
+            {
+              "id": "l4",
+              "type": "CHOICE",
+              "prompt": "What does Ben say about money?",
+              "options": [
+                "He spends more than he used to.",
+                "He saves more on travel than he spends on heating.",
+                "His company pays for his heating."
+              ],
+              "answers": [
+                "He saves more on travel than he spends on heating."
+              ],
+              "explanation": "La calefacción sube en invierno, pero 'I'm saving far more on travel than I'm spending on heating'.",
+              "explanationEn": "Heating goes up in winter, but 'I'm saving far more on travel than I'm spending on heating'."
+            },
+            {
+              "id": "l5",
+              "type": "CHOICE",
+              "prompt": "What does Ben value most about working from home?",
+              "options": [
+                "the extra time with his children",
+                "a higher salary",
+                "a quieter place to work"
+              ],
+              "answers": [
+                "the extra time with his children"
+              ],
+              "explanation": "'What I value most is time': recupera casi dos horas al día y las pasa con sus hijos. Lo del sueldo es una condición para volver, no una ventaja.",
+              "explanationEn": "'What I value most is time': almost two hours a day, which he spends with his kids. More pay is only a condition for going back."
+            },
+            {
+              "id": "l6",
+              "type": "CHOICE",
+              "prompt": "What does Ben advise Ana to do?",
+              "options": [
+                "stay in the office",
+                "ask for a pay rise",
+                "try it for a short time first"
+              ],
+              "answers": [
+                "try it for a short time first"
+              ],
+              "explanation": "'Then try it for a month first. That's what I'd recommend.'",
+              "explanationEn": "'Then try it for a month first. That's what I'd recommend.'"
+            }
+          ],
+          "variants": [
+            {
+              "id": "task1b",
+              "title": "Task 1",
+              "instructions": "You will hear a conversation between two friends, Laura and Sam, about moving to a smaller flat. Choose the best answer (A, B or C) for each question. You can listen twice.",
+              "passage": null,
+              "choices": null,
+              "audio": [
+                {
+                  "speaker": "A",
+                  "text": "Sam, I heard you've moved. Where are you living now?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "In a tiny flat near the old market. It's half the size of my last place, but the rent is a lot lower, and that was the main reason. I was spending almost half my salary on rent."
+                },
+                {
+                  "speaker": "A",
+                  "text": "Half the size? How did you fit all your things in?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "I didn't. I sold about two thirds of what I owned. Books, clothes, a sofa I never sat on. It was painful at first, especially the books, but now I don't miss any of it."
+                },
+                {
+                  "speaker": "A",
+                  "text": "Really? I couldn't do that."
+                },
+                {
+                  "speaker": "B",
+                  "text": "That's what I said! What helped was a rule my sister suggested: if I hadn't used something in a year, it went. No exceptions."
+                },
+                {
+                  "speaker": "A",
+                  "text": "And what's the worst thing about the new flat?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "The noise, definitely. The market starts at six, and the delivery lorries arrive even earlier. I bought earplugs the second night."
+                },
+                {
+                  "speaker": "A",
+                  "text": "Would you go back to a bigger place?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "Maybe one day, if I have children. But right now I'm saving money, I spend less time cleaning, and I've started inviting friends to eat out instead of cooking at home. I actually see people more."
+                },
+                {
+                  "speaker": "A",
+                  "text": "So you'd recommend it?"
+                },
+                {
+                  "speaker": "B",
+                  "text": "To some people. If you work from home, you need space. I don't, so it's perfect for me."
+                }
+              ],
+              "items": [
+                {
+                  "id": "l26",
+                  "type": "CHOICE",
+                  "prompt": "Why did Sam move to a smaller flat?",
+                  "options": [
+                    "To live closer to work",
+                    "To pay less rent",
+                    "To be near the market"
+                  ],
+                  "answers": [
+                    "To pay less rent"
+                  ],
+                  "explanation": "El alquiler es mucho más bajo y that was the main reason.",
+                  "explanationEn": "The rent is much lower and that was the main reason."
+                },
+                {
+                  "id": "l27",
+                  "type": "CHOICE",
+                  "prompt": "How does Sam feel now about the things he sold?",
+                  "options": [
+                    "He regrets selling the books.",
+                    "He doesn't miss them.",
+                    "He wants to buy a new sofa."
+                  ],
+                  "answers": [
+                    "He doesn't miss them."
+                  ],
+                  "explanation": "Fue duro al principio, pero now I don't miss any of it.",
+                  "explanationEn": "It was hard at first, but now he doesn't miss any of it."
+                },
+                {
+                  "id": "l28",
+                  "type": "CHOICE",
+                  "prompt": "What helped Sam decide what to keep?",
+                  "options": [
+                    "Advice from his sister",
+                    "A book about tidying",
+                    "The size of the new rooms"
+                  ],
+                  "answers": [
+                    "Advice from his sister"
+                  ],
+                  "explanation": "Su hermana le sugirió una regla: lo que no hubiera usado en un año, fuera.",
+                  "explanationEn": "His sister suggested a rule: anything unused for a year had to go."
+                },
+                {
+                  "id": "l29",
+                  "type": "CHOICE",
+                  "prompt": "What is the main problem with the new flat?",
+                  "options": [
+                    "It is too cold.",
+                    "It is noisy early in the morning.",
+                    "It is far from his friends."
+                  ],
+                  "answers": [
+                    "It is noisy early in the morning."
+                  ],
+                  "explanation": "El ruido: el mercado empieza a las seis y los camiones llegan antes.",
+                  "explanationEn": "The noise: the market starts at six and the lorries arrive earlier."
+                },
+                {
+                  "id": "l30",
+                  "type": "CHOICE",
+                  "prompt": "What has changed in Sam's social life?",
+                  "options": [
+                    "He sees his friends more often.",
+                    "He cooks for friends at home.",
+                    "He has less time for friends."
+                  ],
+                  "answers": [
+                    "He sees his friends more often."
+                  ],
+                  "explanation": "Ahora queda con amigos para comer fuera y dice I actually see people more.",
+                  "explanationEn": "He now meets friends to eat out and says he actually sees people more."
+                },
+                {
+                  "id": "l31",
+                  "type": "CHOICE",
+                  "prompt": "Who does Sam think a small flat is NOT good for?",
+                  "options": [
+                    "People with pets",
+                    "People who work from home",
+                    "Young people"
+                  ],
+                  "answers": [
+                    "People who work from home"
+                  ],
+                  "explanation": "Si trabajas desde casa necesitas espacio.",
+                  "explanationEn": "If you work from home, you need space."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "task2",
+          "title": "Task 2",
+          "instructions": "You will hear a recorded message from a science museum. Complete the notes with a word, a number or a short phrase. You can listen twice.",
+          "passage": null,
+          "choices": null,
+          "audio": [
+            {
+              "speaker": "N",
+              "text": "Welcome to the Riverside Science Museum. Here is some information to help you plan your visit."
+            },
+            {
+              "speaker": "N",
+              "text": "The museum is open every day from ten in the morning until six in the evening, except on Mondays, when we are closed for cleaning. On Thursdays we stay open late, until nine."
+            },
+            {
+              "speaker": "N",
+              "text": "Tickets cost twelve euros for adults and seven euros for students. Children under six get in free. If you are planning to come more than three times this year, our annual pass, at thirty-five euros, is the best value."
+            },
+            {
+              "speaker": "N",
+              "text": "This month's special exhibition is about the history of flight. It is on the second floor, and it includes a real aeroplane from the nineteen-fifties that you can sit inside."
+            },
+            {
+              "speaker": "N",
+              "text": "Free guided tours leave from the main entrance every hour and last about forty-five minutes. Please note that the tour at four o'clock is in Spanish. All the others are in English."
+            },
+            {
+              "speaker": "N",
+              "text": "Our café on the ground floor serves hot meals until three. After that, only sandwiches and drinks are available."
+            },
+            {
+              "speaker": "N",
+              "text": "Finally, large bags and umbrellas must be left in the lockers next to the shop. You will need a one-euro coin, which you get back when you return the key."
+            }
+          ],
+          "items": [
+            {
+              "id": "l7",
+              "type": "WORD",
+              "prompt": "The museum is closed on ____.",
+              "options": null,
+              "answers": [
+                "mondays",
+                "monday"
+              ],
+              "explanation": "'Except on Mondays, when we are closed for cleaning': los lunes.",
+              "explanationEn": "'Except on Mondays, when we are closed for cleaning.'"
+            },
+            {
+              "id": "l8",
+              "type": "WORD",
+              "prompt": "On Thursdays it closes at ____.",
+              "options": null,
+              "answers": [
+                "nine",
+                "9",
+                "9 pm",
+                "9pm",
+                "9:00",
+                "9.00",
+                "21:00",
+                "nine o'clock",
+                "9 o'clock"
+              ],
+              "explanation": "'On Thursdays we stay open late, until nine': a las nueve. Las seis es el horario normal.",
+              "explanationEn": "'On Thursdays we stay open late, until nine.' Six is the usual closing time."
+            },
+            {
+              "id": "l9",
+              "type": "WORD",
+              "prompt": "A student ticket costs ____ euros.",
+              "options": null,
+              "answers": [
+                "seven",
+                "7"
+              ],
+              "explanation": "Doce para adultos y 'seven euros for students'.",
+              "explanationEn": "Twelve for adults and 'seven euros for students'."
+            },
+            {
+              "id": "l10",
+              "type": "WORD",
+              "prompt": "The annual pass costs ____ euros.",
+              "options": null,
+              "answers": [
+                "thirty-five",
+                "35",
+                "thirty five"
+              ],
+              "explanation": "'Our annual pass, at thirty-five euros': 35 euros.",
+              "explanationEn": "'Our annual pass, at thirty-five euros.'"
+            },
+            {
+              "id": "l11",
+              "type": "WORD",
+              "prompt": "The special exhibition is about the history of ____.",
+              "options": null,
+              "answers": [
+                "flight",
+                "flying",
+                "planes",
+                "aeroplanes"
+              ],
+              "explanation": "'This month's special exhibition is about the history of flight': del vuelo, de la aviación.",
+              "explanationEn": "'This month's special exhibition is about the history of flight.'"
+            },
+            {
+              "id": "l12",
+              "type": "WORD",
+              "prompt": "The guided tour at ____ is not in English.",
+              "options": null,
+              "answers": [
+                "four",
+                "4",
+                "four o'clock",
+                "4 o'clock",
+                "4 pm",
+                "4pm",
+                "4:00",
+                "16:00"
+              ],
+              "explanation": "'The tour at four o'clock is in Spanish': la de las cuatro es en español.",
+              "explanationEn": "'The tour at four o'clock is in Spanish.'"
+            },
+            {
+              "id": "l13",
+              "type": "WORD",
+              "prompt": "To use a locker, you need a ____.",
+              "options": null,
+              "answers": [
+                "coin",
+                "one-euro coin",
+                "1-euro coin",
+                "euro coin",
+                "one euro coin",
+                "1 euro coin"
+              ],
+              "explanation": "'You will need a one-euro coin': una moneda de un euro, que te devuelven al dejar la llave.",
+              "explanationEn": "'You will need a one-euro coin', which you get back when you return the key."
+            }
+          ],
+          "variants": [
+            {
+              "id": "task2b",
+              "title": "Task 2",
+              "instructions": "You will hear a recorded message from a sports centre. Complete the notes with a word, a number or a short phrase. You can listen twice.",
+              "passage": null,
+              "choices": null,
+              "items": [
+                {
+                  "id": "l19",
+                  "type": "WORD",
+                  "prompt": "At weekends, the centre closes at ____.",
+                  "options": null,
+                  "answers": [
+                    "eight",
+                    "8",
+                    "8 pm",
+                    "8pm",
+                    "8:00",
+                    "20:00",
+                    "eight o'clock",
+                    "8 o'clock"
+                  ],
+                  "explanation": "Los fines de semana, 'from eight until eight': cierra a las ocho. Las diez es entre semana.",
+                  "explanationEn": "At weekends 'from eight until eight'. Ten is on weekdays."
+                },
+                {
+                  "id": "l20",
+                  "type": "WORD",
+                  "prompt": "The pool will be closed until ____ March.",
+                  "options": null,
+                  "answers": [
+                    "15",
+                    "15th",
+                    "fifteenth",
+                    "the fifteenth",
+                    "the 15th"
+                  ],
+                  "explanation": "'Until the fifteenth of March': hasta el 15 de marzo.",
+                  "explanationEn": "'Until the fifteenth of March.'"
+                },
+                {
+                  "id": "l21",
+                  "type": "WORD",
+                  "prompt": "Members can swim at the ____ centre for free.",
+                  "options": null,
+                  "answers": [
+                    "riverside"
+                  ],
+                  "explanation": "'Members can use the pool at the Riverside centre free of charge'.",
+                  "explanationEn": "'Members can use the pool at the Riverside centre free of charge.'"
+                },
+                {
+                  "id": "l22",
+                  "type": "WORD",
+                  "prompt": "Monthly membership for students costs ____ euros.",
+                  "options": null,
+                  "answers": [
+                    "twenty",
+                    "20"
+                  ],
+                  "explanation": "Treinta y dos euros al mes, 'or twenty euros for students'.",
+                  "explanationEn": "Thirty-two a month, 'or twenty euros for students'."
+                },
+                {
+                  "id": "l23",
+                  "type": "WORD",
+                  "prompt": "Yoga classes are on Tuesday and ____ evenings.",
+                  "options": null,
+                  "answers": [
+                    "thursday"
+                  ],
+                  "explanation": "'On Tuesday and Thursday evenings at seven'.",
+                  "explanationEn": "'On Tuesday and Thursday evenings at seven.'"
+                },
+                {
+                  "id": "l24",
+                  "type": "WORD",
+                  "prompt": "For yoga, you must bring your own ____.",
+                  "options": null,
+                  "answers": [
+                    "mat",
+                    "yoga mat"
+                  ],
+                  "explanation": "'Please bring your own mat': una esterilla.",
+                  "explanationEn": "'Please bring your own mat.'"
+                },
+                {
+                  "id": "l25",
+                  "type": "WORD",
+                  "prompt": "Parking costs one euro an hour after the first ____ hours.",
+                  "options": null,
+                  "answers": [
+                    "two",
+                    "2"
+                  ],
+                  "explanation": "'Free for the first two hours. After that, one euro an hour'.",
+                  "explanationEn": "'Free for the first two hours. After that, it costs one euro an hour.'"
+                }
+              ],
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Thank you for calling Westside Sports Centre. The centre is open from seven in the morning until ten at night on weekdays, and from eight until eight at weekends."
+                },
+                {
+                  "speaker": "N",
+                  "text": "Our swimming pool is closed for repairs until the fifteenth of March. During this time, members can use the pool at the Riverside centre free of charge."
+                },
+                {
+                  "speaker": "N",
+                  "text": "New members can join online or at reception. Membership costs thirty-two euros a month, or twenty euros for students."
+                },
+                {
+                  "speaker": "N",
+                  "text": "Yoga classes take place on Tuesday and Thursday evenings at seven. Please bring your own mat."
+                },
+                {
+                  "speaker": "N",
+                  "text": "Parking is free for the first two hours. After that, it costs one euro an hour. For information about children's activities, press three."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "task3",
+          "title": "Task 3",
+          "instructions": "You will hear five people talking about learning a language as an adult. Choose the statement (A–G) that matches each speaker. Use each letter only once. There are two extra statements. You can listen twice.",
+          "passage": null,
+          "choices": [
+            {
+              "letter": "A",
+              "text": "I learnt mainly by watching series."
+            },
+            {
+              "letter": "B",
+              "text": "I was too shy to speak at first."
+            },
+            {
+              "letter": "C",
+              "text": "I started because of my job."
+            },
+            {
+              "letter": "D",
+              "text": "I gave up and started again years later."
+            },
+            {
+              "letter": "E",
+              "text": "A friend and I learnt together."
+            },
+            {
+              "letter": "F",
+              "text": "The grammar was easier than I expected."
+            },
+            {
+              "letter": "G",
+              "text": "I wanted to talk to my family."
+            }
+          ],
+          "items": [
+            {
+              "id": "l14",
+              "type": "SHARED",
+              "prompt": "Speaker 1",
+              "options": null,
+              "answers": [
+                "D"
+              ],
+              "explanation": "Lo dejó tras un año en la universidad y 'ten years later ... I picked it up again': lo retomó años después.",
+              "explanationEn": "Stopped after a year at university and 'ten years later ... I picked it up again'.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Speaker 1."
+                },
+                {
+                  "speaker": "1",
+                  "text": "I started Italian at university, but I stopped after a year because exams were taking up all my time. It was only ten years later, after a holiday in Sicily, that I picked it up again. This time I've stuck with it."
+                }
+              ]
+            },
+            {
+              "id": "l15",
+              "type": "SHARED",
+              "prompt": "Speaker 2",
+              "options": null,
+              "answers": [
+                "C"
+              ],
+              "explanation": "Empezó porque su empresa pedía un B1 para trabajar en la oficina de Alemania: por el trabajo.",
+              "explanationEn": "The company required a B1 level for jobs in its German office: it was because of work.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Speaker 2."
+                },
+                {
+                  "speaker": "2",
+                  "text": "My company opened an office in Germany, and they told us that anyone who wanted a job there needed at least a B1 level. I'd never thought about learning German before, but it was a great opportunity, so I signed up for evening classes."
+                }
+              ]
+            },
+            {
+              "id": "l16",
+              "type": "SHARED",
+              "prompt": "Speaker 3",
+              "options": null,
+              "answers": [
+                "G"
+              ],
+              "explanation": "Aprendió portugués para hablar con la familia de su nieto. Dice que fue difícil, así que F no encaja.",
+              "explanationEn": "Learnt Portuguese to talk to the grandson's family. It was hard, so F does not fit.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Speaker 3."
+                },
+                {
+                  "speaker": "3",
+                  "text": "My daughter married a man from Brazil, and when my first grandson was born I decided I couldn't just smile and nod at family dinners. Portuguese was hard at my age, but now I can chat with his family on video calls."
+                }
+              ]
+            },
+            {
+              "id": "l17",
+              "type": "SHARED",
+              "prompt": "Speaker 4",
+              "options": null,
+              "answers": [
+                "A"
+              ],
+              "explanation": "Ni una clase: aprendió viendo series coreanas cada noche.",
+              "explanationEn": "Not a single class: watching Korean dramas every night.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Speaker 4."
+                },
+                {
+                  "speaker": "4",
+                  "text": "Honestly, I didn't go to a single class. I watched Korean dramas every night, first with Spanish subtitles and then with Korean ones. After two years I realised I could follow most of the conversations."
+                }
+              ]
+            },
+            {
+              "id": "l18",
+              "type": "SHARED",
+              "prompt": "Speaker 5",
+              "options": null,
+              "answers": [
+                "B"
+              ],
+              "explanation": "Al principio estaba tan nervioso o nerviosa que casi no podía decir su nombre: le daba vergüenza hablar.",
+              "explanationEn": "At first the speaker was so nervous they could hardly say their name: too shy to speak.",
+              "audio": [
+                {
+                  "speaker": "N",
+                  "text": "Speaker 5."
+                },
+                {
+                  "speaker": "5",
+                  "text": "In my first class I was so nervous that I could hardly say my name. Everyone else seemed so confident. My teacher told me that making mistakes was the whole point, and slowly I started to relax. Now I'm the one who won't stop talking."
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "id": "task3b",
+              "title": "Task 3",
+              "instructions": "You will hear five people talking about volunteering. Choose the statement (A–G) that matches each speaker. Use each letter only once. There are two extra statements. You can listen twice.",
+              "passage": null,
+              "choices": [
+                {
+                  "letter": "A",
+                  "text": "It helped me find a job."
+                },
+                {
+                  "letter": "B",
+                  "text": "I started because a friend asked me to."
+                },
+                {
+                  "letter": "C",
+                  "text": "I didn't enjoy it at first."
+                },
+                {
+                  "letter": "D",
+                  "text": "I volunteer with my whole family."
+                },
+                {
+                  "letter": "E",
+                  "text": "It made me more confident."
+                },
+                {
+                  "letter": "F",
+                  "text": "I only have time for it once a year."
+                },
+                {
+                  "letter": "G",
+                  "text": "I would like to do it full-time."
+                }
+              ],
+              "items": [
+                {
+                  "id": "l32",
+                  "type": "SHARED",
+                  "prompt": "Speaker 1",
+                  "options": null,
+                  "answers": [
+                    "C"
+                  ],
+                  "explanation": "Al principio lo odiaba (I hated the first month) y ahora es lo mejor de su semana.",
+                  "explanationEn": "She hated the first month and now it is the best part of her week.",
+                  "audio": [
+                    {
+                      "speaker": "N",
+                      "text": "Speaker 1."
+                    },
+                    {
+                      "speaker": "1",
+                      "text": "I volunteer at an animal shelter. To be honest, I hated the first month. The dogs barked all day, and I spent most of my time cleaning. But slowly I got to know them, and now Saturday morning is the best part of my week."
+                    }
+                  ]
+                },
+                {
+                  "id": "l33",
+                  "type": "SHARED",
+                  "prompt": "Speaker 2",
+                  "options": null,
+                  "answers": [
+                    "A"
+                  ],
+                  "explanation": "Una de las organizadoras le ofreció trabajo en su empresa: le ayudó a encontrar empleo.",
+                  "explanationEn": "One of the organisers offered him a job at her company: it helped him find work.",
+                  "audio": [
+                    {
+                      "speaker": "N",
+                      "text": "Speaker 2."
+                    },
+                    {
+                      "speaker": "2",
+                      "text": "After university I couldn't find work, so I started helping at a food bank to keep busy. I organised the deliveries, and one of the organisers was impressed. She ran a logistics company and offered me a job. I still go back on Sundays."
+                    }
+                  ]
+                },
+                {
+                  "id": "l34",
+                  "type": "SHARED",
+                  "prompt": "Speaker 3",
+                  "options": null,
+                  "answers": [
+                    "D"
+                  ],
+                  "explanation": "Van su marido, sus hijos y ella: toda la familia.",
+                  "explanationEn": "She goes with her husband and children: the whole family.",
+                  "audio": [
+                    {
+                      "speaker": "N",
+                      "text": "Speaker 3."
+                    },
+                    {
+                      "speaker": "3",
+                      "text": "Every month my husband, our two kids and I clean up the beach near our town. The children are nine and eleven, and they love finding strange things in the sand. It's become our family tradition."
+                    }
+                  ]
+                },
+                {
+                  "id": "l35",
+                  "type": "SHARED",
+                  "prompt": "Speaker 4",
+                  "options": null,
+                  "answers": [
+                    "E"
+                  ],
+                  "explanation": "Antes le daba miedo hablar en público; ahora habla delante de grupos: más seguridad.",
+                  "explanationEn": "He used to be scared of speaking in public; now he speaks to groups: more confidence.",
+                  "audio": [
+                    {
+                      "speaker": "N",
+                      "text": "Speaker 4."
+                    },
+                    {
+                      "speaker": "4",
+                      "text": "I give tours at the local history museum. I used to be terrified of speaking in front of people, even in meetings at work. Now I talk to groups of thirty tourists without any problem. My boss says I'm a different person."
+                    }
+                  ]
+                },
+                {
+                  "id": "l36",
+                  "type": "SHARED",
+                  "prompt": "Speaker 5",
+                  "options": null,
+                  "answers": [
+                    "B"
+                  ],
+                  "explanation": "Empezó porque su vecina le pidió ayuda: alguien se lo pidió.",
+                  "explanationEn": "She started because her neighbour asked for help: someone asked her.",
+                  "audio": [
+                    {
+                      "speaker": "N",
+                      "text": "Speaker 5."
+                    },
+                    {
+                      "speaker": "5",
+                      "text": "My neighbour runs a reading club for older people, and one day she was ill and asked if I could take her place. I said yes just to help her, but I enjoyed it so much that I've been going every week for three years."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Writing (Producción y coproducción de textos escritos)",
+      "minutes": 90,
+      "parts": [
+        {
+          "id": "task1",
+          "title": "Task 1 – Formal email",
+          "instructions": "Write an email of 125–150 words.",
+          "passage": null,
+          "choices": null,
+          "items": [
+            {
+              "id": "w1",
+              "type": "WRITING",
+              "prompt": "You bought a pair of wireless headphones from an online shop. They arrived a week late and one side does not work. Write an email to the shop's customer service. Explain the problem, say what you have already done and say what you want them to do.",
+              "options": null,
+              "answers": null,
+              "explanation": null,
+              "explanationEn": null,
+              "writing": {
+                "minWords": 120,
+                "maxWords": 160,
+                "letter": true,
+                "startsWith": null,
+                "notes": [
+                  {
+                    "text": "Explain the problem",
+                    "keywords": [
+                      "late",
+                      "arrived",
+                      "does not work",
+                      "doesn't work",
+                      "broken",
+                      "damaged",
+                      "faulty",
+                      "problem"
+                    ]
+                  },
+                  {
+                    "text": "Say what you have already done",
+                    "keywords": [
+                      "tried",
+                      "already",
+                      "charged",
+                      "contacted",
+                      "called",
+                      "checked",
+                      "restarted"
+                    ]
+                  },
+                  {
+                    "text": "Say what you want them to do",
+                    "keywords": [
+                      "refund",
+                      "replace",
+                      "replacement",
+                      "money back",
+                      "would like",
+                      "expect",
+                      "send"
+                    ]
+                  }
+                ],
+                "model": "Dear Sir or Madam,\n\nI am writing to complain about a pair of wireless headphones that I ordered from your website on 3 March (order number 48213).\n\nFirstly, the delivery was promised within three days, but the parcel arrived a week late. What is more, when I finally opened it, I discovered that the left side does not work at all.\n\nI have already tried charging the headphones fully and connecting them to two different phones, but the problem remains. I also called your helpline twice, although nobody answered.\n\nAs the product is faulty, I would like you to send me a replacement as soon as possible, together with a prepaid label so that I can return the broken pair. If this is not possible, I expect a full refund.\n\nI look forward to your reply.\n\nYours faithfully,\nCarlos Rivas",
+                "minParagraphs": 4,
+                "linkers": [
+                  "however",
+                  "although",
+                  "whereas",
+                  "while",
+                  "on the one hand",
+                  "on the other hand",
+                  "in addition",
+                  "furthermore",
+                  "moreover",
+                  "what is more",
+                  "therefore",
+                  "as a result",
+                  "despite",
+                  "in spite of",
+                  "nevertheless",
+                  "for example",
+                  "for instance",
+                  "firstly",
+                  "finally",
+                  "in conclusion",
+                  "to sum up",
+                  "because",
+                  "since",
+                  "unless",
+                  "also",
+                  "as well as",
+                  "in order to",
+                  "so that",
+                  "as soon as"
+                ]
+              }
+            }
+          ],
+          "variants": [
+            {
+              "id": "task1b",
+              "title": "Task 1 – Formal email",
+              "instructions": "Write an email of 125–150 words.",
+              "passage": null,
+              "choices": null,
+              "items": [
+                {
+                  "id": "w3",
+                  "type": "WRITING",
+                  "prompt": "You booked a room in a hotel for a weekend. When you arrived, the room was not the one you had booked: it was smaller and very noisy. Write an email to the hotel manager. Explain the problem, say how it affected your stay and say what you would like the hotel to do.",
+                  "options": null,
+                  "answers": null,
+                  "explanation": null,
+                  "explanationEn": null,
+                  "writing": {
+                    "minWords": 120,
+                    "maxWords": 160,
+                    "letter": true,
+                    "startsWith": null,
+                    "notes": [
+                      {
+                        "text": "Explain the problem",
+                        "keywords": [
+                          "booked",
+                          "smaller",
+                          "noisy",
+                          "noise",
+                          "different",
+                          "not the",
+                          "problem"
+                        ]
+                      },
+                      {
+                        "text": "Say how it affected your stay",
+                        "keywords": [
+                          "sleep",
+                          "slept",
+                          "tired",
+                          "affected",
+                          "ruined",
+                          "could not",
+                          "couldn't",
+                          "disappointed"
+                        ]
+                      },
+                      {
+                        "text": "Say what you want them to do",
+                        "keywords": [
+                          "refund",
+                          "compensation",
+                          "money back",
+                          "would like",
+                          "expect",
+                          "discount",
+                          "apology"
+                        ]
+                      }
+                    ],
+                    "model": "Dear Sir or Madam,\n\nI am writing to complain about my recent stay at your hotel from 14 to 16 June (booking reference 77310).\n\nI booked a double room with a sea view; however, when I arrived, I was given a much smaller room at the back of the building. What is more, it was directly above the kitchen, so it was extremely noisy until late at night and again from six in the morning.\n\nAs a result, I could hardly sleep on either night, and I was too tired to enjoy the weekend. I asked at reception for a different room, but I was told that the hotel was full.\n\nSince I paid for a room I did not receive, I would like a partial refund of the difference in price. I would also appreciate an apology.\n\nI look forward to hearing from you.\n\nYours faithfully,\nLaura Gómez",
+                    "minParagraphs": 4,
+                    "linkers": [
+                      "however",
+                      "although",
+                      "whereas",
+                      "while",
+                      "on the one hand",
+                      "on the other hand",
+                      "in addition",
+                      "furthermore",
+                      "moreover",
+                      "what is more",
+                      "therefore",
+                      "as a result",
+                      "despite",
+                      "in spite of",
+                      "nevertheless",
+                      "for example",
+                      "for instance",
+                      "firstly",
+                      "finally",
+                      "in conclusion",
+                      "to sum up",
+                      "because",
+                      "since",
+                      "unless",
+                      "also",
+                      "as well as",
+                      "in order to",
+                      "so that",
+                      "as soon as"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "task2",
+          "title": "Task 2 – Opinion",
+          "instructions": "Write a text of 175–225 words.",
+          "passage": null,
+          "choices": null,
+          "items": [
+            {
+              "id": "w2",
+              "type": "WRITING",
+              "prompt": "Your town council plans to ban cars from the city centre. The local newspaper's website has asked readers for their opinion. Write a post giving your opinion: mention the advantages and disadvantages, and say whether you agree with the plan.",
+              "options": null,
+              "answers": null,
+              "explanation": null,
+              "explanationEn": null,
+              "writing": {
+                "minWords": 175,
+                "maxWords": 225,
+                "letter": false,
+                "startsWith": null,
+                "notes": [
+                  {
+                    "text": "Advantages",
+                    "keywords": [
+                      "advantage",
+                      "benefit",
+                      "cleaner",
+                      "pollution",
+                      "safer",
+                      "quieter",
+                      "air",
+                      "noise"
+                    ]
+                  },
+                  {
+                    "text": "Disadvantages",
+                    "keywords": [
+                      "disadvantage",
+                      "drawback",
+                      "problem",
+                      "difficult",
+                      "deliveries",
+                      "elderly",
+                      "parking",
+                      "shops"
+                    ]
+                  },
+                  {
+                    "text": "Your opinion",
+                    "keywords": [
+                      "i think",
+                      "i believe",
+                      "in my opinion",
+                      "i agree",
+                      "i disagree",
+                      "personally",
+                      "in my view"
+                    ]
+                  }
+                ],
+                "model": "A car-free centre: yes, but not overnight\n\nThe council's plan to ban cars from the city centre has divided our town, and it is easy to see why. In my opinion, it is a good idea, as long as it is introduced carefully.\n\nOn the one hand, the advantages are clear. The centre would be cleaner and quieter, and the air pollution that causes so many health problems would fall dramatically. Moreover, streets without traffic are safer for children and more pleasant for shopping, so local businesses could actually benefit.\n\nOn the other hand, there are real disadvantages. Elderly people and people with disabilities may find it difficult to reach the shops and the health centre. Shop owners also worry about deliveries, and some fear that customers will simply drive to the shopping centre outside town instead.\n\nTherefore, I believe the council should go ahead, but step by step. Buses should be more frequent and cheaper, delivery vans should be allowed in early in the morning, and there should be special permits for people who really need a car.\n\nTo sum up, a car-free centre could make our town a much better place to live, provided that nobody is left behind.",
+                "minParagraphs": 5,
+                "linkers": [
+                  "however",
+                  "although",
+                  "whereas",
+                  "while",
+                  "on the one hand",
+                  "on the other hand",
+                  "in addition",
+                  "furthermore",
+                  "moreover",
+                  "what is more",
+                  "therefore",
+                  "as a result",
+                  "despite",
+                  "in spite of",
+                  "nevertheless",
+                  "for example",
+                  "for instance",
+                  "firstly",
+                  "finally",
+                  "in conclusion",
+                  "to sum up",
+                  "because",
+                  "since",
+                  "unless",
+                  "also",
+                  "as well as",
+                  "in order to",
+                  "so that",
+                  "as soon as"
+                ]
+              }
+            }
+          ],
+          "variants": [
+            {
+              "id": "task2b",
+              "title": "Task 2 – Opinion",
+              "instructions": "Write a text of 175–225 words.",
+              "passage": null,
+              "choices": null,
+              "items": [
+                {
+                  "id": "w4",
+                  "type": "WRITING",
+                  "prompt": "Your school is thinking of banning mobile phones during the whole school day, including breaks. The school magazine has asked students for their opinion. Write an article giving your opinion: mention the advantages and disadvantages, and say whether you agree with the plan.",
+                  "options": null,
+                  "answers": null,
+                  "explanation": null,
+                  "explanationEn": null,
+                  "writing": {
+                    "minWords": 175,
+                    "maxWords": 225,
+                    "letter": false,
+                    "startsWith": null,
+                    "notes": [
+                      {
+                        "text": "Advantages",
+                        "keywords": [
+                          "advantage",
+                          "benefit",
+                          "concentrate",
+                          "concentration",
+                          "talk",
+                          "bullying",
+                          "distraction",
+                          "play"
+                        ]
+                      },
+                      {
+                        "text": "Disadvantages",
+                        "keywords": [
+                          "disadvantage",
+                          "drawback",
+                          "problem",
+                          "emergency",
+                          "parents",
+                          "contact",
+                          "useful",
+                          "research"
+                        ]
+                      },
+                      {
+                        "text": "Your opinion",
+                        "keywords": [
+                          "i think",
+                          "i believe",
+                          "in my opinion",
+                          "i agree",
+                          "i disagree",
+                          "personally",
+                          "in my view"
+                        ]
+                      }
+                    ],
+                    "model": "Should phones stay at home?\n\nThe school's plan to ban mobile phones for the whole day, even during breaks, has caused heated debate among students. In my opinion, it is a reasonable idea, but only with some exceptions.\n\nOn the one hand, the advantages are obvious. Without phones, students would concentrate better in class, and breaks would be more social: instead of staring at screens, people would talk, play sport or simply relax together. Moreover, a ban could reduce online bullying, which often happens during the school day.\n\nOn the other hand, there are some real disadvantages. Many parents want to be able to contact their children in an emergency, and some students depend on their phones to organise transport home. In addition, phones can be useful learning tools, for example for quick research or language apps.\n\nTherefore, I believe the school should ban phones during lessons and breaks, but allow students to keep them switched off in their bags. Teachers could also permit them for specific classroom activities.\n\nTo sum up, a sensible compromise would protect concentration without ignoring safety.",
+                    "minParagraphs": 5,
+                    "linkers": [
+                      "however",
+                      "although",
+                      "whereas",
+                      "while",
+                      "on the one hand",
+                      "on the other hand",
+                      "in addition",
+                      "furthermore",
+                      "moreover",
+                      "what is more",
+                      "therefore",
+                      "as a result",
+                      "despite",
+                      "in spite of",
+                      "nevertheless",
+                      "for example",
+                      "for instance",
+                      "firstly",
+                      "finally",
+                      "in conclusion",
+                      "to sum up",
+                      "because",
+                      "since",
+                      "unless",
+                      "also",
+                      "as well as",
+                      "in order to",
+                      "so that",
+                      "as soon as"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mediation",
+      "title": "Mediation (Mediación escrita)",
+      "minutes": 40,
+      "parts": [
+        {
+          "id": "task1",
+          "title": "Task 1 – From Spanish to English",
+          "instructions": "Your English friend Sam is spending the winter in your town and wants to go swimming. You find this notice in Spanish. Write an email to Sam (about 80–100 words) with the information Sam needs. Do not translate everything: choose what is useful for Sam.",
+          "passage": "PISCINA MUNICIPAL CUBIERTA – TEMPORADA DE INVIERNO\n\nHorario: de lunes a viernes, de 7:00 a 22:00. Sábados, de 9:00 a 14:00. Domingos y festivos, cerrado.\n\nTarifas: entrada individual, 4 €. Bono de 10 baños, 30 € (válido tres meses). Los menores de 25 años con carné joven tienen un 20 % de descuento.\n\nNormas: es obligatorio el uso de gorro de baño y chanclas. No se permite entrar con calzado de calle en la zona de vestuarios.\n\nInscripción: el bono se compra en la recepción del polideportivo o en la web municipal, presentando un documento de identidad (DNI o pasaporte).\n\nAviso: del 20 al 31 de diciembre la piscina permanecerá cerrada por obras de mantenimiento.",
+          "choices": null,
+          "items": [
+            {
+              "id": "m1",
+              "type": "WRITING",
+              "prompt": "Write your email to Sam.",
+              "options": null,
+              "answers": null,
+              "explanation": null,
+              "explanationEn": null,
+              "writing": {
+                "minWords": 70,
+                "maxWords": 110,
+                "letter": true,
+                "startsWith": null,
+                "notes": [
+                  {
+                    "text": "When it is open",
+                    "keywords": [
+                      "open",
+                      "monday",
+                      "friday",
+                      "saturday",
+                      "weekdays",
+                      "sunday",
+                      "closed",
+                      "7",
+                      "9"
+                    ]
+                  },
+                  {
+                    "text": "How much it costs",
+                    "keywords": [
+                      "€",
+                      "euro",
+                      "euros",
+                      "price",
+                      "costs",
+                      "ticket",
+                      "pass",
+                      "4",
+                      "30"
+                    ]
+                  },
+                  {
+                    "text": "What Sam must take",
+                    "keywords": [
+                      "cap",
+                      "swimming cap",
+                      "flip-flops",
+                      "flip flops",
+                      "sandals",
+                      "shoes"
+                    ]
+                  },
+                  {
+                    "text": "How to buy the pass",
+                    "keywords": [
+                      "reception",
+                      "website",
+                      "online",
+                      "passport",
+                      "id",
+                      "buy"
+                    ]
+                  }
+                ],
+                "model": "Hi Sam,\n\nI found the information about the indoor pool. It's open from Monday to Friday, 7 am to 10 pm, and on Saturday mornings, but it's closed on Sundays. A single swim costs 4 euros, but a pass for ten swims is only 30, so that's cheaper.\n\nYou can buy the pass at reception or on the council website, but you need your passport. Remember to take a swimming cap and flip-flops, because they're compulsory. Also, it's closed from 20 to 31 December.\n\nSee you soon,\nLucía",
+                "minParagraphs": 2
+              }
+            }
+          ],
+          "variants": [
+            {
+              "id": "task1b",
+              "title": "Task 1 – From Spanish to English",
+              "instructions": "Your English friend Kate is visiting your city next month and wants to rent a bike. You find this notice in Spanish. Write an email to Kate (about 80–100 words) with the information Kate needs. Do not translate everything: choose what is useful for Kate.",
+              "passage": "BICIS MUNICIPALES – SERVICIO DE ALQUILER\n\nHorario: todos los días, de 8:00 a 21:00. En julio y agosto, hasta las 23:00.\n\nTarifas: 3 € la primera hora y 1 € cada hora adicional. Abono de un día, 10 €. Los estudiantes con carné universitario pagan la mitad.\n\nRequisitos: es necesario ser mayor de 16 años y dejar una fianza de 50 € con tarjeta de crédito, que se devuelve al entregar la bici.\n\nCómo alquilar: en cualquiera de las 40 estaciones de la ciudad, con la aplicación «BiciCity» o en la oficina de la Plaza Mayor.\n\nAviso: el casco no es obligatorio en la ciudad, pero se recomienda. Se puede pedir gratis en la oficina.",
+              "choices": null,
+              "items": [
+                {
+                  "id": "m2",
+                  "type": "WRITING",
+                  "prompt": "Write your email to Kate.",
+                  "options": null,
+                  "answers": null,
+                  "explanation": null,
+                  "explanationEn": null,
+                  "writing": {
+                    "minWords": 70,
+                    "maxWords": 110,
+                    "letter": true,
+                    "startsWith": null,
+                    "notes": [
+                      {
+                        "text": "When you can rent a bike",
+                        "keywords": [
+                          "open",
+                          "every day",
+                          "8",
+                          "9 p.m.",
+                          "21",
+                          "until",
+                          "summer"
+                        ]
+                      },
+                      {
+                        "text": "How much it costs",
+                        "keywords": [
+                          "€",
+                          "euro",
+                          "euros",
+                          "price",
+                          "costs",
+                          "hour",
+                          "day pass",
+                          "half"
+                        ]
+                      },
+                      {
+                        "text": "What Kate needs",
+                        "keywords": [
+                          "16",
+                          "deposit",
+                          "credit card",
+                          "card",
+                          "50"
+                        ]
+                      },
+                      {
+                        "text": "How to rent one",
+                        "keywords": [
+                          "app",
+                          "station",
+                          "stations",
+                          "office",
+                          "plaza mayor",
+                          "square"
+                        ]
+                      }
+                    ],
+                    "model": "Hi Kate,\n\nGood news: renting a bike here is easy! You can get one at any of the forty stations in the city, with the BiciCity app or at the office in the Plaza Mayor. They are available every day from 8 a.m. to 9 p.m.\n\nIt costs 3 euros for the first hour and 1 euro for each extra hour, or 10 euros for a day pass. If you bring your student card, you pay half. You also need a credit card for a 50-euro deposit, which you get back later.\n\nSee you soon,\nMarta",
+                    "minParagraphs": 2
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "from": 0,
+      "label": "Not B2 yet"
+    },
+    {
+      "from": 0.5,
+      "label": "B2"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "collection": "Everyday phrases",
+    "youtube_video_id": "REPLACE_ME",
+    "start_seconds": 12.0,
+    "end_seconds": 16.5,
+    "transcript": "REPLACE_ME with the exact sentence spoken in the clip",
+    "level": "A2",
+    "accent": "US",
+    "source_name": "REPLACE_ME (name of the YouTube channel)",
+    "source_url": "https://www.youtube.com/watch?v=REPLACE_ME",
+    "is_demo": true,
+    "hints": ["REPLACE_ME", "REPLACE_ME"]
+  },
+  {
+    "collection": "TED talks",
+    "youtube_video_id": "REPLACE_ME",
+    "start_seconds": 45.0,
+    "end_seconds": 52.0,
+    "transcript": "REPLACE_ME with the exact sentence spoken in the clip",
+    "level": "B2",
+    "accent": "UK",
+    "source_name": "REPLACE_ME (name of the YouTube channel)",
+    "source_url": "https://www.youtube.com/watch?v=REPLACE_ME",
+    "is_demo": true,
+    "hints": ["REPLACE_ME", "REPLACE_ME", "REPLACE_ME"]
+  },
+  {
+    "collection": "Everyday phrases",
+    "youtube_video_id": "REPLACE_ME",
+    "start_seconds": 8.0,
+    "end_seconds": 14.0,
+    "transcript": "REPLACE_ME with the exact sentence spoken in the clip",
+    "level": "B1",
+    "accent": "US",
+    "source_name": "REPLACE_ME (name of the YouTube channel)",
+    "source_url": "https://www.youtube.com/watch?v=REPLACE_ME",
+    "is_demo": true,
+    "hints": ["REPLACE_ME", "REPLACE_ME"]
+  }
+]

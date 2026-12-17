@@ -1,0 +1,2 @@
+-- Migración base: no crea tablas. Sirve para comprobar que Flyway conecta con PostgreSQL
+-- y deja creada la tabla de historial (flyway_schema_history). Las tablas llegan a partir de V2.

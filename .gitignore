@@ -1,0 +1,28 @@
+# Secrets
+.env
+
+# Backend
+backend/target/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# E2E
+e2e/node_modules/
+e2e/test-results/
+e2e/playwright-report/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Copias locales de la base de datos
+backups/
+
+# Build info de TypeScript (se regenera solo)
+*.tsbuildinfo

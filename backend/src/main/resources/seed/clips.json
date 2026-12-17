@@ -1,0 +1,138 @@
+[
+  {
+    "collection": "Everyday phrases",
+    "title": "At the café",
+    "start_seconds": 0.0,
+    "end_seconds": 9.0,
+    "transcript": "Hi! Can I have a coffee, please? Of course. Small or large? Small, please. And a glass of water. That's three euros fifty.",
+    "level": "A1",
+    "accent": "US",
+    "source_name": "Written for ListenUp",
+    "source_url": "",
+    "is_demo": true,
+    "hints": [
+      "coffee",
+      "glass",
+      "euros"
+    ],
+    "lines": [
+      {
+        "start_seconds": 0.0,
+        "text": "Hi! Can I have a coffee, please?"
+      },
+      {
+        "start_seconds": 2.0,
+        "text": "Of course. Small or large?"
+      },
+      {
+        "start_seconds": 4.0,
+        "text": "Small, please. And a glass of water."
+      },
+      {
+        "start_seconds": 6.0,
+        "text": "That's three euros fifty."
+      }
+    ]
+  },
+  {
+    "collection": "Everyday phrases",
+    "title": "Lost keys",
+    "start_seconds": 0.0,
+    "end_seconds": 9.0,
+    "transcript": "Have you seen my keys anywhere? I think you left them on the kitchen table. No, I've already looked there twice. Check your jacket pocket. They're always in there.",
+    "level": "A2",
+    "accent": "UK",
+    "source_name": "Written for ListenUp",
+    "source_url": "",
+    "is_demo": false,
+    "hints": [
+      "keys",
+      "kitchen",
+      "pocket"
+    ],
+    "lines": [
+      {
+        "start_seconds": 0.0,
+        "text": "Have you seen my keys anywhere?"
+      },
+      {
+        "start_seconds": 2.0,
+        "text": "I think you left them on the kitchen table."
+      },
+      {
+        "start_seconds": 4.0,
+        "text": "No, I've already looked there twice."
+      },
+      {
+        "start_seconds": 6.0,
+        "text": "Check your jacket pocket. They're always in there."
+      }
+    ]
+  },
+  {
+    "collection": "Everyday phrases",
+    "title": "A rainy weekend",
+    "start_seconds": 0.0,
+    "end_seconds": 7.0,
+    "transcript": "We were going to have a picnic on Saturday, but it rained all day. So we stayed at home and watched old films instead. Honestly, it turned out to be the best part of the week.",
+    "level": "B1",
+    "accent": "US",
+    "source_name": "Written for ListenUp",
+    "source_url": "",
+    "is_demo": false,
+    "hints": [
+      "picnic",
+      "instead",
+      "honestly"
+    ],
+    "lines": [
+      {
+        "start_seconds": 0.0,
+        "text": "We were going to have a picnic on Saturday, but it rained all day."
+      },
+      {
+        "start_seconds": 2.0,
+        "text": "So we stayed at home and watched old films instead."
+      },
+      {
+        "start_seconds": 4.0,
+        "text": "Honestly, it turned out to be the best part of the week."
+      }
+    ]
+  },
+  {
+    "collection": "Everyday phrases",
+    "title": "The job interview",
+    "start_seconds": 0.0,
+    "end_seconds": 9.0,
+    "transcript": "I'd been preparing for the interview for weeks, so I felt fairly confident. Then they asked me something I hadn't expected at all. I took a deep breath and admitted that I didn't know the answer. Apparently, that honesty was exactly what they were looking for.",
+    "level": "B2",
+    "accent": "UK",
+    "source_name": "Written for ListenUp",
+    "source_url": "",
+    "is_demo": false,
+    "hints": [
+      "fairly",
+      "admitted",
+      "apparently"
+    ],
+    "lines": [
+      {
+        "start_seconds": 0.0,
+        "text": "I'd been preparing for the interview for weeks, so I felt fairly confident."
+      },
+      {
+        "start_seconds": 2.0,
+        "text": "Then they asked me something I hadn't expected at all."
+      },
+      {
+        "start_seconds": 4.0,
+        "text": "I took a deep breath and admitted that I didn't know the answer."
+      },
+      {
+        "start_seconds": 6.0,
+        "text": "Apparently, that honesty was exactly what they were looking for."
+      }
+    ]
+  }
+]
