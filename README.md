@@ -1,5 +1,7 @@
 # ListenUp (public demo)
 
+**Live demo:** https://listenup-demo.vercel.app (the first load can take about a minute while the free server wakes up)
+
 Practice English listening with short everyday scenes. Each line is read aloud by your browser's
 voice; you type it on its blanks (one dash per letter) and get every word corrected.
 
